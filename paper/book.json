@@ -51,7 +51,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -60,7 +60,7 @@
     "id": "914571f3-1e59-4945-84b9-b5d672cfe4d7",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 14.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -73,7 +73,7 @@
     "id": "8ad73c3b-f696-499d-8655-bbac3ea96a7a",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 14.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -85,7 +85,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-11-30-TSM",
@@ -133,7 +135,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -142,7 +144,7 @@
     "id": "7430c498-4b58-4f91-a7be-8c2974335577",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 13.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -155,7 +157,7 @@
     "id": "fe62a189-291a-48a6-a245-253fd9c2c98c",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 13.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -167,7 +169,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-11-30-NBIS",
@@ -215,7 +219,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -224,7 +228,7 @@
     "id": "efe8c26e-29a6-4fb6-b54d-4b1b1711f5ba",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 10.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -237,7 +241,7 @@
     "id": "50a3df3b-9127-47d6-b235-a58c500a44a7",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 10.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -249,7 +253,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-11-30-CRWV",
@@ -300,7 +306,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -309,7 +315,7 @@
     "id": "789fe97e-ab14-4ce2-9e98-1270ea080df2",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 17.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -322,7 +328,7 @@
     "id": "b28ea98c-f0c0-4c0e-b1b0-ae1d4ff05e0c",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 17.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -334,7 +340,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-11-30-GEV",
@@ -474,7 +482,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -483,7 +491,7 @@
     "id": "a632c0bc-a90e-4ca2-811a-dadc487ed5a7",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -496,7 +504,7 @@
     "id": "efc099fc-3e3d-4c2f-a5fb-d1dc9be49752",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -508,7 +516,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "scan-B-2026-11-30-AVGO",
@@ -631,7 +641,7 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -640,7 +650,7 @@
     "id": "6bdb9063-933a-4ef7-9e9f-48bed5e7b71e",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 8.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -653,7 +663,7 @@
     "id": "ef886f09-fa48-4a86-bc26-b06e41d7c9a9",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 8.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -665,7 +675,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-11-30-LLY",
@@ -777,16 +789,16 @@
   "sessions": [
    "2026-11-30"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 29.0,
+  "entry_avg": 170.45,
+  "filled_at": "2026-11-30T16:32:52.175324801Z",
   "legs": [
    {
     "id": "dbefaf06-baf2-4cf6-a59d-22f073bf4a1d",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -811,7 +823,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 29.0
  },
  {
   "id": "orbs-B-2026-11-30-WMT",
