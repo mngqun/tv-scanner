@@ -5,7 +5,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [],
@@ -135,5 +136,73 @@
    }
   ],
   "placed": []
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 627,
+   "fetched": 627,
+   "illiquid": 0,
+   "short": 0,
+   "scanned": 627,
+   "hits": 154
+  },
+  "hits": 154,
+  "picks": [
+   {
+    "symbol": "AAPL",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 359.5,
+    "prev_close": 358.5400085449219,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 401.18,
+    "prev_close": 400.0,
+    "sector": "Consumer Durables"
+   },
+   {
+    "symbol": "SNDK",
+    "setups": [
+     "oversold"
+    ],
+    "level": 105.85,
+    "prev_close": 94.3949966430664,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "AVGO",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 313.13,
+    "prev_close": 312.3399963378906,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "META",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 636.62,
+    "prev_close": 628.9600219726562,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PLTR",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 173.22,
+    "prev_close": 172.1699981689453,
+    "sector": "Technology Services"
+   }
+  ]
  }
 }
