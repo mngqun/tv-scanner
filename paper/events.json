@@ -39,5 +39,13 @@
         "flat_swing": true,
         "note": "NYSE early close 13:00 ET (day after Thanksgiving): all intraday incl. Rule C flat by 12:40"
     },
+    "2026-12-03": {
+        "flat_swing": true,
+        "note": "eve of NFP (Fri 4 Dec 08:30 ET): no swing holds overnight"
+    },
+    "2026-12-04": {
+        "risk_usd": 50,
+        "note": "NFP 08:30 ET (HIGH): $50 risk"
+    },
     "_doc": "Per-day overrides for the paper ORB arm. Keys: YYYY-MM-DD -> {flat_by: 'HH:MM', risk_usd: 50, no_orb: true, note: '...'}. Written by the daily brief."
 }
