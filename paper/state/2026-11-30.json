@@ -3,8 +3,136 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "BNTX",
+    "why": "gap 7.93% / 2.52 ATR"
+   },
+   {
+    "symbol": "WDC",
+    "why": "gap 6.40% / 0.71 ATR"
+   },
+   {
+    "symbol": "STX",
+    "why": "gap 6.54% / 0.69 ATR"
+   },
+   {
+    "symbol": "SNDK",
+    "why": "gap -4.13% / -0.30 ATR"
+   },
+   {
+    "symbol": "SKHY",
+    "why": "gap 5.95% / 0.62 ATR"
+   },
+   {
+    "symbol": "ASX",
+    "why": "gap 5.83% / 0.59 ATR"
+   },
+   {
+    "symbol": "YPF",
+    "why": "gap 3.70% / 0.65 ATR"
+   },
+   {
+    "symbol": "MU",
+    "why": "gap 4.41% / 0.41 ATR"
+   },
+   {
+    "symbol": "NET",
+    "why": "gap 4.50% / 0.62 ATR"
+   },
+   {
+    "symbol": "NVT",
+    "why": "gap 3.28% / 0.46 ATR"
+   },
+   {
+    "symbol": "MRNA",
+    "why": "gap 4.53% / 0.63 ATR"
+   },
+   {
+    "symbol": "LITE",
+    "why": "gap 3.92% / 0.32 ATR"
+   },
+   {
+    "symbol": "CIEN",
+    "why": "gap 3.45% / 0.35 ATR"
+   },
+   {
+    "symbol": "COHR",
+    "why": "gap 3.81% / 0.31 ATR"
+   },
+   {
+    "symbol": "TSLA",
+    "why": "gap 3.81% / 0.76 ATR"
+   },
+   {
+    "symbol": "AVGO",
+    "why": "gap 3.62% / 0.50 ATR"
+   },
+   {
+    "symbol": "TSM",
+    "why": "gap 3.41% / 0.50 ATR"
+   },
+   {
+    "symbol": "ALAB",
+    "why": "gap 3.28% / 0.27 ATR"
+   },
+   {
+    "symbol": "BE",
+    "why": "gap 3.09% / 0.24 ATR"
+   },
+   {
+    "symbol": "FLEX",
+    "why": "gap 3.45% / 0.35 ATR"
+   },
+   {
+    "symbol": "CRDO",
+    "why": "gap 2.97% / 0.23 ATR"
+   },
+   {
+    "symbol": "DELL",
+    "why": "gap 2.56% / 0.22 ATR"
+   },
+   {
+    "symbol": "VRT",
+    "why": "gap 3.24% / 0.34 ATR"
+   },
+   {
+    "symbol": "PANW",
+    "why": "gap 3.34% / 0.60 ATR"
+   },
+   {
+    "symbol": "TER",
+    "why": "gap 2.61% / 0.26 ATR"
+   },
+   {
+    "symbol": "SNOW",
+    "why": "gap 1.93% / 0.33 ATR"
+   },
+   {
+    "symbol": "MKSI",
+    "why": "gap 2.75% / 0.32 ATR"
+   },
+   {
+    "symbol": "MRVL",
+    "why": "gap 3.06% / 0.28 ATR"
+   },
+   {
+    "symbol": "KLAC",
+    "why": "gap 2.90% / 0.36 ATR"
+   },
+   {
+    "symbol": "ENTG",
+    "why": "gap 2.21% / 0.23 ATR"
+   }
+  ],
+  "placed": []
+ }
 }
