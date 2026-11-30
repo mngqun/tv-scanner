@@ -725,7 +725,7 @@
     "id": "b100abc1-4dfc-425b-8578-a119dd09ff93",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -738,19 +738,20 @@
     "id": "f3265a5c-b300-4ef7-9386-41f73acf43b3",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "filled",
     "qty": 3.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 3.0,
+    "avg": 1401.94,
+    "filled_at": "2026-11-30T19:52:50.425776256Z",
     "stop_price": "1401.82",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 3.0
+  "exit_filled": 3.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-11-30-PLTR",
