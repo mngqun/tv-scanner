@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-20T15:23:47Z",
+  "created_at": "2026-11-30T15:24:08Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (SPCX orb 2026-11-20)",
+  "source": "trader/plan.json (SPCX orb 2026-11-30)",
   "orders": [
     {
       "symbol": "SPCX",
       "side": "buy",
-      "qty": "21",
+      "qty": "14",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "133.40",
+      "limit_price": "136.72",
       "order_class": "bracket",
-      "take_profit_limit_price": "138.00",
-      "stop_loss_stop_price": "131.10",
-      "why": "opening-range breakout on SPCX: 21 shares, bound by your $50 max loss per trade (21 x 2.30 = $48.30 at the stop)",
+      "take_profit_limit_price": "143.72",
+      "stop_loss_stop_price": "133.22",
+      "why": "opening-range breakout on SPCX: 14 shares, bound by your $50 max loss per trade (14 x 3.50 = $49 at the stop)",
       "plan": {
-        "entry": 133.4,
-        "stop": 131.1,
-        "target": 138.0,
-        "risk_per_share": 2.3,
-        "max_loss": 48.3,
+        "entry": 136.72,
+        "stop": 133.22,
+        "target": 143.72,
+        "risk_per_share": 3.5,
+        "max_loss": 49.0,
         "setup": "orb",
-        "entry_time": "10:00 AM",
+        "entry_time": "9:55 AM",
         "flat_by": "15:40"
       }
     }

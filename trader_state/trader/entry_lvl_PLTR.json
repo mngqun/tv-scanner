@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "PLTR",
+  "setup": "level",
+  "side": "buy",
+  "date": "2026-11-30",
+  "status": "waiting",
+  "time": null,
+  "bar_start": null,
+  "bar_index": null,
+  "price": null,
+  "level": 173.22,
+  "interval": "5m",
+  "opening_range": {
+    "high": 174.17,
+    "low": 171.53,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-11-30T15:24:25Z",
+  "reason": "last close $172.33 (10:15 bar), $0.89 under the level $173.22 (-0.51%)"
+}

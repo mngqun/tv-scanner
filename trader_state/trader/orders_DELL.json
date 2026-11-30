@@ -1,31 +1,31 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-27T15:23:47Z",
+  "created_at": "2026-11-30T15:24:15Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (DELL orb 2026-11-27)",
+  "source": "trader/plan.json (DELL orb 2026-11-30)",
   "orders": [
     {
       "symbol": "DELL",
       "side": "buy",
-      "qty": "6",
+      "qty": "7",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "311.30",
+      "limit_price": "336.45",
       "order_class": "bracket",
-      "take_profit_limit_price": "327.84",
-      "stop_loss_stop_price": "303.03",
-      "why": "opening-range breakout on DELL: 6 shares, bound by your $50 max loss per trade (6 x 8.27 = $49.62 at the stop)",
+      "take_profit_limit_price": "349.25",
+      "stop_loss_stop_price": "330.05",
+      "why": "opening-range breakout on DELL: 7 shares, bound by your $50 max loss per trade (7 x 6.40 = $44.80 at the stop)",
       "plan": {
-        "entry": 311.3,
-        "stop": 303.03,
-        "target": 327.84,
-        "risk_per_share": 8.27,
-        "max_loss": 49.62,
+        "entry": 336.45,
+        "stop": 330.05,
+        "target": 349.25,
+        "risk_per_share": 6.4,
+        "max_loss": 44.8,
         "setup": "orb",
-        "entry_time": "10:05 AM",
-        "flat_by": "12:40"
+        "entry_time": "9:50 AM",
+        "flat_by": "15:40"
       }
     }
   ]
