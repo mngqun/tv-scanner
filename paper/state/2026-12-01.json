@@ -35,7 +35,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -63,7 +64,9 @@
   "[B] close scan-B-2026-12-01-GOOGL 13 (flat-by, day) -> 200",
   "[B] close scan-B-2026-12-01-INTC 35 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-01-XOM 30 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-01-MA 7 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-01-MA 7 (flat-by, day) -> 200",
+  "[B] close rulec-B-2026-12-01-CBRS 4 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] close rulec-B-2026-12-01-YPF 27 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "placed": [
   {
@@ -981,5 +984,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2
 }
