@@ -518,11 +518,11 @@
     "id": "470cf96e-7ab0-40f3-8e96-f5b6d31b1717",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 11.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 11.0,
+    "avg": 345.2,
+    "filled_at": "2026-12-01T17:53:05.860443902Z",
     "stop_price": null,
     "limit_price": "345.17",
     "tif": "day"
@@ -531,7 +531,7 @@
     "id": "1d187c54-e122-43bd-9356-1500e61b3e14",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -542,8 +542,10 @@
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 11.0
+  "exit_filled": 11.0,
+  "remaining": 0.0,
+  "t1_reached": true,
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-01-TSLA",
@@ -690,7 +692,7 @@
     "id": "b25ed13c-d11a-4d91-9020-ee32b8961569",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 18.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -703,19 +705,20 @@
     "id": "9e0f4596-72eb-446b-909f-f6e803cdddb6",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "filled",
     "qty": 18.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 18.0,
+    "avg": 137.302778,
+    "filled_at": "2026-12-01T18:00:22.125133117Z",
     "stop_price": "137.32",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 18.0
+  "exit_filled": 18.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-01-GOOGL",
