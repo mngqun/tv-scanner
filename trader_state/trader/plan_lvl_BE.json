@@ -1,0 +1,30 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "BE",
+  "side": "buy",
+  "date": "2026-12-01",
+  "setup": "level",
+  "entry": 227.0,
+  "entry_time": "9:45 AM",
+  "entry_bar": 2,
+  "interval": "5m",
+  "opening_range": {
+    "high": 227.68,
+    "low": 208.68,
+    "minutes": 15
+  },
+  "stop": 207.52,
+  "stop_rule": "atr",
+  "stop_label": "2 x ATR(3) under the entry",
+  "target": 265.96,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 19.48,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "ATR $9.7383 over the 3 bars to the entry (fewer than 14 so far), rounded down",
+  "created_at": "2026-12-01T15:24:07Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it.",
+  "atr": 9.7383,
+  "atr_bars": 3
+}

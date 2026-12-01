@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-25T15:24:11Z",
+  "created_at": "2026-12-01T15:24:00Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (META orb 2026-11-25)",
+  "source": "trader/plan.json (META orb 2026-12-01)",
   "orders": [
     {
       "symbol": "META",
       "side": "buy",
-      "qty": "4",
+      "qty": "7",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "585.39",
+      "limit_price": "642.10",
       "order_class": "bracket",
-      "take_profit_limit_price": "609.03",
-      "stop_loss_stop_price": "573.57",
-      "why": "opening-range breakout on META: 4 shares, bound by your $50 max loss per trade (4 x 11.82 = $47.28 at the stop)",
+      "take_profit_limit_price": "655.34",
+      "stop_loss_stop_price": "635.48",
+      "why": "opening-range breakout on META: 7 shares, bound by your $50 max loss per trade (7 x 6.62 = $46.34 at the stop)",
       "plan": {
-        "entry": 585.39,
-        "stop": 573.57,
-        "target": 609.03,
-        "risk_per_share": 11.82,
-        "max_loss": 47.28,
+        "entry": 642.1,
+        "stop": 635.48,
+        "target": 655.34,
+        "risk_per_share": 6.62,
+        "max_loss": 46.34,
         "setup": "orb",
-        "entry_time": "10:00 AM",
+        "entry_time": "9:50 AM",
         "flat_by": "15:40"
       }
     }

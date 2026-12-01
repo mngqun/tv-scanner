@@ -3,20 +3,20 @@
   "symbol": "GOOGL",
   "setup": "level",
   "side": "buy",
-  "date": "2026-11-24",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 285.14,
+  "date": "2026-12-01",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 296.35,
+  "level": 296.0,
   "interval": "5m",
   "opening_range": {
-    "high": 281.39,
-    "low": 277.03,
+    "high": 297.36,
+    "low": 294.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-24T15:23:57Z",
-  "reason": "last close $279.85 (10:15 bar), $5.29 under the level $285.14 (-1.86%)"
+  "checked_at": "2026-12-01T15:24:04Z",
+  "reason": "the 9:40 bar closed above the level"
 }
