@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-01T09:34:20+00:00",
- "generated_new_york": "2026-12-01T04:34:20-05:00",
+ "generated_utc": "2026-12-01T10:11:45+00:00",
+ "generated_new_york": "2026-12-01T05:11:45-05:00",
  "source": "Cboe delayed quotes (cdn.cboe.com), ~15 min delayed",
  "criteria": {
   "min_dte": 2,
@@ -120,6 +120,7 @@
   "AXP": "HTTPError: HTTP Error 403: Forbidden",
   "HPE": "HTTPError: HTTP Error 403: Forbidden",
   "OKTA": "HTTPError: HTTP Error 403: Forbidden",
+  "SMMT": "HTTPError: HTTP Error 403: Forbidden",
   "WY": "HTTPError: HTTP Error 403: Forbidden",
   "UBER": "HTTPError: HTTP Error 403: Forbidden",
   "GLW": "HTTPError: HTTP Error 403: Forbidden",
@@ -129,7 +130,6 @@
   "HOOD": "HTTPError: HTTP Error 403: Forbidden",
   "MS": "HTTPError: HTTP Error 403: Forbidden",
   "NEE": "HTTPError: HTTP Error 403: Forbidden",
-  "CMCSA": "HTTPError: HTTP Error 403: Forbidden",
-  "PGR": "HTTPError: HTTP Error 403: Forbidden"
+  "CMCSA": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
