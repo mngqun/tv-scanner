@@ -9,7 +9,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -181,6 +182,74 @@
   "placed": [
    "CBRS",
    "YPF"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 644,
+   "fetched": 644,
+   "illiquid": 0,
+   "short": 0,
+   "scanned": 644,
+   "hits": 107
+  },
+  "hits": 107,
+  "picks": [
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 417.0,
+    "prev_close": 413.7300109863281,
+    "sector": "Consumer Durables"
+   },
+   {
+    "symbol": "SPCX",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 138.5,
+    "prev_close": 137.9199981689453,
+    "sector": "Communications"
+   },
+   {
+    "symbol": "GOOGL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 296.0,
+    "prev_close": 295.1600036621094,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "AMZN",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 261.19,
+    "prev_close": 258.739990234375,
+    "sector": "Retail Trade"
+   },
+   {
+    "symbol": "INTC",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 59.57,
+    "prev_close": 59.20000076293945,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "BE",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 194.8,
+    "prev_close": 192.4199981689453,
+    "sector": "Electronic Technology"
+   }
   ]
  }
 }
