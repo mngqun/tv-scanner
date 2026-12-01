@@ -173,16 +173,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 4.0,
+  "entry_avg": 449.8125,
+  "filled_at": "2026-12-01T15:31:44.70396434Z",
   "legs": [
    {
     "id": "78386ac0-a9fc-4b4d-9af6-80106c2de800",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 4.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -207,7 +207,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 4.0
  },
  {
   "id": "orb-B-2026-12-01-TSLA",
@@ -257,16 +257,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 11.0,
+  "entry_avg": 420.58,
+  "filled_at": "2026-12-01T15:26:04.957790159Z",
   "legs": [
    {
     "id": "5da3f1fb-9704-4a9c-9d44-c579394d1292",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -291,7 +291,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 11.0
  },
  {
   "id": "orb-B-2026-12-01-GOOGL",
@@ -424,16 +424,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 16.0,
+  "entry_avg": 256.7,
+  "filled_at": "2026-12-01T15:37:16.657317587Z",
   "legs": [
    {
     "id": "550e9ff9-2d66-4035-a63b-3840b5012b56",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 16.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -458,7 +458,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 16.0
  },
  {
   "id": "orb-B-2026-12-01-AVGO",
@@ -509,16 +509,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 11.0,
+  "entry_avg": 336.895455,
+  "filled_at": "2026-12-01T15:31:38.508545141Z",
   "legs": [
    {
     "id": "470cf96e-7ab0-40f3-8e96-f5b6d31b1717",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -543,7 +543,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 11.0
  },
  {
   "id": "scan-B-2026-12-01-TSLA",
@@ -595,16 +595,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 5.0,
+  "entry_avg": 419.222,
+  "filled_at": "2026-12-01T15:28:41.725382547Z",
   "legs": [
    {
     "id": "c3c98815-9225-446f-84ab-e30a55265746",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 5.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -629,7 +629,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 5.0
  },
  {
   "id": "scan-B-2026-12-01-SPCX",
@@ -768,16 +768,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 13.0,
+  "entry_avg": 296.68,
+  "filled_at": "2026-12-01T15:29:12.619033487Z",
   "legs": [
    {
     "id": "bcf36f09-8ac6-49f8-94d8-3e0cf622906d",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 13.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -802,7 +802,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 13.0
  },
  {
   "id": "scan-B-2026-12-01-INTC",
@@ -854,16 +854,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 35.0,
+  "entry_avg": 60.573142,
+  "filled_at": "2026-12-01T15:31:39.579965814Z",
   "legs": [
    {
     "id": "9be7f85f-9640-4d0a-9c60-8f659761d71d",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 35.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -888,7 +888,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 35.0
  },
  {
   "id": "scan-B-2026-12-01-BE",
@@ -1160,16 +1160,16 @@
   "sessions": [
    "2026-12-01"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 7.0,
+  "entry_avg": 662.55,
+  "filled_at": "2026-12-01T15:27:11.097828923Z",
   "legs": [
    {
     "id": "4fef660e-7a01-4604-903a-c4eadddfbc85",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 7.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -1194,6 +1194,6 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 7.0
  }
 ]
