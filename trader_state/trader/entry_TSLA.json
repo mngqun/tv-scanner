@@ -3,20 +3,20 @@
   "symbol": "TSLA",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 420.52,
-  "level": 419.3,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 422.18,
+  "level": 422.0,
   "interval": "5m",
   "opening_range": {
-    "high": 419.3,
-    "low": 413.13,
+    "high": 422.0,
+    "low": 415.48,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T15:23:52Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-02T15:24:03Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

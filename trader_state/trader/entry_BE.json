@@ -3,20 +3,20 @@
   "symbol": "BE",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-11",
+  "date": "2026-12-02",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 208.16,
-  "level": 206.5,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 222.97,
+  "level": 221.63,
   "interval": "5m",
   "opening_range": {
-    "high": 206.5,
-    "low": 199.0,
+    "high": 221.63,
+    "low": 214.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-11T15:23:50Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-02T15:24:09Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

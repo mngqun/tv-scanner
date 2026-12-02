@@ -3,20 +3,20 @@
   "symbol": "LLY",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-24",
+  "date": "2026-12-02",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 1409.6,
-  "level": 1407.42,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 1418.31,
+  "level": 1417.54,
   "interval": "5m",
   "opening_range": {
-    "high": 1407.42,
-    "low": 1369.84,
+    "high": 1417.54,
+    "low": 1390.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-24T15:23:50Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-02T15:24:12Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
