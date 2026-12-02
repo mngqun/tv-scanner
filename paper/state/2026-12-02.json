@@ -14,7 +14,8 @@
   "10:52",
   "11:07",
   "11:22",
-  "11:24"
+  "11:24",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -24,7 +25,10 @@
   "[B] placed orb long BE x20 stop_limit stop 218.09 tgt 232.73 -> 200 ",
   "[B] placed orb long DELL x9 stop_limit stop 345.08 tgt 375.89 -> 200 ",
   "[B] placed scan long MU x3 stop_limit stop 715.1 tgt 802.13 -> 200 ",
-  "[B] placed orb_short short AMZN x17 stop_limit stop 265.1 tgt 256.73 -> 200 "
+  "[B] placed orb_short short AMZN x17 stop_limit stop 265.1 tgt 256.73 -> 200 ",
+  "[B] cancel unfilled entry orb-B-2026-12-02-MU (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-02-DELL (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-02-MU (filled 0.0)"
  ],
  "rulec": {
   "at": "09:37",
