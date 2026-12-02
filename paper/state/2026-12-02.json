@@ -37,7 +37,8 @@
   "15:37",
   "15:41",
   "15:47",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [],
  "log": [
@@ -54,7 +55,8 @@
   "[B] close orb-B-2026-12-02-TSLA 11 (flat-by, day) -> 200",
   "[B] close orb-B-2026-12-02-SPCX 36 (flat-by, day) -> 200",
   "[B] close orb-B-2026-12-02-BE 20 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-02-AMZN 17 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-02-AMZN 17 (flat-by, day) -> 200",
+  "ledger 2026-12-02: 4 legs closed, 3 unfilled, 0 still open"
  ],
  "rulec": {
   "at": "09:37",
@@ -848,5 +850,221 @@
   ],
   "news_status": 0
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-02",
+   "closed_day": "2026-12-02",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-02-TSLA",
+   "base": "orb-B-2026-12-02-TSLA",
+   "symbol": "TSLA",
+   "side": "long",
+   "qty": 11.0,
+   "entry_type": "limit",
+   "plan_entry": 422.18,
+   "stop": 418.74,
+   "target": 429.06,
+   "avg_entry": 422.460909,
+   "avg_exit": 427.12,
+   "exit": "flat-by",
+   "pnl": 51.25,
+   "planned_risk": 37.84,
+   "R": 1.354,
+   "slippage_R": 0.082,
+   "filled_at": "2026-12-02T15:55:49.916046997Z",
+   "exited_at": "2026-12-02T20:41:22.083890363Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Consumer Durables",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 23.7 % vs stop first 60.1 %).",
+    "tm_hist": {
+     "triggered": 34,
+     "target": 2,
+     "stop": 16,
+     "avg_R": -0.192
+    },
+    "risk": "PASS",
+    "news": [
+     "deal: Ford CEO Says Its $30,000 EV Will Be \u201cFully Competitive With BYD.\u201d Congress Just",
+     "deal: Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Ver"
+    ],
+    "trigger": "10:15 AM",
+    "setups": null
+   },
+   "mfe_R": 1.57,
+   "mae_R": 0.31,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-02",
+   "closed_day": "2026-12-02",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-02-SPCX",
+   "base": "orb-B-2026-12-02-SPCX",
+   "symbol": "SPCX",
+   "side": "long",
+   "qty": 36.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 137.95,
+   "stop": 136.29,
+   "target": 141.27,
+   "avg_entry": 137.953333,
+   "avg_exit": 139.98,
+   "exit": "flat-by",
+   "pnl": 72.96,
+   "planned_risk": 59.76,
+   "R": 1.221,
+   "slippage_R": 0.002,
+   "filled_at": "2026-12-02T16:01:24.40205454Z",
+   "exited_at": "2026-12-02T20:41:25.205865969Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Communications",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 24.2 % vs stop first 63.2 %).",
+    "tm_hist": {
+     "triggered": 33,
+     "target": 4,
+     "stop": 15,
+     "avg_R": -0.175
+    },
+    "risk": "PASS",
+    "news": [
+     "deal: SpaceX-Tesla Merger May Be Surprisingly Easy to Pull Off, Merger Expert Says",
+     "deal: Musk Says Joining Tesla and SpaceX Is \u201cA Good Idea\u201d\u2014The Hidden Clue Is What Come",
+     "deal: SpaceX Stock Falls as Ukraine Groups Challenge Musk's Starlink Deal With the FCC",
+     "deal: How Much Could SpaceX Pay for Tesla Stock in a Merger?"
+    ],
+    "trigger": "9:50 AM",
+    "setups": null
+   },
+   "mfe_R": 1.4,
+   "mae_R": 0.29,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-02",
+   "closed_day": "2026-12-02",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-02-BE",
+   "base": "orb-B-2026-12-02-BE",
+   "symbol": "BE",
+   "side": "long",
+   "qty": 20.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 222.97,
+   "stop": 218.09,
+   "target": 232.73,
+   "avg_entry": 222.996,
+   "avg_exit": 227.82,
+   "exit": "flat-by",
+   "pnl": 96.48,
+   "planned_risk": 97.6,
+   "R": 0.989,
+   "slippage_R": 0.005,
+   "filled_at": "2026-12-02T15:52:23.205999163Z",
+   "exited_at": "2026-12-02T20:41:22.712058156Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Electronic Technology",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 20.5 % vs stop first 62.2 %).",
+    "tm_hist": {
+     "triggered": 35,
+     "target": 0,
+     "stop": 16,
+     "avg_R": -0.261
+    },
+    "risk": "PASS",
+    "news": [
+     "deal: Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
+     "deal: BE Stock Hits Over 1-Month High On SpaceX Deal Buzz \u2014 Ross Gerber Calls Bloom \u2018C",
+     "deal: Hut 8\u2019s Most Lucrative AI Deal Yet and SpaceX Eyes 4.3 GW of Bloom Energy Fuel C"
+    ],
+    "trigger": "9:50 AM",
+    "setups": null
+   },
+   "mfe_R": 1.37,
+   "mae_R": 0.32,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-02",
+   "closed_day": "2026-12-02",
+   "account": "B",
+   "arm": "orb_short",
+   "setup": "orb_breakdown",
+   "id": "orbs-B-2026-12-02-AMZN",
+   "base": "orbs-B-2026-12-02-AMZN",
+   "symbol": "AMZN",
+   "side": "short",
+   "qty": 17.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 262.31,
+   "stop": 265.1,
+   "target": 256.73,
+   "avg_entry": 262.24,
+   "avg_exit": 261.5318,
+   "exit": "flat-by",
+   "pnl": 12.04,
+   "planned_risk": 47.43,
+   "R": 0.254,
+   "slippage_R": 0.025,
+   "filled_at": "2026-12-02T15:28:14.569311176Z",
+   "exited_at": "2026-12-02T20:41:23.10059203Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Retail Trade",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "trigger": "10:05",
+    "earnings_today": false
+   },
+   "mfe_R": 0.48,
+   "mae_R": 0.44,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "orb-B-2026-12-02-MU",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "MU",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-02-DELL",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "DELL",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-02-MU",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MU",
+   "status": "canceled"
+  }
+ ]
 }
