@@ -34,7 +34,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -47,7 +48,11 @@
   "[B] placed orb_short short AMZN x17 stop_limit stop 265.1 tgt 256.73 -> 200 ",
   "[B] cancel unfilled entry orb-B-2026-12-02-MU (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-02-DELL (filled 0.0)",
-  "[B] cancel unfilled entry scan-B-2026-12-02-MU (filled 0.0)"
+  "[B] cancel unfilled entry scan-B-2026-12-02-MU (filled 0.0)",
+  "[B] close orb-B-2026-12-02-TSLA 11 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-02-SPCX 36 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-02-BE 20 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-02-AMZN 17 (flat-by, day) -> 200"
  ],
  "rulec": {
   "at": "09:37",
@@ -840,5 +845,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }
