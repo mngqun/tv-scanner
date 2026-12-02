@@ -7,7 +7,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [],
@@ -137,5 +138,73 @@
    }
   ],
   "placed": []
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 649,
+   "fetched": 649,
+   "illiquid": 0,
+   "short": 0,
+   "scanned": 649,
+   "hits": 148
+  },
+  "hits": 148,
+  "picks": [
+   {
+    "symbol": "MU",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 738.3,
+    "prev_close": 731.5800170898438,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 425.66,
+    "prev_close": 424.4599914550781,
+    "sector": "Consumer Durables"
+   },
+   {
+    "symbol": "GOOGL",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 301.68,
+    "prev_close": 299.9800109863281,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "AVGO",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 346.06,
+    "prev_close": 341.8599853515625,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SNDK",
+    "setups": [
+     "oversold"
+    ],
+    "level": 105.85,
+    "prev_close": 94.3949966430664,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "META",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 652.55,
+    "prev_close": 647.969970703125,
+    "sector": "Technology Services"
+   }
+  ]
  }
 }
