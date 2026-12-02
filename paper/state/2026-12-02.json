@@ -5,8 +5,136 @@
   "07:37",
   "08:02",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "BEN",
+    "why": "gap 0.06% / 0.02 ATR"
+   },
+   {
+    "symbol": "WPM",
+    "why": "gap 1.81% / 0.40 ATR"
+   },
+   {
+    "symbol": "YPF",
+    "why": "gap 2.62% / 0.48 ATR"
+   },
+   {
+    "symbol": "SMMT",
+    "why": "gap 2.85% / 0.33 ATR"
+   },
+   {
+    "symbol": "SKM",
+    "why": "gap 2.32% / 0.42 ATR"
+   },
+   {
+    "symbol": "NEM",
+    "why": "gap 2.62% / 0.59 ATR"
+   },
+   {
+    "symbol": "PINS",
+    "why": "gap 1.83% / 0.37 ATR"
+   },
+   {
+    "symbol": "TRU",
+    "why": "gap 3.32% / 1.00 ATR"
+   },
+   {
+    "symbol": "TEAM",
+    "why": "gap 1.70% / 0.32 ATR"
+   },
+   {
+    "symbol": "GFI",
+    "why": "gap 2.19% / 0.45 ATR"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap 2.30% / 0.55 ATR"
+   },
+   {
+    "symbol": "EQH",
+    "why": "gap 0.57% / 0.19 ATR"
+   },
+   {
+    "symbol": "WMB",
+    "why": "gap 0.89% / 0.34 ATR"
+   },
+   {
+    "symbol": "AGI",
+    "why": "gap 1.95% / 0.43 ATR"
+   },
+   {
+    "symbol": "GPN",
+    "why": "gap 2.32% / 0.45 ATR"
+   },
+   {
+    "symbol": "AU",
+    "why": "gap 2.02% / 0.38 ATR"
+   },
+   {
+    "symbol": "CME",
+    "why": "gap 0.94% / 0.49 ATR"
+   },
+   {
+    "symbol": "LEN",
+    "why": "gap 0.98% / 0.26 ATR"
+   },
+   {
+    "symbol": "RBA",
+    "why": "gap 1.05% / 0.42 ATR"
+   },
+   {
+    "symbol": "NVS",
+    "why": "gap 1.89% / 0.95 ATR"
+   },
+   {
+    "symbol": "AEM",
+    "why": "gap 2.15% / 0.46 ATR"
+   },
+   {
+    "symbol": "INCY",
+    "why": "gap 0.34% / 0.11 ATR"
+   },
+   {
+    "symbol": "PAAS",
+    "why": "gap 1.90% / 0.37 ATR"
+   },
+   {
+    "symbol": "BSY",
+    "why": "gap 0.52% / 0.17 ATR"
+   },
+   {
+    "symbol": "TTWO",
+    "why": "gap 1.56% / 0.27 ATR"
+   },
+   {
+    "symbol": "TW",
+    "why": "gap -0.20% / -0.10 ATR"
+   },
+   {
+    "symbol": "TTE",
+    "why": "gap 1.59% / 0.98 ATR"
+   },
+   {
+    "symbol": "TRGP",
+    "why": "gap 0.15% / 0.05 ATR"
+   },
+   {
+    "symbol": "CHYM",
+    "why": "gap 1.00% / 0.25 ATR"
+   },
+   {
+    "symbol": "AMGN",
+    "why": "gap 1.38% / 0.54 ATR"
+   }
+  ],
+  "placed": []
+ }
 }
