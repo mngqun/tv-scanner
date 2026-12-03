@@ -3,20 +3,20 @@
   "symbol": "AMAT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-17",
+  "date": "2026-12-03",
   "status": "triggered",
   "time": "10:00 AM",
   "bar_start": "09:55",
   "bar_index": 5,
-  "price": 355.0,
-  "level": 354.29,
+  "price": 336.03,
+  "level": 335.91,
   "interval": "5m",
   "opening_range": {
-    "high": 354.29,
-    "low": 348.84,
+    "high": 335.91,
+    "low": 330.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-17T15:23:48Z",
+  "checked_at": "2026-12-03T15:23:59Z",
   "reason": "the 9:55 bar closed above the range high"
 }

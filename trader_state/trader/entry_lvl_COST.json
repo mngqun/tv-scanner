@@ -3,20 +3,20 @@
   "symbol": "COST",
   "setup": "level",
   "side": "buy",
-  "date": "2026-11-19",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 1113.81,
+  "date": "2026-12-03",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 1101.31,
+  "level": 1094.04,
   "interval": "5m",
   "opening_range": {
-    "high": 1094.32,
-    "low": 1087.29,
+    "high": 1101.43,
+    "low": 1083.96,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-19T15:23:59Z",
-  "reason": "last close $1091.52 (10:15 bar), $22.29 under the level $1113.81 (-2.00%)"
+  "checked_at": "2026-12-03T15:24:02Z",
+  "reason": "the 9:40 bar closed above the level"
 }

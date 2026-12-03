@@ -1,10 +1,10 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-27T15:23:51Z",
+  "created_at": "2026-12-03T15:23:57Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (V orb 2026-11-27)",
+  "source": "trader/plan.json (V orb 2026-12-03)",
   "orders": [
     {
       "symbol": "V",
@@ -12,20 +12,20 @@
       "qty": "11",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "427.89",
+      "limit_price": "427.70",
       "order_class": "bracket",
-      "take_profit_limit_price": "432.85",
-      "stop_loss_stop_price": "425.41",
-      "why": "opening-range breakout on V: 11 shares, bound by your position cap (11 x 2.48 = $27.28 at the stop)",
+      "take_profit_limit_price": "432.34",
+      "stop_loss_stop_price": "425.38",
+      "why": "opening-range breakout on V: 11 shares, bound by your position cap (11 x 2.32 = $25.52 at the stop)",
       "plan": {
-        "entry": 427.89,
-        "stop": 425.41,
-        "target": 432.85,
-        "risk_per_share": 2.48,
-        "max_loss": 27.28,
+        "entry": 427.7,
+        "stop": 425.38,
+        "target": 432.34,
+        "risk_per_share": 2.32,
+        "max_loss": 25.52,
         "setup": "orb",
-        "entry_time": "9:50 AM",
-        "flat_by": "12:40"
+        "entry_time": "10:05 AM",
+        "flat_by": "15:40"
       }
     }
   ]

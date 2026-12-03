@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-30T15:24:20Z",
+  "created_at": "2026-12-03T15:23:55Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (GEV orb 2026-11-30)",
+  "source": "trader/plan.json (GEV orb 2026-12-03)",
   "orders": [
     {
       "symbol": "GEV",
       "side": "buy",
-      "qty": "4",
+      "qty": "5",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "770.75",
+      "limit_price": "849.00",
       "order_class": "bracket",
-      "take_profit_limit_price": "790.89",
-      "stop_loss_stop_price": "760.68",
-      "why": "opening-range breakout on GEV: 4 shares, bound by your $50 max loss per trade (4 x 10.07 = $40.28 at the stop)",
+      "take_profit_limit_price": "868.30",
+      "stop_loss_stop_price": "839.35",
+      "why": "opening-range breakout on GEV: 5 shares, bound by your position cap (5 x 9.65 = $48.25 at the stop)",
       "plan": {
-        "entry": 770.75,
-        "stop": 760.68,
-        "target": 790.89,
-        "risk_per_share": 10.07,
-        "max_loss": 40.28,
+        "entry": 849.0,
+        "stop": 839.35,
+        "target": 868.3,
+        "risk_per_share": 9.65,
+        "max_loss": 48.25,
         "setup": "orb",
-        "entry_time": "9:55 AM",
+        "entry_time": "10:10 AM",
         "flat_by": "15:40"
       }
     }

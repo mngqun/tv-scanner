@@ -3,20 +3,20 @@
   "symbol": "PANW",
   "setup": "level",
   "side": "buy",
-  "date": "2026-11-20",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 370.0,
+  "date": "2026-12-03",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 461.8,
+  "level": 407.05,
   "interval": "5m",
   "opening_range": {
-    "high": 366.79,
-    "low": 347.32,
+    "high": 465.95,
+    "low": 444.91,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-20T15:23:58Z",
-  "reason": "last close $350.54 (10:15 bar), $19.46 under the level $370.00 (-5.26%)"
+  "checked_at": "2026-12-03T15:24:00Z",
+  "reason": "the 9:40 bar closed above the level"
 }
