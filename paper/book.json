@@ -961,16 +961,16 @@
   "sessions": [
    "2026-12-03"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 8.0,
+  "entry_avg": 238.37,
+  "filled_at": "2026-12-03T15:38:44.819301389Z",
   "legs": [
    {
     "id": "c74cb870-7e7f-45ae-8767-1332318df459",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 8.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -995,7 +995,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 8.0
  },
  {
   "id": "orbs-B-2026-12-03-JNJ",
