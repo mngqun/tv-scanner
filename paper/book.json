@@ -208,18 +208,18 @@
     "id": "38ebf4be-1002-4e01-b691-238b571e3448",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 41.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 41.0,
+    "avg": 101.280487,
+    "filled_at": "2026-12-03T20:41:36.564763332Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 41.0,
+  "exit_filled": 41.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "38ebf4be-1002-4e01-b691-238b571e3448"
   ],
@@ -232,7 +232,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-03-NBIS",
@@ -572,18 +573,18 @@
     "id": "cab33cef-9b8b-4d55-94d1-9f560e8b3571",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 11.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 11.0,
+    "avg": 429.611818,
+    "filled_at": "2026-12-03T20:41:35.901047522Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 11.0,
+  "exit_filled": 11.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "cab33cef-9b8b-4d55-94d1-9f560e8b3571"
   ],
@@ -596,7 +597,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-03-COST",
@@ -681,18 +683,18 @@
     "id": "55737b9b-57ce-406c-a72b-f08c5b4c4cff",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 4.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 4.0,
+    "avg": 1097.47,
+    "filled_at": "2026-12-03T20:41:35.575115062Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 4.0,
+  "exit_filled": 4.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "55737b9b-57ce-406c-a72b-f08c5b4c4cff"
   ],
@@ -705,7 +707,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-03-COST",
@@ -792,18 +795,18 @@
     "id": "65a10c98-334e-4c25-ac44-81dfa0a6a0ce",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 4.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 4.0,
+    "avg": 1097.47,
+    "filled_at": "2026-12-03T20:41:36.595144429Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 4.0,
+  "exit_filled": 4.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "65a10c98-334e-4c25-ac44-81dfa0a6a0ce"
   ],
@@ -816,7 +819,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-03-AAPL",
@@ -892,18 +896,18 @@
     "id": "1d9e2f0f-2d3b-4cc5-a391-93c70c2ef86f",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 14.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 14.0,
+    "avg": 345.85,
+    "filled_at": "2026-12-03T20:41:38.510560044Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 14.0,
+  "exit_filled": 14.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "1d9e2f0f-2d3b-4cc5-a391-93c70c2ef86f"
   ],
@@ -916,7 +920,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-03-META",
@@ -1216,18 +1221,18 @@
     "id": "dd00b024-7747-4872-8f16-f22677ec3d2b",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 18.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 18.0,
+    "avg": 264.39,
+    "filled_at": "2026-12-03T20:41:42.214543137Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 18.0,
+  "exit_filled": 18.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "dd00b024-7747-4872-8f16-f22677ec3d2b"
   ],
@@ -1240,7 +1245,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-03-MSTR",
