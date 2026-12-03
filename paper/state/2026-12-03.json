@@ -35,7 +35,8 @@
   "15:22",
   "15:37",
   "15:41",
-  "15:43"
+  "15:43",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -64,7 +65,9 @@
   "[B] close orb-B-2026-12-03-COST 4 (flat-by, day) -> 200",
   "[B] close scan-B-2026-12-03-COST 4 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-03-AAPL 14 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-03-JNJ 18 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-03-JNJ 18 (flat-by, day) -> 200",
+  "[B] close rulec-B-2026-12-03-PANW 2 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] close rulec-B-2026-12-03-NET 2 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "placed": [
   {
@@ -1013,5 +1016,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 2
+ "close_pass": 3
 }

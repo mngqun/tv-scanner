@@ -48,7 +48,7 @@
     "id": "a977f16d-b2c0-4527-a2e5-0c6b47710d5d",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 2.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -58,9 +58,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "f30f0220-5147-4ee3-97ba-3ae4cd8e52f7",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 2.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 2.0
+  "remaining": 2.0,
+  "exit_order_ids": [
+   "f30f0220-5147-4ee3-97ba-3ae4cd8e52f7"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-03 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 2,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "rulec-B-2026-12-03-NET",
@@ -111,7 +138,7 @@
     "id": "dc4d4828-9971-453f-882f-65784664980a",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 2.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -121,9 +148,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "ec9ffc07-c052-48bc-9f3a-e4e3f233e922",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 2.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 2.0
+  "remaining": 2.0,
+  "exit_order_ids": [
+   "ec9ffc07-c052-48bc-9f3a-e4e3f233e922"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-03 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 2,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-03-SNDK",
