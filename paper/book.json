@@ -39,16 +39,16 @@
   "sessions": [
    "2026-12-03"
   ],
-  "entry_status": "partially_filled",
-  "entry_filled": 1.0,
+  "entry_status": "filled",
+  "entry_filled": 2.0,
   "entry_avg": 460.26,
-  "filled_at": "2026-12-03T14:37:34.319293296Z",
+  "filled_at": "2026-12-03T14:37:34.997208864Z",
   "legs": [
    {
     "id": "a977f16d-b2c0-4527-a2e5-0c6b47710d5d",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 2.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -60,7 +60,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 1.0
+  "remaining": 2.0
  },
  {
   "id": "rulec-B-2026-12-03-NET",
@@ -111,7 +111,7 @@
     "id": "dc4d4828-9971-453f-882f-65784664980a",
     "type": "stop",
     "side": "buy",
-    "status": "pending_new",
+    "status": "new",
     "qty": 2.0,
     "filled_qty": 0.0,
     "avg": null,
