@@ -5,7 +5,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -228,6 +229,74 @@
   "placed": [
    "PANW",
    "NET"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 649,
+   "fetched": 649,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 648,
+   "hits": 159
+  },
+  "hits": 159,
+  "picks": [
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 427.86,
+    "prev_close": 424.5899963378906,
+    "sector": "Consumer Durables"
+   },
+   {
+    "symbol": "LLY",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 1423.5,
+    "prev_close": 1410.550048828125,
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "PANW",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 407.05,
+    "prev_close": 404.5799865722656,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PLTR",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 184.36,
+    "prev_close": 183.83999633789062,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "INSM",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 171.31,
+    "prev_close": 170.60000610351562,
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "COST",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 1094.04,
+    "prev_close": 1090.2900390625,
+    "sector": "Retail Trade"
+   }
   ]
  }
 }
