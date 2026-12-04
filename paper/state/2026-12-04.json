@@ -8,7 +8,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -161,6 +162,74 @@
   ],
   "placed": [
    "RELX"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 651,
+   "fetched": 651,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 650,
+   "hits": 160
+  },
+  "hits": 160,
+  "picks": [
+   {
+    "symbol": "AMD",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 492.77,
+    "prev_close": 490.42999267578125,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 430.5,
+    "prev_close": 424.760009765625,
+    "sector": "Consumer Durables"
+   },
+   {
+    "symbol": "SNDK",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 102.91,
+    "prev_close": 101.12000274658203,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "INTC",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 63.92,
+    "prev_close": 63.060001373291016,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "TSM",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 381.87,
+    "prev_close": 376.04998779296875,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "DELL",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 387.49,
+    "prev_close": 376.17999267578125,
+    "sector": "Electronic Technology"
+   }
   ]
  }
 }
