@@ -108,16 +108,16 @@
   "sessions": [
    "2026-12-04"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 9.0,
+  "entry_avg": 531.596667,
+  "filled_at": "2026-12-04T15:25:19.206833303Z",
   "legs": [
    {
     "id": "5fc50d72-28b1-403d-8e4c-8eee4f040168",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 9.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -142,7 +142,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 9.0
  },
  {
   "id": "orbs-B-2026-12-04-ANT",
@@ -254,16 +254,16 @@
   "sessions": [
    "2026-12-04"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 3.0,
+  "entry_avg": 444.26,
+  "filled_at": "2026-12-04T15:24:41.093589799Z",
   "legs": [
    {
     "id": "f19f5aa7-68b0-4675-a494-b38fb7ebd03d",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -288,7 +288,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 3.0
  },
  {
   "id": "orbs-B-2026-12-04-AAPL",
@@ -327,16 +327,16 @@
   "sessions": [
    "2026-12-04"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 14.0,
+  "entry_avg": 347.200714,
+  "filled_at": "2026-12-04T15:25:45.908950118Z",
   "legs": [
    {
     "id": "e1e0c2bc-1c7d-4a47-96d3-002e8ff0ea59",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 14.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -361,6 +361,6 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 14.0
  }
 ]
