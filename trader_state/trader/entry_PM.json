@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "PM",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-04",
+  "status": "triggered",
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 191.64,
+  "level": 191.27,
+  "interval": "5m",
+  "opening_range": {
+    "high": 191.27,
+    "low": 189.86,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-04T15:24:00Z",
+  "reason": "the 9:55 bar closed above the range high"
+}

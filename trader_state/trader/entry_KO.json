@@ -3,20 +3,20 @@
   "symbol": "KO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-05",
+  "date": "2026-12-04",
   "status": "triggered",
   "time": "10:10 AM",
   "bar_start": "10:05",
   "bar_index": 7,
-  "price": 97.19,
-  "level": 96.94,
+  "price": 95.69,
+  "level": 95.6,
   "interval": "5m",
   "opening_range": {
-    "high": 96.94,
-    "low": 95.65,
+    "high": 95.6,
+    "low": 94.81,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-05T15:23:55Z",
+  "checked_at": "2026-12-04T15:23:57Z",
   "reason": "the 10:05 bar closed above the range high"
 }

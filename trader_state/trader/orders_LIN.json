@@ -1,0 +1,32 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-04T15:24:00Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (LIN orb 2026-12-04)",
+  "orders": [
+    {
+      "symbol": "LIN",
+      "side": "buy",
+      "qty": "9",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": "531.59",
+      "order_class": "bracket",
+      "take_profit_limit_price": "535.29",
+      "stop_loss_stop_price": "529.74",
+      "why": "opening-range breakout on LIN: 9 shares, bound by your position cap (9 x 1.85 = $16.65 at the stop)",
+      "plan": {
+        "entry": 531.59,
+        "stop": 529.74,
+        "target": 535.29,
+        "risk_per_share": 1.85,
+        "max_loss": 16.65,
+        "setup": "orb",
+        "entry_time": "10:15 AM",
+        "flat_by": "15:40"
+      }
+    }
+  ]
+}

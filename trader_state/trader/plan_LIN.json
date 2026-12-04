@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "LIN",
+  "side": "buy",
+  "date": "2026-12-04",
+  "setup": "orb",
+  "entry": 531.59,
+  "entry_time": "10:15 AM",
+  "entry_bar": 8,
+  "interval": "5m",
+  "opening_range": {
+    "high": 531.18,
+    "low": 528.3,
+    "minutes": 15
+  },
+  "stop": 529.74,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 535.29,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 1.85,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($531.18 + $528.30) / 2 = $529.74",
+  "created_at": "2026-12-04T15:23:58Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

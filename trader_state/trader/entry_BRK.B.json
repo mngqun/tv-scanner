@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "BRK-B",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-04",
+  "status": "triggered",
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 582.72,
+  "level": 582.04,
+  "interval": "5m",
+  "opening_range": {
+    "high": 582.04,
+    "low": 579.39,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-04T15:23:54Z",
+  "reason": "the 10:05 bar closed above the range high"
+}

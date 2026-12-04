@@ -3,20 +3,20 @@
   "symbol": "AMD",
   "setup": "level",
   "side": "buy",
-  "date": "2026-11-19",
-  "status": "triggered",
-  "time": "9:45 AM",
-  "bar_start": "09:40",
-  "bar_index": 2,
-  "price": 549.71,
-  "level": 532.17,
+  "date": "2026-12-04",
+  "status": "waiting",
+  "time": null,
+  "bar_start": null,
+  "bar_index": null,
+  "price": null,
+  "level": 492.77,
   "interval": "5m",
   "opening_range": {
-    "high": 552.0,
-    "low": 537.09,
+    "high": 465.25,
+    "low": 448.17,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-19T15:23:55Z",
-  "reason": "the 9:40 bar closed above the level"
+  "checked_at": "2026-12-04T15:24:01Z",
+  "reason": "last close $446.29 (10:15 bar), $46.48 under the level $492.77 (-9.43%)"
 }

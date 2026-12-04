@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "LIN",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-04",
+  "status": "triggered",
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 531.59,
+  "level": 531.18,
+  "interval": "5m",
+  "opening_range": {
+    "high": 531.18,
+    "low": 528.3,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-04T15:23:58Z",
+  "reason": "the 10:10 bar closed above the range high"
+}
