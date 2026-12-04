@@ -6,8 +6,160 @@
   "05:26",
   "05:36",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short RELX x66 market stop 43.41 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-04-RELX",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "RELX",
+   "side": "short",
+   "qty": 66,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "RELX",
+    "open": 41.92,
+    "prev_close": 40.31999969482422,
+    "atr": 0.7464,
+    "gap_pct": 3.97,
+    "gap_atr": 2.144,
+    "sector": "Commercial Services"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "DOCU",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "S",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "FTNT",
+    "why": "gap 4.00% / 0.85 ATR"
+   },
+   {
+    "symbol": "CPRT",
+    "why": "gap 3.67% / 0.88 ATR"
+   },
+   {
+    "symbol": "AKAM",
+    "why": "gap 3.66% / 0.73 ATR"
+   },
+   {
+    "symbol": "HCA",
+    "why": "gap 1.21% / 0.34 ATR"
+   },
+   {
+    "symbol": "LEN",
+    "why": "gap 2.46% / 0.67 ATR"
+   },
+   {
+    "symbol": "CTSH",
+    "why": "gap 2.12% / 0.57 ATR"
+   },
+   {
+    "symbol": "RCI",
+    "why": "gap 1.88% / 0.82 ATR"
+   },
+   {
+    "symbol": "FOX",
+    "why": "gap 1.26% / 0.41 ATR"
+   },
+   {
+    "symbol": "ABT",
+    "why": "gap 1.82% / 0.63 ATR"
+   },
+   {
+    "symbol": "SYK",
+    "why": "gap 1.32% / 0.42 ATR"
+   },
+   {
+    "symbol": "DHI",
+    "why": "gap 1.65% / 0.58 ATR"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap 2.61% / 0.59 ATR"
+   },
+   {
+    "symbol": "CBRE",
+    "why": "gap 2.15% / 0.79 ATR"
+   },
+   {
+    "symbol": "TRI",
+    "why": "gap 2.06% / 0.58 ATR"
+   },
+   {
+    "symbol": "NDAQ",
+    "why": "gap 0.81% / 0.35 ATR"
+   },
+   {
+    "symbol": "PAYX",
+    "why": "gap 2.32% / 0.94 ATR"
+   },
+   {
+    "symbol": "GDDY",
+    "why": "gap 2.25% / 0.49 ATR"
+   },
+   {
+    "symbol": "AMT",
+    "why": "gap 1.77% / 0.73 ATR"
+   },
+   {
+    "symbol": "CRH",
+    "why": "gap 0.52% / 0.15 ATR"
+   },
+   {
+    "symbol": "ACGL",
+    "why": "gap 1.56% / 0.73 ATR"
+   },
+   {
+    "symbol": "WMG",
+    "why": "gap 0.64% / 0.20 ATR"
+   },
+   {
+    "symbol": "CHTR",
+    "why": "gap 1.64% / 0.35 ATR"
+   },
+   {
+    "symbol": "AFL",
+    "why": "gap -1.91% / -1.09 ATR"
+   },
+   {
+    "symbol": "LLY",
+    "why": "gap 1.81% / 0.64 ATR"
+   },
+   {
+    "symbol": "VRSN",
+    "why": "gap 1.90% / 0.75 ATR"
+   },
+   {
+    "symbol": "ALL",
+    "why": "gap 0.50% / 0.23 ATR"
+   },
+   {
+    "symbol": "PPG",
+    "why": "gap 1.42% / 0.58 ATR"
+   }
+  ],
+  "placed": [
+   "RELX"
+  ]
+ }
 }

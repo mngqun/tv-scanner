@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "id": "rulec-B-2026-12-04-RELX",
+  "base": "rulec-B-2026-12-04-RELX",
+  "account": "B",
+  "arm": "rulec",
+  "setup": "rule_c",
+  "symbol": "RELX",
+  "side": "short",
+  "qty": 66,
+  "entry_type": "market",
+  "plan_entry": 41.92,
+  "limit_price": null,
+  "stop": 43.41,
+  "target": null,
+  "placed_day": "2026-12-04",
+  "placed_at": "09:37",
+  "cancel_at": "10:00",
+  "flat_by": "15:40",
+  "hold_days": 0,
+  "time_stop_days": 2,
+  "exit_mode": "moc",
+  "sector": "Commercial Services",
+  "planned_risk": 98.34,
+  "features": {
+   "symbol": "RELX",
+   "open": 41.92,
+   "prev_close": 40.31999969482422,
+   "atr": 0.7464,
+   "gap_pct": 3.97,
+   "gap_atr": 2.144,
+   "sector": "Commercial Services"
+  },
+  "last_at_placement": 42.13,
+  "http": 200,
+  "status": "placed",
+  "broker_id": "6206f8f9-4677-4f53-83eb-823b4f29fc4a",
+  "message": null,
+  "sessions": [
+   "2026-12-04"
+  ],
+  "entry_status": "new",
+  "entry_filled": 0.0,
+  "entry_avg": null,
+  "filled_at": null,
+  "legs": [
+   {
+    "id": "97734e56-c661-4087-b312-6bc3b193e2dd",
+    "type": "stop",
+    "side": "buy",
+    "status": "held",
+    "qty": 66.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": "43.41",
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exits": [],
+  "exit_filled": 0.0,
+  "remaining": 0.0
+ }
+]
