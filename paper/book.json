@@ -266,7 +266,7 @@
     "id": "f19f5aa7-68b0-4675-a494-b38fb7ebd03d",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -279,7 +279,7 @@
     "id": "b8d7af0d-af2b-474e-88ab-8e0a0a4c2471",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -289,9 +289,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "b894a363-d953-456b-a9e1-b7f378a70dfe",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 3.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 3.0
+  "remaining": 3.0,
+  "exit_order_ids": [
+   "b894a363-d953-456b-a9e1-b7f378a70dfe"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-04 15:41",
+    "what": "close (flat-by) day",
+    "qty": 3,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orbs-B-2026-12-04-AAPL",
@@ -339,7 +366,7 @@
     "id": "e1e0c2bc-1c7d-4a47-96d3-002e8ff0ea59",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 14.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -352,7 +379,7 @@
     "id": "6226c8eb-cbd3-4c8f-a112-6b12b2acb7ab",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 14.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -362,8 +389,35 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "f8de403f-9596-411f-913d-0303db385f99",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 14.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 14.0
+  "remaining": 14.0,
+  "exit_order_ids": [
+   "f8de403f-9596-411f-913d-0303db385f99"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-04 15:41",
+    "what": "close (flat-by) day",
+    "qty": 14,
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]
