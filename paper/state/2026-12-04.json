@@ -34,7 +34,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -45,7 +46,8 @@
   "[B] placed orb_short short AAPL x14 stop_limit stop 349.51 tgt 342.67 -> 200 ",
   "[B] cancel unfilled entry orbs-B-2026-12-04-ANT (filled 0.0)",
   "[B] close orbs-B-2026-12-04-AMD 3 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-04-AAPL 14 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-04-AAPL 14 (flat-by, day) -> 200",
+  "[B] close rulec-B-2026-12-04-RELX 66 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "placed": [
   {
@@ -792,5 +794,5 @@
   ],
   "news_status": 1
  },
- "close_pass": 1
+ "close_pass": 2
 }

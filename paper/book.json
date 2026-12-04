@@ -48,7 +48,7 @@
     "id": "97734e56-c661-4087-b312-6bc3b193e2dd",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 66.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -58,9 +58,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "ef96d2f9-e360-47f6-8061-6566b338c851",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 66.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 66.0
+  "remaining": 66.0,
+  "exit_order_ids": [
+   "ef96d2f9-e360-47f6-8061-6566b338c851"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-04 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 66,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-04-LIN",
@@ -294,18 +321,18 @@
     "id": "b894a363-d953-456b-a9e1-b7f378a70dfe",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 3.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 3.0,
+    "avg": 450.933333,
+    "filled_at": "2026-12-04T20:41:26.317444995Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 3.0,
+  "exit_filled": 3.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "b894a363-d953-456b-a9e1-b7f378a70dfe"
   ],
@@ -318,7 +345,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-04-AAPL",
@@ -394,18 +422,18 @@
     "id": "f8de403f-9596-411f-913d-0303db385f99",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 14.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 14.0,
+    "avg": 344.95,
+    "filled_at": "2026-12-04T20:41:24.915985123Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 14.0,
+  "exit_filled": 14.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "f8de403f-9596-411f-913d-0303db385f99"
   ],
@@ -418,6 +446,7 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  }
 ]
