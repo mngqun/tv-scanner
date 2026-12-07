@@ -11,7 +11,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -25,7 +26,11 @@
   "[B] placed orb long CSCO x17 limit stop 110.76 tgt 118.14 -> 200 ",
   "[B] placed orb_short short UNH x13 stop_limit stop 361.44 tgt 352.05 -> 200 ",
   "[B] placed orb_short short JNJ x18 stop_limit stop 269.54 tgt 265.26 -> 200 ",
-  "[B] placed orb_short short JPM x15 stop_limit stop 317.09 tgt 312.98 -> 200 "
+  "[B] placed orb_short short JPM x15 stop_limit stop 317.09 tgt 312.98 -> 200 ",
+  "[B] cancel unfilled entry orb-B-2026-12-07-SPCX (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-07-PLTR (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-07-MRNA (filled 0.0)",
+  "[B] cancel unfilled entry orbs-B-2026-12-07-UNH (filled 0.0)"
  ],
  "placed": [
   {
