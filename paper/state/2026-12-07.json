@@ -3,8 +3,189 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short RBLX x14 market stop 73.07 tgt None -> 200 ",
+  "[B] placed rulec short TCOM x39 market stop 44.01 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-07-RBLX",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "RBLX",
+   "side": "short",
+   "qty": 14,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  },
+  {
+   "id": "rulec-B-2026-12-07-TCOM",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "TCOM",
+   "side": "short",
+   "qty": 39,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "RBLX",
+    "open": 66.03,
+    "prev_close": 59.7400016784668,
+    "atr": 3.5181,
+    "gap_pct": 10.53,
+    "gap_atr": 1.788,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "TCOM",
+    "open": 41.5,
+    "prev_close": 39.7599983215332,
+    "atr": 1.2564,
+    "gap_pct": 4.38,
+    "gap_atr": 1.385,
+    "sector": "Consumer Services"
+   },
+   {
+    "symbol": "FFIV",
+    "open": 420.0,
+    "prev_close": 395.8999938964844,
+    "atr": 17.7264,
+    "gap_pct": 6.09,
+    "gap_atr": 1.36,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "IBM",
+    "open": 279.83,
+    "prev_close": 270.6099853515625,
+    "atr": 9.0336,
+    "gap_pct": 3.41,
+    "gap_atr": 1.021,
+    "sector": "Technology Services"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "MOD",
+    "why": "gap 45.17% / 6.51 ATR"
+   },
+   {
+    "symbol": "SHOP",
+    "why": "gap 5.17% / 0.88 ATR"
+   },
+   {
+    "symbol": "SAIL",
+    "why": "gap 3.84% / 0.61 ATR"
+   },
+   {
+    "symbol": "CRH",
+    "why": "gap -0.61% / -0.17 ATR"
+   },
+   {
+    "symbol": "JD",
+    "why": "gap 3.06% / 0.89 ATR"
+   },
+   {
+    "symbol": "LSCC",
+    "why": "gap 0.43% / 0.05 ATR"
+   },
+   {
+    "symbol": "TRI",
+    "why": "gap 0.96% / 0.27 ATR"
+   },
+   {
+    "symbol": "FRO",
+    "why": "gap 2.27% / 0.67 ATR"
+   },
+   {
+    "symbol": "BAH",
+    "why": "gap 2.37% / 0.71 ATR"
+   },
+   {
+    "symbol": "FOX",
+    "why": "gap 1.29% / 0.43 ATR"
+   },
+   {
+    "symbol": "VZ",
+    "why": "gap 2.12% / 0.99 ATR"
+   },
+   {
+    "symbol": "T",
+    "why": "gap 2.23% / 0.93 ATR"
+   },
+   {
+    "symbol": "META",
+    "why": "gap 1.97% / 0.49 ATR"
+   },
+   {
+    "symbol": "CRM",
+    "why": "gap 2.42% / 0.44 ATR"
+   },
+   {
+    "symbol": "AM",
+    "why": "gap 0.17% / 0.08 ATR"
+   },
+   {
+    "symbol": "BIDU",
+    "why": "gap 1.92% / 0.41 ATR"
+   },
+   {
+    "symbol": "AMX",
+    "why": "gap 1.02% / 0.43 ATR"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap 1.94% / 0.43 ATR"
+   },
+   {
+    "symbol": "KR",
+    "why": "gap 1.28% / 0.41 ATR"
+   },
+   {
+    "symbol": "HTHT",
+    "why": "gap 1.59% / 0.54 ATR"
+   },
+   {
+    "symbol": "ACN",
+    "why": "gap 1.82% / 0.43 ATR"
+   },
+   {
+    "symbol": "CTSH",
+    "why": "gap 2.36% / 0.62 ATR"
+   },
+   {
+    "symbol": "TPR",
+    "why": "gap 0.38% / 0.10 ATR"
+   },
+   {
+    "symbol": "ADBE",
+    "why": "gap 1.68% / 0.42 ATR"
+   },
+   {
+    "symbol": "CHKP",
+    "why": "gap 2.25% / 0.64 ATR"
+   },
+   {
+    "symbol": "IONQ",
+    "why": "gap 1.67% / 0.17 ATR"
+   }
+  ],
+  "placed": [
+   "RBLX",
+   "TCOM"
+  ]
+ }
 }
