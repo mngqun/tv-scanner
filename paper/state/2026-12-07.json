@@ -6,12 +6,22 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [],
  "log": [
   "[B] placed rulec short RBLX x14 market stop 73.07 tgt None -> 200 ",
-  "[B] placed rulec short TCOM x39 market stop 44.01 tgt None -> 200 "
+  "[B] placed rulec short TCOM x39 market stop 44.01 tgt None -> 200 ",
+  "[B] placed orb long ANT x18 stop_limit stop 116.27 tgt 124.25 -> 200 ",
+  "[B] placed orb long SPCX x17 stop_limit stop 129.27 tgt 137.91 -> 200 ",
+  "[B] placed orb long PLTR x13 stop_limit stop 176.75 tgt 187.7 -> 200 ",
+  "[B] placed orb long V x11 limit stop 435.88 tgt 441.07 -> 200 ",
+  "[B] placed orb long MRNA x11 stop_limit stop 250.04 tgt 263.09 -> 200 ",
+  "[B] placed orb long CSCO x17 limit stop 110.76 tgt 118.14 -> 200 ",
+  "[B] placed orb_short short UNH x13 stop_limit stop 361.44 tgt 352.05 -> 200 ",
+  "[B] placed orb_short short JNJ x18 stop_limit stop 269.54 tgt 265.26 -> 200 ",
+  "[B] placed orb_short short JPM x15 stop_limit stop 317.09 tgt 312.98 -> 200 "
  ],
  "placed": [
   {
@@ -37,6 +47,114 @@
    "http": 200,
    "message": null,
    "placed_at": "09:37"
+  },
+  {
+   "id": "orb-B-2026-12-07-ANT",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "ANT",
+   "side": "long",
+   "qty": 18,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orb-B-2026-12-07-SPCX",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SPCX",
+   "side": "long",
+   "qty": 17,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orb-B-2026-12-07-PLTR",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "PLTR",
+   "side": "long",
+   "qty": 13,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orb-B-2026-12-07-V",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "V",
+   "side": "long",
+   "qty": 11,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orb-B-2026-12-07-MRNA",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "MRNA",
+   "side": "long",
+   "qty": 11,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orb-B-2026-12-07-CSCO",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "CSCO",
+   "side": "long",
+   "qty": 17,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orbs-B-2026-12-07-UNH",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "UNH",
+   "side": "short",
+   "qty": 13,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orbs-B-2026-12-07-JNJ",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "JNJ",
+   "side": "short",
+   "qty": 18,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
+  },
+  {
+   "id": "orbs-B-2026-12-07-JPM",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "JPM",
+   "side": "short",
+   "qty": 15,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:25"
   }
  ],
  "rulec": {
@@ -257,5 +375,518 @@
     "sector": "Finance"
    }
   ]
+ },
+ "orb_short": {
+  "at": "10:22",
+  "scanned": 120,
+  "hits": 27,
+  "risk_usd": 100.0,
+  "plans": [
+   {
+    "symbol": "CRWD",
+    "trigger": "09:45",
+    "or_high": 268.61,
+    "or_low": 256.68,
+    "entry": 254.65,
+    "stop": 262.65,
+    "target": 238.66,
+    "dollar_vol": 4148048863.4400005,
+    "earnings_today": false,
+    "skip": "last 252.07 outside entry window (253.05..262.65)"
+   },
+   {
+    "symbol": "WMT",
+    "trigger": "09:45",
+    "or_high": 128.45,
+    "or_low": 127.61,
+    "entry": 127.36,
+    "stop": 128.03,
+    "target": 126.01,
+    "dollar_vol": 2863878697.224,
+    "earnings_today": false,
+    "skip": "last 126.48 outside entry window (127.23..128.03)"
+   },
+   {
+    "symbol": "COST",
+    "trigger": "09:45",
+    "or_high": 1118.0,
+    "or_low": 1111.08,
+    "entry": 1110.91,
+    "stop": 1114.54,
+    "target": 1103.65,
+    "dollar_vol": 2679397690.8104997,
+    "earnings_today": false,
+    "skip": "last 1106.93 outside entry window (1110.18..1114.54)"
+   },
+   {
+    "symbol": "GEV",
+    "trigger": "10:05",
+    "or_high": 740.0,
+    "or_low": 725.1501,
+    "entry": 724.54,
+    "stop": 732.58,
+    "target": 708.47,
+    "dollar_vol": 2403425096.552,
+    "earnings_today": false,
+    "skip": "last 734.835 outside entry window (722.93..732.58)"
+   },
+   {
+    "symbol": "UNH",
+    "trigger": "09:45",
+    "or_high": 364.37,
+    "or_low": 358.51,
+    "entry": 358.31,
+    "stop": 361.44,
+    "target": 352.05,
+    "dollar_vol": 2388649509.33732,
+    "earnings_today": false
+   },
+   {
+    "symbol": "BRK.B",
+    "trigger": "09:50",
+    "or_high": 587.87,
+    "or_low": 583.37,
+    "entry": 583.23,
+    "stop": 585.62,
+    "target": 578.45,
+    "dollar_vol": 2295891889.5420003,
+    "earnings_today": false,
+    "skip": "last 580.33 outside entry window (582.75..585.62)"
+   },
+   {
+    "symbol": "JNJ",
+    "trigger": "10:00",
+    "or_high": 270.93,
+    "or_low": 268.14,
+    "entry": 268.11,
+    "stop": 269.54,
+    "target": 265.26,
+    "dollar_vol": 2025153358.15,
+    "earnings_today": false
+   },
+   {
+    "symbol": "JPM",
+    "trigger": "10:00",
+    "or_high": 318.1652,
+    "or_low": 316.011,
+    "entry": 315.72,
+    "stop": 317.09,
+    "target": 312.98,
+    "dollar_vol": 1914482995.513,
+    "earnings_today": false
+   },
+   {
+    "symbol": "HD",
+    "trigger": "10:05",
+    "or_high": 360.0,
+    "or_low": 354.85,
+    "entry": 354.33,
+    "stop": 357.43,
+    "target": 348.14,
+    "dollar_vol": 1599097682.6529999,
+    "earnings_today": false
+   },
+   {
+    "symbol": "ZS",
+    "trigger": "09:45",
+    "or_high": 299.0,
+    "or_low": 286.2801,
+    "entry": 284.58,
+    "stop": 292.64,
+    "target": 268.46,
+    "dollar_vol": 1590007978.496,
+    "earnings_today": false
+   },
+   {
+    "symbol": "BAC",
+    "trigger": "10:00",
+    "or_high": 47.0901,
+    "or_low": 46.65,
+    "entry": 46.6,
+    "stop": 46.87,
+    "target": 46.07,
+    "dollar_vol": 1571128456.9754996,
+    "earnings_today": false
+   },
+   {
+    "symbol": "AMGN",
+    "trigger": "10:05",
+    "or_high": 485.35,
+    "or_low": 482.5,
+    "entry": 481.85,
+    "stop": 483.93,
+    "target": 477.7,
+    "dollar_vol": 1312598694.3,
+    "earnings_today": false
+   }
+  ]
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "short",
+  "risk_usd": 50.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 725.6400146484375,
+   "or_low": 722.0809936523438,
+   "last": 723.1799926757812,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 640,
+   "fetched": 640,
+   "unusable": 26,
+   "illiquid": 0,
+   "scanned": 614,
+   "candidates": 314,
+   "confirmed": 200,
+   "unconfirmed": 114,
+   "hits": 95
+  },
+  "plans": [
+   {
+    "symbol": "ANT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 118.93,
+    "stop": 116.27,
+    "target": 124.25,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: A New $35 Million Deal Sends Quantum Computing Stocks Soaring",
+     "deal: New Trading Era, New Reality for Tesla and Nvidia",
+     "deal: Tesla and SpaceX call off merger talks after failing to agree a price"
+    ],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short",
+     "news: deal: A New $35 Million Deal Sends Quantum Computing Stocks Soaring; deal: New Trading Era, New Reality for Tesla and Nv"
+    ]
+   },
+   {
+    "symbol": "AMD",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 427.8,
+    "stop": 422.51,
+    "target": 438.38,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 24.5 % vs stop first 65.3 %).",
+    "hist": {
+     "triggered": 36,
+     "target": 5,
+     "stop": 15,
+     "avg_R": 0.111
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ],
+    "B_skip": "last 430.33 outside entry window (422.51..428.86)"
+   },
+   {
+    "symbol": "SPCX",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 132.15,
+    "stop": 129.27,
+    "target": 137.91,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.7 % vs stop first 39.0 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 4,
+     "stop": 15,
+     "avg_R": -0.139
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Tesla\u2019s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President",
+     "deal: Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+     "deal: Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'stil",
+     "deal: Tesla, SpaceX call off merger discussions, regulatory filing says",
+     "deal: Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; ",
+     "deal: Cathie Wood Sold Tesla and Bought SpaceX Days Before Their Merger Talks Ended",
+     "deal: Musk's SpaceX and Tesla end merger talks",
+     "deal: Tesla, SpaceX Call Off Merger Talks Amid Disagreements Over Valuation",
+     "deal: Tesla stock setup after SpaceX merger talks collapse sparks selloff"
+    ],
+    "sector": "Communications",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short",
+     "news: deal: Tesla\u2019s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President; deal: Tesla-SpaceX merger off, m"
+    ]
+   },
+   {
+    "symbol": "MRVL",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 144.85,
+    "stop": 141.79,
+    "target": 150.97,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 13.5 % vs stop first 47.8 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 1,
+     "stop": 16,
+     "avg_R": -0.232
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI D",
+     "deal: Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain To"
+    ],
+    "sector": "Electronic Technology",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short",
+     "news: deal: Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI D; deal: Tesla, SpaceX, Nvidia, San"
+    ],
+    "B_skip": "last 147.205 outside entry window (141.79..145.46)"
+   },
+   {
+    "symbol": "PLTR",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 180.4,
+    "stop": 176.75,
+    "target": 187.7,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 3.9 % vs stop first 31.0 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 1,
+     "stop": 11,
+     "avg_R": -0.167
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: British rival to Palantir backed by Schroders in $30m funding deal"
+    ],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short",
+     "news: deal: British rival to Palantir backed by Schroders in $30m funding deal"
+    ]
+   },
+   {
+    "symbol": "V",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 437.61,
+    "stop": 435.88,
+    "target": 441.07,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 29.1 % vs stop first 57.0 %).",
+    "hist": {
+     "triggered": 31,
+     "target": 4,
+     "stop": 6,
+     "avg_R": 0.272
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Finance",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 254.39,
+    "stop": 250.04,
+    "target": 263.09,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 33.7 % vs stop first 57.8 %).",
+    "hist": {
+     "triggered": 36,
+     "target": 6,
+     "stop": 12,
+     "avg_R": 0.033
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Health Technology",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 113.22,
+    "stop": 110.76,
+    "target": 118.14,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.1 % vs stop first 10.4 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 7,
+     "stop": 10,
+     "avg_R": 0.106
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "MSFT",
+    "arm": "scan",
+    "setup": "level:oversold",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "LLY",
+    "arm": "scan",
+    "setup": "level:reclaim_ma20",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "PANW",
+    "arm": "scan",
+    "setup": "level:breakout_20d",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "INSM",
+    "arm": "scan",
+    "setup": "level:bull_flag",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "scan",
+    "setup": "level:breakout_20d",
+    "trigger": "9:45 AM",
+    "entry": 112.09,
+    "stop": 108.37,
+    "target": 119.53,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 0 % (target first 0.0 % vs stop first 2.4 %).",
+    "hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "last 113.66 outside entry window (108.37..112.83)"
+   },
+   {
+    "symbol": "MSTR",
+    "arm": "scan",
+    "setup": "level:oversold",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Finance"
+   }
+  ],
+  "news_status": 0
  }
 }

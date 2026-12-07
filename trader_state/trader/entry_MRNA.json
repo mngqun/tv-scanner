@@ -3,20 +3,20 @@
   "symbol": "MRNA",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-13",
+  "date": "2026-12-07",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 228.39,
-  "level": 227.9,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 254.39,
+  "level": 254.23,
   "interval": "5m",
   "opening_range": {
-    "high": 227.9,
-    "low": 221.7,
+    "high": 254.23,
+    "low": 245.85,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-13T15:23:54Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-07T15:24:08Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

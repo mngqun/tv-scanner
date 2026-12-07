@@ -3,20 +3,20 @@
   "symbol": "PLTR",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-24",
+  "date": "2026-12-07",
   "status": "triggered",
   "time": "10:05 AM",
   "bar_start": "10:00",
   "bar_index": 6,
-  "price": 161.99,
-  "level": 161.88,
+  "price": 180.4,
+  "level": 179.15,
   "interval": "5m",
   "opening_range": {
-    "high": 161.88,
-    "low": 157.8,
+    "high": 179.15,
+    "low": 174.36,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-24T15:23:52Z",
+  "checked_at": "2026-12-07T15:24:06Z",
   "reason": "the 10:00 bar closed above the range high"
 }

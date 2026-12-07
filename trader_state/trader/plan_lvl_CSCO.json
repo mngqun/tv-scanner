@@ -1,0 +1,30 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "CSCO",
+  "side": "buy",
+  "date": "2026-12-07",
+  "setup": "level",
+  "entry": 112.09,
+  "entry_time": "9:45 AM",
+  "entry_bar": 2,
+  "interval": "5m",
+  "opening_range": {
+    "high": 112.88,
+    "low": 108.64,
+    "minutes": 15
+  },
+  "stop": 108.37,
+  "stop_rule": "atr",
+  "stop_label": "2 x ATR(3) under the entry",
+  "target": 119.53,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 3.72,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "ATR $1.8567 over the 3 bars to the entry (fewer than 14 so far), rounded down",
+  "created_at": "2026-12-07T15:24:12Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it.",
+  "atr": 1.8567,
+  "atr_bars": 3
+}

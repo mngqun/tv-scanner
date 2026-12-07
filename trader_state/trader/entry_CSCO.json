@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "CSCO",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-07",
+  "status": "triggered",
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 113.22,
+  "level": 112.88,
+  "interval": "5m",
+  "opening_range": {
+    "high": 112.88,
+    "low": 108.64,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-07T15:24:09Z",
+  "reason": "the 10:00 bar closed above the range high"
+}
