@@ -5,7 +5,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -187,6 +188,74 @@
   "placed": [
    "RBLX",
    "TCOM"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 640,
+   "fetched": 640,
+   "illiquid": 0,
+   "short": 2,
+   "scanned": 638,
+   "hits": 159
+  },
+  "hits": 159,
+  "picks": [
+   {
+    "symbol": "MSFT",
+    "setups": [
+     "oversold"
+    ],
+    "level": 459.16,
+    "prev_close": 450.0,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "LLY",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 1436.99,
+    "prev_close": 1424.0699462890625,
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "PANW",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 473.95,
+    "prev_close": 466.6099853515625,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "INSM",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 170.74,
+    "prev_close": 170.5,
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 109.65,
+    "prev_close": 109.45999908447266,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "MSTR",
+    "setups": [
+     "oversold"
+    ],
+    "level": 70.86,
+    "prev_close": 64.4000015258789,
+    "sector": "Finance"
+   }
   ]
  }
 }
