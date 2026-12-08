@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "id": "rulec-B-2026-12-08-CMCSA",
+  "base": "rulec-B-2026-12-08-CMCSA",
+  "account": "B",
+  "arm": "rulec",
+  "setup": "rule_c",
+  "symbol": "CMCSA",
+  "side": "short",
+  "qty": 71,
+  "entry_type": "market",
+  "plan_entry": 26.225,
+  "limit_price": null,
+  "stop": 27.62,
+  "target": null,
+  "placed_day": "2026-12-08",
+  "placed_at": "09:37",
+  "cancel_at": "10:00",
+  "flat_by": "15:40",
+  "hold_days": 0,
+  "time_stop_days": 2,
+  "exit_mode": "moc",
+  "sector": "Consumer Services",
+  "planned_risk": 99.04,
+  "features": {
+   "symbol": "CMCSA",
+   "open": 26.225,
+   "prev_close": 25.15999984741211,
+   "atr": 0.6993,
+   "gap_pct": 4.23,
+   "gap_atr": 1.523,
+   "sector": "Consumer Services"
+  },
+  "last_at_placement": 26.665,
+  "http": 200,
+  "status": "placed",
+  "broker_id": "14056afe-7ba2-44a5-b840-ea4e3a248c60",
+  "message": null,
+  "sessions": [
+   "2026-12-08"
+  ],
+  "entry_status": "new",
+  "entry_filled": 0.0,
+  "entry_avg": null,
+  "filled_at": null,
+  "legs": [
+   {
+    "id": "be6e8bad-0a17-4a15-9383-046f31bc15bc",
+    "type": "stop",
+    "side": "buy",
+    "status": "held",
+    "qty": 71.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": "27.62",
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exits": [],
+  "exit_filled": 0.0,
+  "remaining": 0.0
+ }
+]

@@ -6,8 +6,160 @@
   "01:53",
   "02:03",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short CMCSA x71 market stop 27.62 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-08-CMCSA",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "CMCSA",
+   "side": "short",
+   "qty": 71,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "CMCSA",
+    "open": 26.225,
+    "prev_close": 25.15999984741211,
+    "atr": 0.6993,
+    "gap_pct": 4.23,
+    "gap_atr": 1.523,
+    "sector": "Consumer Services"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "SAIL",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "ENTG",
+    "why": "gap 0.47% / 0.06 ATR"
+   },
+   {
+    "symbol": "CHTR",
+    "why": "gap 4.61% / 0.92 ATR"
+   },
+   {
+    "symbol": "SUNB",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "MOD",
+    "why": "gap 1.82% / 0.24 ATR"
+   },
+   {
+    "symbol": "U",
+    "why": "gap 2.66% / 0.45 ATR"
+   },
+   {
+    "symbol": "BR",
+    "why": "gap 0.84% / 0.31 ATR"
+   },
+   {
+    "symbol": "ON",
+    "why": "gap 2.24% / 0.33 ATR"
+   },
+   {
+    "symbol": "LRCX",
+    "why": "gap 2.41% / 0.28 ATR"
+   },
+   {
+    "symbol": "MTZ",
+    "why": "gap 1.32% / 0.16 ATR"
+   },
+   {
+    "symbol": "HPQ",
+    "why": "gap 1.18% / 0.24 ATR"
+   },
+   {
+    "symbol": "ELAN",
+    "why": "gap 2.25% / 0.64 ATR"
+   },
+   {
+    "symbol": "KLAC",
+    "why": "gap 1.79% / 0.23 ATR"
+   },
+   {
+    "symbol": "SKHY",
+    "why": "gap 2.38% / 0.27 ATR"
+   },
+   {
+    "symbol": "TER",
+    "why": "gap 1.60% / 0.18 ATR"
+   },
+   {
+    "symbol": "EXE",
+    "why": "gap 0.28% / 0.10 ATR"
+   },
+   {
+    "symbol": "FLEX",
+    "why": "gap 1.21% / 0.13 ATR"
+   },
+   {
+    "symbol": "MTSI",
+    "why": "gap 1.37% / 0.15 ATR"
+   },
+   {
+    "symbol": "AMAT",
+    "why": "gap 1.72% / 0.21 ATR"
+   },
+   {
+    "symbol": "MCHP",
+    "why": "gap 1.14% / 0.18 ATR"
+   },
+   {
+    "symbol": "HPE",
+    "why": "gap 1.27% / 0.15 ATR"
+   },
+   {
+    "symbol": "FN",
+    "why": "gap 0.91% / 0.09 ATR"
+   },
+   {
+    "symbol": "APP",
+    "why": "gap 2.48% / 0.36 ATR"
+   },
+   {
+    "symbol": "KYMR",
+    "why": "gap 0.23% / 0.03 ATR"
+   },
+   {
+    "symbol": "PWR",
+    "why": "gap 1.01% / 0.17 ATR"
+   },
+   {
+    "symbol": "FROG",
+    "why": "gap 0.92% / 0.12 ATR"
+   },
+   {
+    "symbol": "RRC",
+    "why": "gap 1.01% / 0.34 ATR"
+   },
+   {
+    "symbol": "APO",
+    "why": "gap 1.63% / 0.43 ATR"
+   },
+   {
+    "symbol": "MKSI",
+    "why": "gap 0.99% / 0.13 ATR"
+   }
+  ],
+  "placed": [
+   "CMCSA"
+  ]
+ }
 }
