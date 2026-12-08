@@ -63,18 +63,18 @@
     "id": "494e3e20-b4ff-4cb6-a451-31a1ffb84817",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 71.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 71.0,
+    "avg": 27.29,
+    "filled_at": "2026-12-08T20:47:20.819932297Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 71.0,
+  "exit_filled": 71.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "494e3e20-b4ff-4cb6-a451-31a1ffb84817"
   ],
@@ -87,7 +87,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-08-MSFT",
