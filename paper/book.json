@@ -366,16 +366,16 @@
   "sessions": [
    "2026-12-08"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 4.0,
+  "entry_avg": 476.0,
+  "filled_at": "2026-12-08T15:47:55.198647269Z",
   "legs": [
    {
     "id": "cd21f220-b910-44db-8d8f-2fcfc9ed5ea0",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 4.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -400,7 +400,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 4.0
  },
  {
   "id": "orb-B-2026-12-08-CRWD",
@@ -452,16 +452,16 @@
   "sessions": [
    "2026-12-08"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 5.0,
+  "entry_avg": 261.77,
+  "filled_at": "2026-12-08T15:44:15.367663107Z",
   "legs": [
    {
     "id": "72faba13-89a5-4dc1-b033-613fa51b93b4",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 5.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -486,7 +486,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 5.0
  },
  {
   "id": "orb-B-2026-12-08-PLTR",
@@ -625,7 +625,7 @@
     "id": "c1076ab6-7fd4-44f8-a1ad-900726113997",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -638,19 +638,20 @@
     "id": "8537a680-e875-47d2-bdef-1d7d96b1c3be",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "filled",
     "qty": 29.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 29.0,
+    "avg": 170.6,
+    "filled_at": "2026-12-08T15:48:11.948975937Z",
     "stop_price": "170.6",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 29.0
+  "exit_filled": 29.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-08-MSFT",
@@ -1025,7 +1026,7 @@
     "id": "744cb098-4523-4d0a-9df9-f96ccd59d440",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 44.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -1038,19 +1039,20 @@
     "id": "d9a40018-6a65-4869-98fd-613a3d08aa0e",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "filled",
     "qty": 44.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 44.0,
+    "avg": 114.11,
+    "filled_at": "2026-12-08T15:47:50.910512568Z",
     "stop_price": "114.02",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 44.0
+  "exit_filled": 44.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-08-AMD",
