@@ -3,20 +3,20 @@
   "symbol": "META",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-02",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 652.55,
+  "date": "2026-12-08",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 667.97,
+  "level": 659.18,
   "interval": "5m",
   "opening_range": {
-    "high": 655.75,
-    "low": 645.69,
+    "high": 668.2,
+    "low": 655.2,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T15:24:16Z",
-  "reason": "last close $641.10 (10:15 bar), $11.45 under the level $652.55 (-1.75%)"
+  "checked_at": "2026-12-08T15:23:54Z",
+  "reason": "the 9:40 bar closed above the level"
 }

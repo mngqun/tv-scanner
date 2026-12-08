@@ -3,20 +3,20 @@
   "symbol": "WMT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "status": "triggered",
   "time": "10:10 AM",
   "bar_start": "10:05",
   "bar_index": 7,
-  "price": 128.2,
-  "level": 128.13,
+  "price": 126.23,
+  "level": 126.15,
   "interval": "5m",
   "opening_range": {
-    "high": 128.13,
-    "low": 127.19,
+    "high": 126.15,
+    "low": 124.87,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:23:51Z",
+  "checked_at": "2026-12-08T15:23:51Z",
   "reason": "the 10:05 bar closed above the range high"
 }

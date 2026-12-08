@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "INSM",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-08",
+  "status": "triggered",
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 170.73,
+  "level": 170.67,
+  "interval": "5m",
+  "opening_range": {
+    "high": 170.67,
+    "low": 170.54,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-08T15:23:50Z",
+  "reason": "the 10:05 bar closed above the range high"
+}

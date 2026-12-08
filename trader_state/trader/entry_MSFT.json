@@ -3,20 +3,20 @@
   "symbol": "MSFT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-24",
+  "date": "2026-12-08",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 493.82,
-  "level": 493.09,
+  "price": 474.02,
+  "level": 473.16,
   "interval": "5m",
   "opening_range": {
-    "high": 493.09,
-    "low": 488.43,
+    "high": 473.16,
+    "low": 460.69,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-24T15:23:44Z",
+  "checked_at": "2026-12-08T15:23:42Z",
   "reason": "the 9:45 bar closed above the range high"
 }

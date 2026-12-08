@@ -1,0 +1,30 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "META",
+  "side": "buy",
+  "date": "2026-12-08",
+  "setup": "level",
+  "entry": 667.97,
+  "entry_time": "9:45 AM",
+  "entry_bar": 2,
+  "interval": "5m",
+  "opening_range": {
+    "high": 668.2,
+    "low": 655.2,
+    "minutes": 15
+  },
+  "stop": 650.62,
+  "stop_rule": "atr",
+  "stop_label": "2 x ATR(3) under the entry",
+  "target": 702.67,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 17.35,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "ATR $8.6717 over the 3 bars to the entry (fewer than 14 so far), rounded down",
+  "created_at": "2026-12-08T15:23:54Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it.",
+  "atr": 8.6717,
+  "atr_bars": 3
+}
