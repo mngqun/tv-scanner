@@ -8,7 +8,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -161,6 +162,74 @@
   ],
   "placed": [
    "CMCSA"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 632,
+   "fetched": 632,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 631,
+   "hits": 82
+  },
+  "hits": 82,
+  "picks": [
+   {
+    "symbol": "MSFT",
+    "setups": [
+     "oversold_bounce"
+    ],
+    "level": 460.17,
+    "prev_close": 458.57000732421875,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "META",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 659.18,
+    "prev_close": 650.5999755859375,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "GOOG",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 287.65,
+    "prev_close": 283.9800109863281,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "INSM",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 170.74,
+    "prev_close": 170.50999450683594,
+    "sector": "Health Technology"
+   },
+   {
+    "symbol": "V",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 438.12,
+    "prev_close": 433.55999755859375,
+    "sector": "Finance"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 114.07,
+    "prev_close": 110.63999938964844,
+    "sector": "Electronic Technology"
+   }
   ]
  }
 }
