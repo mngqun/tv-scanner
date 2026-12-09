@@ -7,7 +7,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [],
@@ -137,5 +138,74 @@
    }
   ],
   "placed": []
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 639,
+   "fetched": 639,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 638,
+   "hits": 124
+  },
+  "hits": 124,
+  "picks": [
+   {
+    "symbol": "AAPL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 354.7,
+    "prev_close": 354.04998779296875,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "AMZN",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 261.56,
+    "prev_close": 259.42999267578125,
+    "sector": "Retail Trade"
+   },
+   {
+    "symbol": "META",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 669.3,
+    "prev_close": 660.6199951171875,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PANW",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 481.24,
+    "prev_close": 471.1099853515625,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PLTR",
+    "setups": [
+     "breakout_20d",
+     "bull_flag"
+    ],
+    "level": 187.02,
+    "prev_close": 184.4199981689453,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "MSTR",
+    "setups": [
+     "oversold"
+    ],
+    "level": 66.06,
+    "prev_close": 64.4000015258789,
+    "sector": "Finance"
+   }
+  ]
  }
 }
