@@ -3,20 +3,20 @@
   "symbol": "MRVL",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 144.85,
-  "level": 144.62,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 152.13,
+  "level": 151.98,
   "interval": "5m",
   "opening_range": {
-    "high": 144.62,
-    "low": 138.97,
+    "high": 151.98,
+    "low": 146.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T15:24:04Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-09T15:23:48Z",
+  "reason": "the 10:05 bar closed above the range high"
 }
