@@ -5,8 +5,136 @@
   "00:01",
   "00:32",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "MOD",
+    "why": "gap 23.70% / 3.19 ATR"
+   },
+   {
+    "symbol": "SNPS",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "CRCL",
+    "why": "gap 4.91% / 0.57 ATR"
+   },
+   {
+    "symbol": "MSTR",
+    "why": "gap 5.00% / 0.41 ATR"
+   },
+   {
+    "symbol": "COIN",
+    "why": "gap 4.85% / 0.63 ATR"
+   },
+   {
+    "symbol": "GFI",
+    "why": "gap 3.36% / 0.75 ATR"
+   },
+   {
+    "symbol": "FTAI",
+    "why": "gap 0.87% / 0.14 ATR"
+   },
+   {
+    "symbol": "HZN",
+    "why": "gap -0.43% / -0.16 ATR"
+   },
+   {
+    "symbol": "MTZ",
+    "why": "gap 1.66% / 0.21 ATR"
+   },
+   {
+    "symbol": "AGI",
+    "why": "gap 1.75% / 0.39 ATR"
+   },
+   {
+    "symbol": "CMG",
+    "why": "gap 1.73% / 0.60 ATR"
+   },
+   {
+    "symbol": "KGC",
+    "why": "atr/price"
+   },
+   {
+    "symbol": "PAAS",
+    "why": "gap 2.07% / 0.44 ATR"
+   },
+   {
+    "symbol": "AU",
+    "why": "gap 2.63% / 0.54 ATR"
+   },
+   {
+    "symbol": "BWXT",
+    "why": "gap 0.91% / 0.24 ATR"
+   },
+   {
+    "symbol": "HOOD",
+    "why": "gap 2.31% / 0.35 ATR"
+   },
+   {
+    "symbol": "WCN",
+    "why": "gap -0.15% / -0.07 ATR"
+   },
+   {
+    "symbol": "VSAT",
+    "why": "gap 1.51% / 0.20 ATR"
+   },
+   {
+    "symbol": "SCCO",
+    "why": "gap 1.65% / 0.35 ATR"
+   },
+   {
+    "symbol": "CDNS",
+    "why": "gap 1.64% / 0.35 ATR"
+   },
+   {
+    "symbol": "ARXS",
+    "why": "gap 1.72% / 0.30 ATR"
+   },
+   {
+    "symbol": "FTI",
+    "why": "gap 0.26% / 0.09 ATR"
+   },
+   {
+    "symbol": "KR",
+    "why": "gap -0.23% / -0.07 ATR"
+   },
+   {
+    "symbol": "OC",
+    "why": "gap 1.36% / 0.34 ATR"
+   },
+   {
+    "symbol": "CARR",
+    "why": "gap 0.60% / 0.16 ATR"
+   },
+   {
+    "symbol": "GDDY",
+    "why": "gap 0.60% / 0.13 ATR"
+   },
+   {
+    "symbol": "COO",
+    "why": "gap 1.45% / 0.41 ATR"
+   },
+   {
+    "symbol": "AEM",
+    "why": "gap 1.58% / 0.36 ATR"
+   },
+   {
+    "symbol": "HONA",
+    "why": "gap 0.10% / 0.02 ATR"
+   },
+   {
+    "symbol": "B",
+    "why": "gap 1.55% / 0.34 ATR"
+   }
+  ],
+  "placed": []
+ }
 }
