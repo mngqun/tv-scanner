@@ -25,7 +25,8 @@
   "13:07",
   "13:22",
   "13:37",
-  "13:52"
+  "13:52",
+  "14:07"
  ],
  "queue_done": [],
  "log": [
@@ -40,7 +41,14 @@
   "[B] placed orb_short short APP x7 stop_limit stop 437.81 tgt 417.54 -> 200 ",
   "[B] placed orb_short short KO x51 stop_limit stop 96.82 tgt 95.45 -> 200 ",
   "[B] placed orb_short short BA x30 stop_limit stop 163.8 tgt 160.38 -> 200 ",
-  "[B] cancel unfilled entry orb-B-2026-12-09-LLY (filled 0.0)"
+  "[B] cancel unfilled entry orb-B-2026-12-09-LLY (filled 0.0)",
+  "[B] close orb-B-2026-12-09-ANT 18 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-09-AMD 4 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-09-SNDK 26 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-09-INTC 47 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-09-MRVL 17 (flat-by, day) -> 200",
+  "[B] close scan-B-2026-12-09-PLTR 14 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-09-BA 30 (flat-by, day) -> 200"
  ],
  "rulec": {
   "at": "09:37",
