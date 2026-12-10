@@ -38,7 +38,8 @@
   "15:37",
   "15:41",
   "15:47",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [],
  "log": [
@@ -65,7 +66,8 @@
   "[B] close orbs-B-2026-12-10-LLY 3 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-10-V 11 (flat-by, day) -> 200",
   "[B] close rulec-B-2026-12-10-HTHT 43 (close (market near the close; paper MOC unsupported), day) -> 200",
-  "[B] close rulec-B-2026-12-10-ZTO 102 (close (market near the close; paper MOC unsupported), day) -> 200"
+  "[B] close rulec-B-2026-12-10-ZTO 102 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "ledger 2026-12-10: 4 legs closed, 8 unfilled, 0 still open"
  ],
  "placed": [
   {
@@ -900,5 +902,225 @@
   ],
   "news_status": 1
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-10",
+   "closed_day": "2026-12-10",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-10-HTHT",
+   "base": "rulec-B-2026-12-10-HTHT",
+   "symbol": "HTHT",
+   "side": "short",
+   "qty": 43.0,
+   "entry_type": "market",
+   "plan_entry": 54.45,
+   "stop": 56.74,
+   "target": null,
+   "avg_entry": 54.350233,
+   "avg_exit": 53.6974,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": 28.07,
+   "planned_risk": 98.47,
+   "R": 0.285,
+   "slippage_R": 0.044,
+   "filled_at": "2026-12-10T14:37:36.011242352Z",
+   "exited_at": "2026-12-10T20:47:18.265567986Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Consumer Services",
+   "features": {
+    "symbol": "HTHT",
+    "open": 54.45,
+    "prev_close": 53.189998626708984,
+    "atr": 1.1471,
+    "gap_pct": 2.37,
+    "gap_atr": 1.098,
+    "sector": "Consumer Services"
+   },
+   "rule_R": 0.328,
+   "mfe_R": 0.34,
+   "mae_R": 0.0,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-10",
+   "closed_day": "2026-12-10",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-10-ZTO",
+   "base": "rulec-B-2026-12-10-ZTO",
+   "symbol": "ZTO",
+   "side": "short",
+   "qty": 102.0,
+   "entry_type": "market",
+   "plan_entry": 20.83,
+   "stop": 21.8,
+   "target": null,
+   "avg_entry": 20.874314,
+   "avg_exit": 20.94,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": -6.7,
+   "planned_risk": 98.94,
+   "R": -0.068,
+   "slippage_R": -0.046,
+   "filled_at": "2026-12-10T14:37:38.750833803Z",
+   "exited_at": "2026-12-10T20:47:19.134338357Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Transportation",
+   "features": {
+    "symbol": "ZTO",
+    "open": 20.83,
+    "prev_close": 20.34000015258789,
+    "atr": 0.4866,
+    "gap_pct": 2.41,
+    "gap_atr": 1.007,
+    "sector": "Transportation"
+   },
+   "rule_R": -0.113,
+   "mfe_R": 0.11,
+   "mae_R": 0.13,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-10",
+   "closed_day": "2026-12-10",
+   "account": "B",
+   "arm": "orb_short",
+   "setup": "orb_breakdown",
+   "id": "orbs-B-2026-12-10-LLY",
+   "base": "orbs-B-2026-12-10-LLY",
+   "symbol": "LLY",
+   "side": "short",
+   "qty": 3.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 1389.34,
+   "stop": 1403.2,
+   "target": 1361.62,
+   "avg_entry": 1389.25,
+   "avg_exit": 1370.77,
+   "exit": "flat-by",
+   "pnl": 55.44,
+   "planned_risk": 41.58,
+   "R": 1.333,
+   "slippage_R": 0.006,
+   "filled_at": "2026-12-10T15:56:56.116162952Z",
+   "exited_at": "2026-12-10T20:41:21.209275398Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Health Technology",
+   "features": {
+    "regime": "short",
+    "spy_or": "below",
+    "trigger": "09:50",
+    "earnings_today": false
+   },
+   "mfe_R": 1.72,
+   "mae_R": 0.11,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-10",
+   "closed_day": "2026-12-10",
+   "account": "B",
+   "arm": "orb_short",
+   "setup": "orb_breakdown",
+   "id": "orbs-B-2026-12-10-V",
+   "base": "orbs-B-2026-12-10-V",
+   "symbol": "V",
+   "side": "short",
+   "qty": 11.0,
+   "entry_type": "limit",
+   "plan_entry": 432.9,
+   "stop": 435.79,
+   "target": 427.12,
+   "avg_entry": 432.67,
+   "avg_exit": 430.32,
+   "exit": "flat-by",
+   "pnl": 25.85,
+   "planned_risk": 31.79,
+   "R": 0.813,
+   "slippage_R": 0.08,
+   "filled_at": "2026-12-10T15:24:23.04116459Z",
+   "exited_at": "2026-12-10T20:41:23.630657126Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Finance",
+   "features": {
+    "regime": "short",
+    "spy_or": "below",
+    "trigger": "10:00",
+    "earnings_today": false
+   },
+   "mfe_R": 1.43,
+   "mae_R": 0.46,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "orb-B-2026-12-10-ANT",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "ANT",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-10-TSLA",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "TSLA",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-10-SPCX",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SPCX",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-10-APP",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "APP",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-10-SNOW",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNOW",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-10-MU",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MU",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-10-MRVL",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MRVL",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-10-PLTR",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "PLTR",
+   "status": "canceled"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
- "legs": 198,
- "trades": 190,
+ "legs": 202,
+ "trades": 194,
  "arms": {
   "A:tqqq": {
    "trades": 8,
@@ -193,33 +193,33 @@
    "go_live": false
   },
   "B:orb_short": {
-   "trades": 60,
-   "win_rate": 0.367,
-   "avg_R": -0.169,
-   "total_R": -10.11,
-   "pess_trades": 60,
-   "pess_avg_R": -0.169,
+   "trades": 62,
+   "win_rate": 0.387,
+   "avg_R": -0.128,
+   "total_R": -7.97,
+   "pess_trades": 62,
+   "pess_avg_R": -0.128,
    "pess_ci95": [
-    -0.407,
-    0.087
+    -0.371,
+    0.122
    ],
    "max_dd_R": 13.25,
    "worst_day_usd": -159.36,
    "avg_slippage_R": 0.038,
-   "median_mfe_R": 0.56,
-   "median_mae_R": 0.86,
+   "median_mfe_R": 0.6,
+   "median_mae_R": 0.82,
    "exit_mix": {
     "stop": 25,
-    "flat-by": 31,
+    "flat-by": 33,
     "target": 4
    },
    "first": "2026-11-03",
-   "last": "2026-12-09",
-   "avg_R_fill": -0.167,
-   "days": 24,
+   "last": "2026-12-10",
+   "avg_R_fill": -0.128,
+   "days": 25,
    "pess_ci95_days": [
-    -0.451,
-    0.128
+    -0.415,
+    0.171
    ],
    "go_live_checks": {
     "n>=40": true,
@@ -231,34 +231,34 @@
    "go_live": false
   },
   "B:rulec": {
-   "trades": 30,
+   "trades": 32,
    "win_rate": 0.5,
-   "avg_R": 0.007,
-   "total_R": 0.2,
-   "pess_trades": 30,
-   "pess_avg_R": 0.007,
+   "avg_R": 0.013,
+   "total_R": 0.42,
+   "pess_trades": 32,
+   "pess_avg_R": 0.013,
    "pess_ci95": [
-    -0.116,
-    0.151
+    -0.104,
+    0.152
    ],
    "max_dd_R": 2.07,
    "worst_day_usd": -90.79,
    "avg_slippage_R": 0.004,
    "median_mfe_R": 0.18,
-   "median_mae_R": 0.18,
+   "median_mae_R": 0.17,
    "exit_mix": {
     "flat-by": 2,
     "event flat_by (instead of MOC)": 1,
     "stale intraday (missed close-out)": 4,
-    "close (market near the close; paper MOC unsupported)": 23
+    "close (market near the close; paper MOC unsupported)": 25
    },
    "first": "2026-11-02",
-   "last": "2026-12-08",
-   "rule_avg_R": 0.011,
-   "avg_R_fill": 0.012,
-   "days": 18,
+   "last": "2026-12-10",
+   "rule_avg_R": 0.017,
+   "avg_R_fill": 0.018,
+   "days": 19,
    "pess_ci95_days": [
-    -0.119,
+    -0.109,
     0.166
    ],
    "go_live_checks": {
