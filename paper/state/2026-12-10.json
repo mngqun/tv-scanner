@@ -8,8 +8,163 @@
   "04:00",
   "04:24",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short HTHT x43 market stop 56.74 tgt None -> 200 ",
+  "[B] placed rulec short ZTO x102 market stop 21.8 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-10-HTHT",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "HTHT",
+   "side": "short",
+   "qty": 43,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  },
+  {
+   "id": "rulec-B-2026-12-10-ZTO",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "ZTO",
+   "side": "short",
+   "qty": 102,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "HTHT",
+    "open": 54.45,
+    "prev_close": 53.189998626708984,
+    "atr": 1.1471,
+    "gap_pct": 2.37,
+    "gap_atr": 1.098,
+    "sector": "Consumer Services"
+   },
+   {
+    "symbol": "ZTO",
+    "open": 20.83,
+    "prev_close": 20.34000015258789,
+    "atr": 0.4866,
+    "gap_pct": 2.41,
+    "gap_atr": 1.007,
+    "sector": "Transportation"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "TCOM",
+    "why": "gap 2.33% / 0.71 ATR"
+   },
+   {
+    "symbol": "AVGO",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "NET",
+    "why": "gap 1.85% / 0.26 ATR"
+   },
+   {
+    "symbol": "HUM",
+    "why": "gap 0.26% / 0.06 ATR"
+   },
+   {
+    "symbol": "ED",
+    "why": "gap -1.22% / -0.70 ATR"
+   },
+   {
+    "symbol": "FTNT",
+    "why": "gap 2.34% / 0.41 ATR"
+   },
+   {
+    "symbol": "HCA",
+    "why": "gap -0.75% / -0.23 ATR"
+   },
+   {
+    "symbol": "AMX",
+    "why": "gap -0.94% / -0.43 ATR"
+   },
+   {
+    "symbol": "NTSK",
+    "why": "gap 1.19% / 0.14 ATR"
+   },
+   {
+    "symbol": "U",
+    "why": "gap 0.12% / 0.02 ATR"
+   },
+   {
+    "symbol": "ANT",
+    "why": "atr/price"
+   },
+   {
+    "symbol": "RBRK",
+    "why": "gap 2.22% / 0.23 ATR"
+   },
+   {
+    "symbol": "RRC",
+    "why": "gap 0.32% / 0.11 ATR"
+   },
+   {
+    "symbol": "PFE",
+    "why": "gap 0.21% / 0.10 ATR"
+   },
+   {
+    "symbol": "OKTA",
+    "why": "gap 1.37% / 0.15 ATR"
+   },
+   {
+    "symbol": "SAIL",
+    "why": "gap 1.04% / 0.12 ATR"
+   },
+   {
+    "symbol": "JD",
+    "why": "gap 0.79% / 0.27 ATR"
+   },
+   {
+    "symbol": "BCE",
+    "why": "gap -0.70% / -0.28 ATR"
+   },
+   {
+    "symbol": "IBM",
+    "why": "gap 0.88% / 0.24 ATR"
+   },
+   {
+    "symbol": "ES",
+    "why": "gap -0.45% / -0.26 ATR"
+   },
+   {
+    "symbol": "FFIV",
+    "why": "gap -0.25% / -0.05 ATR"
+   },
+   {
+    "symbol": "YUMC",
+    "why": "gap 0.46% / 0.18 ATR"
+   },
+   {
+    "symbol": "OKE",
+    "why": "gap 0.04% / 0.02 ATR"
+   },
+   {
+    "symbol": "S",
+    "why": "gap 1.20% / 0.21 ATR"
+   }
+  ],
+  "placed": [
+   "HTHT",
+   "ZTO"
+  ]
+ }
 }
