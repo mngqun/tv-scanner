@@ -10,7 +10,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -166,6 +167,74 @@
   "placed": [
    "HTHT",
    "ZTO"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 638,
+   "fetched": 638,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 637,
+   "hits": 138
+  },
+  "hits": 138,
+  "picks": [
+   {
+    "symbol": "MU",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 739.76,
+    "prev_close": 739.0800170898438,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SPCX",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 139.34,
+    "prev_close": 137.97999572753906,
+    "sector": "Communications"
+   },
+   {
+    "symbol": "MRVL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 154.07,
+    "prev_close": 153.8800048828125,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "PANW",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 466.98,
+    "prev_close": 455.8699951171875,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PLTR",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 189.35,
+    "prev_close": 188.41000366210938,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 121.0,
+    "prev_close": 120.56999969482422,
+    "sector": "Electronic Technology"
+   }
   ]
  }
 }
