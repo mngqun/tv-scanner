@@ -16,7 +16,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -31,7 +32,15 @@
   "[B] placed scan long MRVL x9 stop_limit stop 150.07 tgt 166.27 -> 200 ",
   "[B] placed scan long PLTR x10 stop_limit stop 185.86 tgt 200.38 -> 200 ",
   "[B] placed orb_short short LLY x3 stop_limit stop 1403.2 tgt 1361.62 -> 200 ",
-  "[B] placed orb_short short V x11 limit stop 435.79 tgt 427.12 -> 200 "
+  "[B] placed orb_short short V x11 limit stop 435.79 tgt 427.12 -> 200 ",
+  "[B] cancel unfilled entry orb-B-2026-12-10-ANT (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-10-TSLA (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-10-SPCX (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-10-APP (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-10-SNOW (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-10-MU (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-10-MRVL (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-10-PLTR (filled 0.0)"
  ],
  "placed": [
   {
