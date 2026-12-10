@@ -35,7 +35,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -58,7 +59,9 @@
   "[B] cancel unfilled entry orb-B-2026-12-10-SNOW (filled 0.0)",
   "[B] cancel unfilled entry scan-B-2026-12-10-MU (filled 0.0)",
   "[B] cancel unfilled entry scan-B-2026-12-10-MRVL (filled 0.0)",
-  "[B] cancel unfilled entry scan-B-2026-12-10-PLTR (filled 0.0)"
+  "[B] cancel unfilled entry scan-B-2026-12-10-PLTR (filled 0.0)",
+  "[B] close orbs-B-2026-12-10-LLY 3 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-10-V 11 (flat-by, day) -> 200"
  ],
  "placed": [
   {
@@ -892,5 +895,6 @@
    }
   ],
   "news_status": 1
- }
+ },
+ "close_pass": 1
 }

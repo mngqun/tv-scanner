@@ -849,7 +849,7 @@
     "id": "db80699f-5332-4ca0-a2cc-cb25d0f16a8d",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -862,7 +862,7 @@
     "id": "575968fc-7b51-4373-b7d3-66ddb2a1ce22",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -872,9 +872,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "18e530e9-170a-4c6c-9ef6-cda6d9094d74",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 3.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 3.0
+  "remaining": 3.0,
+  "exit_order_ids": [
+   "18e530e9-170a-4c6c-9ef6-cda6d9094d74"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-10 15:41",
+    "what": "close (flat-by) day",
+    "qty": 3,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orbs-B-2026-12-10-V",
@@ -922,7 +949,7 @@
     "id": "912cf8da-5c3b-45b5-88e0-3abc34ce5ce6",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -935,7 +962,7 @@
     "id": "f0cd025b-4e4c-45f4-9f3b-00dc64edc765",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -945,8 +972,35 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "5687ce7d-a139-4619-9c80-f9681e46e587",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 11.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 11.0
+  "remaining": 11.0,
+  "exit_order_ids": [
+   "5687ce7d-a139-4619-9c80-f9681e46e587"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-10 15:41",
+    "what": "close (flat-by) day",
+    "qty": 11,
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]
