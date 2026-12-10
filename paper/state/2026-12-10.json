@@ -11,12 +11,23 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [],
  "log": [
   "[B] placed rulec short HTHT x43 market stop 56.74 tgt None -> 200 ",
-  "[B] placed rulec short ZTO x102 market stop 21.8 tgt None -> 200 "
+  "[B] placed rulec short ZTO x102 market stop 21.8 tgt None -> 200 ",
+  "[B] placed orb long ANT x26 stop_limit stop 121.56 tgt 127.14 -> 200 ",
+  "[B] placed orb long TSLA x10 stop_limit stop 353.02 tgt 367.21 -> 200 ",
+  "[B] placed orb long SPCX x21 stop_limit stop 139.53 tgt 146.46 -> 200 ",
+  "[B] placed orb long APP x5 stop_limit stop 441.11 tgt 470.36 -> 200 ",
+  "[B] placed orb long SNOW x7 stop_limit stop 299.73 tgt 320.91 -> 200 ",
+  "[B] placed scan long MU x1 stop_limit stop 727.05 tgt 857.22 -> 200 ",
+  "[B] placed scan long MRVL x9 stop_limit stop 150.07 tgt 166.27 -> 200 ",
+  "[B] placed scan long PLTR x10 stop_limit stop 185.86 tgt 200.38 -> 200 ",
+  "[B] placed orb_short short LLY x3 stop_limit stop 1403.2 tgt 1361.62 -> 200 ",
+  "[B] placed orb_short short V x11 limit stop 435.79 tgt 427.12 -> 200 "
  ],
  "placed": [
   {
@@ -42,6 +53,126 @@
    "http": 200,
    "message": null,
    "placed_at": "09:37"
+  },
+  {
+   "id": "orb-B-2026-12-10-ANT",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "ANT",
+   "side": "long",
+   "qty": 26,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-10-TSLA",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "TSLA",
+   "side": "long",
+   "qty": 10,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-10-SPCX",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SPCX",
+   "side": "long",
+   "qty": 21,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-10-APP",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "APP",
+   "side": "long",
+   "qty": 5,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-10-SNOW",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNOW",
+   "side": "long",
+   "qty": 7,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "scan-B-2026-12-10-MU",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MU",
+   "side": "long",
+   "qty": 1,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "scan-B-2026-12-10-MRVL",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MRVL",
+   "side": "long",
+   "qty": 9,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "scan-B-2026-12-10-PLTR",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "PLTR",
+   "side": "long",
+   "qty": 10,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orbs-B-2026-12-10-LLY",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "LLY",
+   "side": "short",
+   "qty": 3,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orbs-B-2026-12-10-V",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "V",
+   "side": "short",
+   "qty": 11,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "rulec": {
@@ -236,5 +367,499 @@
     "sector": "Electronic Technology"
    }
   ]
+ },
+ "orb_short": {
+  "at": "10:22",
+  "scanned": 120,
+  "hits": 38,
+  "risk_usd": 50.0,
+  "plans": [
+   {
+    "symbol": "NVDA",
+    "trigger": "10:00",
+    "or_high": 132.89,
+    "or_low": 130.32,
+    "entry": 130.08,
+    "stop": 131.61,
+    "target": 127.03,
+    "dollar_vol": 31428648536.758,
+    "earnings_today": false,
+    "skip": "last 128.3 outside entry window (129.77..131.61)"
+   },
+   {
+    "symbol": "SNDK",
+    "trigger": "10:05",
+    "or_high": 96.3,
+    "or_low": 90.99,
+    "entry": 90.83,
+    "stop": 93.65,
+    "target": 85.2,
+    "dollar_vol": 10749883885.025002,
+    "earnings_today": false,
+    "skip": "last 89.18 outside entry window (90.27..93.65)"
+   },
+   {
+    "symbol": "INTC",
+    "trigger": "10:00",
+    "or_high": 56.99,
+    "or_low": 55.63,
+    "entry": 55.6,
+    "stop": 56.31,
+    "target": 54.17,
+    "dollar_vol": 4817707861.733,
+    "earnings_today": false,
+    "skip": "last 54.86 outside entry window (55.46..56.31)"
+   },
+   {
+    "symbol": "LLY",
+    "trigger": "09:50",
+    "or_high": 1413.88,
+    "or_low": 1392.52,
+    "entry": 1389.34,
+    "stop": 1403.2,
+    "target": 1361.62,
+    "dollar_vol": 3865084814.52,
+    "earnings_today": false
+   },
+   {
+    "symbol": "CRWD",
+    "trigger": "09:45",
+    "or_high": 249.87,
+    "or_low": 245.515,
+    "entry": 244.83,
+    "stop": 247.69,
+    "target": 239.11,
+    "dollar_vol": 2980105887.915,
+    "earnings_today": false,
+    "skip": "last 241.8 outside entry window (244.26..247.69)"
+   },
+   {
+    "symbol": "MSTR",
+    "trigger": "10:00",
+    "or_high": 69.13,
+    "or_low": 67.2,
+    "entry": 66.59,
+    "stop": 68.17,
+    "target": 63.43,
+    "dollar_vol": 2704767002.9739995,
+    "earnings_today": false,
+    "skip": "last 66.075 outside entry window (66.27..68.17)"
+   },
+   {
+    "symbol": "WMT",
+    "trigger": "09:55",
+    "or_high": 125.69,
+    "or_low": 124.43,
+    "entry": 124.41,
+    "stop": 125.06,
+    "target": 123.1,
+    "dollar_vol": 2584809550.0,
+    "earnings_today": false,
+    "skip": "last 123.68 outside entry window (124.28..125.06)"
+   },
+   {
+    "symbol": "V",
+    "trigger": "10:00",
+    "or_high": 438.1226,
+    "or_low": 433.46,
+    "entry": 432.9,
+    "stop": 435.79,
+    "target": 427.12,
+    "dollar_vol": 2395463075.5385003,
+    "earnings_today": false
+   },
+   {
+    "symbol": "MRNA",
+    "trigger": "09:55",
+    "or_high": 252.3,
+    "or_low": 246.3303,
+    "entry": 245.68,
+    "stop": 249.32,
+    "target": 238.41,
+    "dollar_vol": 2286183578.3640003,
+    "earnings_today": false
+   },
+   {
+    "symbol": "UNH",
+    "trigger": "09:45",
+    "or_high": 359.225,
+    "or_low": 354.225,
+    "entry": 353.28,
+    "stop": 356.73,
+    "target": 346.39,
+    "dollar_vol": 1954811732.2690003,
+    "earnings_today": false
+   },
+   {
+    "symbol": "AMAT",
+    "trigger": "10:05",
+    "or_high": 323.5,
+    "or_low": 314.27,
+    "entry": 313.74,
+    "stop": 318.89,
+    "target": 303.45,
+    "dollar_vol": 1935954552.2240002,
+    "earnings_today": false
+   },
+   {
+    "symbol": "XOM",
+    "trigger": "09:45",
+    "or_high": 163.64,
+    "or_low": 162.55,
+    "entry": 162.4,
+    "stop": 163.1,
+    "target": 161.01,
+    "dollar_vol": 1825475063.1,
+    "earnings_today": false
+   }
+  ]
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "short",
+  "risk_usd": 50.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 725.5800170898438,
+   "or_low": 717.8499755859375,
+   "last": 716.1300048828125,
+   "state": "below"
+  },
+  "counts": {
+   "requested": 635,
+   "fetched": 635,
+   "unusable": 17,
+   "illiquid": 0,
+   "scanned": 618,
+   "candidates": 119,
+   "confirmed": 119,
+   "unconfirmed": 0,
+   "hits": 39
+  },
+  "plans": [
+   {
+    "symbol": "ANT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 123.42,
+    "stop": 121.56,
+    "target": 127.14,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "TSLA",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 357.75,
+    "stop": 353.02,
+    "target": 367.21,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 14.0 % vs stop first 43.5 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 3,
+     "stop": 15,
+     "avg_R": -0.021
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Consumer Durables",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 141.84,
+    "stop": 139.53,
+    "target": 146.46,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 13.9 % vs stop first 51.4 %).",
+    "hist": {
+     "triggered": 34,
+     "target": 4,
+     "stop": 16,
+     "avg_R": -0.127
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Communications",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "AVGO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 342.55,
+    "stop": 332.63,
+    "target": 362.39,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 2 % (target first 0.4 % vs stop first 18.3 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 5,
+     "stop": 13,
+     "avg_R": -0.068
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ],
+    "B_skip": "last 329.04 outside entry window (332.63..344.53)"
+   },
+   {
+    "symbol": "APP",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 450.86,
+    "stop": 441.11,
+    "target": 470.36,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 19 % (target first 8.7 % vs stop first 38.2 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 5,
+     "stop": 15,
+     "avg_R": -0.02
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "SNOW",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 306.79,
+    "stop": 299.73,
+    "target": 320.91,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.8 % vs stop first 37.2 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 4,
+     "stop": 12,
+     "avg_R": 0.062
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ]
+   },
+   {
+    "symbol": "CRWV",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 46.75,
+    "stop": 45.73,
+    "target": 48.79,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 24.9 % vs stop first 62.8 %).",
+    "hist": {
+     "triggered": 31,
+     "target": 6,
+     "stop": 13,
+     "avg_R": 0.068
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "A_skip": [
+     "tm verdict",
+     "regime short"
+    ],
+    "B_skip": "last 45.11 outside entry window (45.73..46.95)"
+   },
+   {
+    "symbol": "ANET",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 200.6,
+    "stop": 196.27,
+    "target": 209.26,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.6 % vs stop first 39.3 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 4,
+     "stop": 12,
+     "avg_R": -0.066
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "A_skip": [
+     "tm verdict",
+     "history",
+     "regime short"
+    ],
+    "B_skip": "last 194.84 outside entry window (196.27..201.47)"
+   },
+   {
+    "symbol": "MU",
+    "arm": "scan",
+    "setup": "level:reclaim_ma20",
+    "trigger": "9:45 AM",
+    "entry": 770.44,
+    "stop": 727.05,
+    "target": 857.22,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.0 % vs stop first 5.7 %).",
+    "hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SPCX",
+    "arm": "scan",
+    "setup": "level:reclaim_ma20",
+    "trigger": "9:45 AM",
+    "entry": 139.85,
+    "stop": 136.27,
+    "target": 147.01,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 3.9 % vs stop first 30.0 %).",
+    "hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Communications",
+    "B_skip": "last 140.82 outside entry window (136.27..140.57)"
+   },
+   {
+    "symbol": "MRVL",
+    "arm": "scan",
+    "setup": "level:reclaim_ma20",
+    "trigger": "9:45 AM",
+    "entry": 155.47,
+    "stop": 150.07,
+    "target": 166.27,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.1 % vs stop first 34.6 %).",
+    "hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "PANW",
+    "arm": "scan",
+    "setup": "level:bull_flag",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PLTR",
+    "arm": "scan",
+    "setup": "level:breakout_20d",
+    "trigger": "9:45 AM",
+    "entry": 190.7,
+    "stop": 185.86,
+    "target": 200.38,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 2.4 % vs stop first 26.6 %).",
+    "hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "scan",
+    "setup": "level:breakout_20d",
+    "trigger": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "verdict": null,
+    "hist": {
+     "triggered": null,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   }
+  ],
+  "news_status": 1
  }
 }

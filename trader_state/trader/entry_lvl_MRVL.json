@@ -3,20 +3,20 @@
   "symbol": "MRVL",
   "setup": "level",
   "side": "buy",
-  "date": "2026-11-04",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 177.31,
+  "date": "2026-12-10",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 155.47,
+  "level": 154.07,
   "interval": "5m",
   "opening_range": {
-    "high": 166.29,
-    "low": 160.23,
+    "high": 156.56,
+    "low": 150.66,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-04T15:24:16Z",
-  "reason": "last close $163.16 (10:15 bar), $14.15 under the level $177.31 (-7.98%)"
+  "checked_at": "2026-12-10T15:23:37Z",
+  "reason": "the 9:40 bar closed above the level"
 }

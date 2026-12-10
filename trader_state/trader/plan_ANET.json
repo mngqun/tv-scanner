@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "ANET",
+  "side": "buy",
+  "date": "2026-12-10",
+  "setup": "orb",
+  "entry": 200.6,
+  "entry_time": "9:55 AM",
+  "entry_bar": 4,
+  "interval": "5m",
+  "opening_range": {
+    "high": 200.2,
+    "low": 192.35,
+    "minutes": 15
+  },
+  "stop": 196.27,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 209.26,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 4.33,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($200.20 + $192.35) / 2 = $196.275, rounded down",
+  "created_at": "2026-12-10T15:23:33Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

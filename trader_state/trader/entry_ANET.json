@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "ANET",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-10",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 200.6,
+  "level": 200.2,
+  "interval": "5m",
+  "opening_range": {
+    "high": 200.2,
+    "low": 192.35,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-10T15:23:33Z",
+  "reason": "the 9:50 bar closed above the range high"
+}

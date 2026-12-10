@@ -1,0 +1,30 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "MRVL",
+  "side": "buy",
+  "date": "2026-12-10",
+  "setup": "level",
+  "entry": 155.47,
+  "entry_time": "9:45 AM",
+  "entry_bar": 2,
+  "interval": "5m",
+  "opening_range": {
+    "high": 156.56,
+    "low": 150.66,
+    "minutes": 15
+  },
+  "stop": 150.07,
+  "stop_rule": "atr",
+  "stop_label": "2 x ATR(3) under the entry",
+  "target": 166.27,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 5.4,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "ATR $2.6955 over the 3 bars to the entry (fewer than 14 so far), rounded down",
+  "created_at": "2026-12-10T15:23:37Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it.",
+  "atr": 2.6955,
+  "atr_bars": 3
+}

@@ -3,20 +3,20 @@
   "symbol": "AVGO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-01",
+  "date": "2026-12-10",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 336.71,
-  "level": 334.97,
+  "price": 342.55,
+  "level": 341.77,
   "interval": "5m",
   "opening_range": {
-    "high": 334.97,
-    "low": 330.0,
+    "high": 341.77,
+    "low": 323.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T15:23:57Z",
+  "checked_at": "2026-12-10T15:23:27Z",
   "reason": "the 9:45 bar closed above the range high"
 }

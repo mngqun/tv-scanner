@@ -3,20 +3,20 @@
   "symbol": "MU",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-02",
+  "date": "2026-12-10",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 744.11,
-  "level": 738.3,
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 770.44,
+  "level": 739.76,
   "interval": "5m",
   "opening_range": {
-    "high": 732.9,
-    "low": 712.92,
+    "high": 776.73,
+    "low": 725.6,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T15:24:14Z",
-  "reason": "the 9:45 bar closed above the level"
+  "checked_at": "2026-12-10T15:23:34Z",
+  "reason": "the 9:40 bar closed above the level"
 }

@@ -1,0 +1,32 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-10T15:23:31Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (SNOW orb 2026-12-10)",
+  "orders": [
+    {
+      "symbol": "SNOW",
+      "side": "buy",
+      "qty": "7",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": "306.79",
+      "order_class": "bracket",
+      "take_profit_limit_price": "320.91",
+      "stop_loss_stop_price": "299.73",
+      "why": "opening-range breakout on SNOW: 7 shares, bound by your $50 max loss per trade (7 x 7.06 = $49.42 at the stop)",
+      "plan": {
+        "entry": 306.79,
+        "stop": 299.73,
+        "target": 320.91,
+        "risk_per_share": 7.06,
+        "max_loss": 49.42,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:40"
+      }
+    }
+  ]
+}

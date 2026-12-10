@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-13T15:23:49Z",
+  "created_at": "2026-12-10T15:23:30Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (APP orb 2026-11-13)",
+  "source": "trader/plan.json (APP orb 2026-12-10)",
   "orders": [
     {
       "symbol": "APP",
       "side": "buy",
-      "qty": "4",
+      "qty": "5",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "412.35",
+      "limit_price": "450.86",
       "order_class": "bracket",
-      "take_profit_limit_price": "436.87",
-      "stop_loss_stop_price": "400.09",
-      "why": "opening-range breakout on APP: 4 shares, bound by your $50 max loss per trade (4 x 12.26 = $49.04 at the stop)",
+      "take_profit_limit_price": "470.36",
+      "stop_loss_stop_price": "441.11",
+      "why": "opening-range breakout on APP: 5 shares, bound by your $50 max loss per trade (5 x 9.75 = $48.75 at the stop)",
       "plan": {
-        "entry": 412.35,
-        "stop": 400.09,
-        "target": 436.87,
-        "risk_per_share": 12.26,
-        "max_loss": 49.04,
+        "entry": 450.86,
+        "stop": 441.11,
+        "target": 470.36,
+        "risk_per_share": 9.75,
+        "max_loss": 48.75,
         "setup": "orb",
-        "entry_time": "9:55 AM",
+        "entry_time": "10:00 AM",
         "flat_by": "15:40"
       }
     }
