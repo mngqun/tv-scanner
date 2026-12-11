@@ -61,5 +61,10 @@
         "risk_usd": 50,
         "note": "CPI 08:30 ET (HIGH): $50 risk (eve = 9 Dec, already flat_swing for FOMC)"
     },
+    "2026-12-24": {
+        "flat_by": "12:40",
+        "flat_swing": true,
+        "note": "NYSE early close 13:00 ET (Christmas Eve): all intraday incl. Rule C flat by 12:40; no holds over Christmas"
+    },
     "_doc": "Per-day overrides for the paper ORB arm. Keys: YYYY-MM-DD -> {flat_by: 'HH:MM', risk_usd: 50, no_orb: true, note: '...'}. Written by the daily brief."
 }
