@@ -3,20 +3,20 @@
   "symbol": "TSM",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-30",
+  "date": "2026-12-11",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 369.32,
-  "level": 368.74,
+  "price": 325.04,
+  "level": 324.87,
   "interval": "5m",
   "opening_range": {
-    "high": 368.74,
-    "low": 362.8,
+    "high": 324.87,
+    "low": 321.81,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T15:24:10Z",
+  "checked_at": "2026-12-11T15:24:12Z",
   "reason": "the 9:45 bar closed above the range high"
 }
