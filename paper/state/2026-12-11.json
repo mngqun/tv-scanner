@@ -10,7 +10,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -218,6 +219,74 @@
   "placed": [
    "RCL",
    "HDB"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 644,
+   "fetched": 644,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 643,
+   "hits": 48
+  },
+  "hits": 48,
+  "picks": [
+   {
+    "symbol": "MSTR",
+    "setups": [
+     "oversold"
+    ],
+    "level": 69.13,
+    "prev_close": 64.33000183105469,
+    "sector": "Finance"
+   },
+   {
+    "symbol": "APP",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 454.8,
+    "prev_close": 438.3699951171875,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "BAC",
+    "setups": [
+     "oversold"
+    ],
+    "level": 46.91,
+    "prev_close": 45.31999969482422,
+    "sector": "Finance"
+   },
+   {
+    "symbol": "CRM",
+    "setups": [
+     "oversold"
+    ],
+    "level": 174.43,
+    "prev_close": 169.4199981689453,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "MOD",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 253.02,
+    "prev_close": 253.0,
+    "sector": "Producer Manufacturing"
+   },
+   {
+    "symbol": "NOW",
+    "setups": [
+     "oversold"
+    ],
+    "level": 84.52,
+    "prev_close": 79.94999694824219,
+    "sector": "Technology Services"
+   }
   ]
  }
 }
