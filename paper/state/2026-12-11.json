@@ -16,7 +16,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -28,7 +29,12 @@
   "[B] placed orb_short short GOOGL x18 stop_limit stop 267.16 tgt 258.4 -> 200 ",
   "[B] placed orb_short short BE x16 stop_limit stop 177.17 tgt 159.15 -> 200 ",
   "[B] placed orb_short short MSTR x58 stop_limit stop 62.83 tgt 57.74 -> 200 ",
-  "[B] placed orb_short short GEV x7 stop_limit stop 694.95 tgt 655.93 -> 200 "
+  "[B] placed orb_short short GEV x7 stop_limit stop 694.95 tgt 655.93 -> 200 ",
+  "[B] cancel unfilled entry orbs-B-2026-12-11-NVDA (filled 0.0)",
+  "[B] cancel unfilled entry orbs-B-2026-12-11-GOOGL (filled 0.0)",
+  "[B] cancel unfilled entry orbs-B-2026-12-11-BE (filled 0.0)",
+  "[B] cancel unfilled entry orbs-B-2026-12-11-MSTR (filled 0.0)",
+  "[B] cancel unfilled entry orbs-B-2026-12-11-GEV (filled 0.0)"
  ],
  "placed": [
   {

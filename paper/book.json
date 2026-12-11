@@ -330,7 +330,7 @@
   "sessions": [
    "2026-12-11"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -339,7 +339,7 @@
     "id": "37e807cf-f36f-4d02-9906-c7f9a7fdb8e1",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 40.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -352,7 +352,7 @@
     "id": "28abdb18-2217-4a6e-be3b-2a00262bcbb2",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 40.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -364,7 +364,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-11-GOOGL",
@@ -403,7 +405,7 @@
   "sessions": [
    "2026-12-11"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -412,7 +414,7 @@
     "id": "3a8ccedd-8e31-4ef1-b84e-40cd265a6030",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 18.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -425,7 +427,7 @@
     "id": "a391d73a-76a5-4723-8738-168566c75ce7",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 18.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -437,7 +439,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-11-BE",
@@ -476,7 +480,7 @@
   "sessions": [
    "2026-12-11"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -485,7 +489,7 @@
     "id": "ca08143d-f4d0-4b6d-9bb6-97433c7eb7dc",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 16.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -498,7 +502,7 @@
     "id": "27f2b904-d83b-4fe7-b17d-418843420da9",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 16.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -510,7 +514,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-11-MSTR",
@@ -549,7 +555,7 @@
   "sessions": [
    "2026-12-11"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -558,7 +564,7 @@
     "id": "d489d672-338e-46a6-8a94-19b541991fb2",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 58.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -571,7 +577,7 @@
     "id": "5e983362-2b08-45c7-8372-f9f0767e34b6",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 58.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -583,7 +589,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-11-GEV",
@@ -622,7 +630,7 @@
   "sessions": [
    "2026-12-11"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -631,7 +639,7 @@
     "id": "633172ec-6fd5-49f0-b6e9-89aeabd8fb77",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 7.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -644,7 +652,7 @@
     "id": "56b6551e-dece-4390-b8e5-018b39651492",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 7.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -656,6 +664,8 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  }
 ]
