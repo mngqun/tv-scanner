@@ -35,7 +35,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -52,7 +53,9 @@
   "[B] cancel unfilled entry orbs-B-2026-12-11-GOOGL (filled 0.0)",
   "[B] cancel unfilled entry orbs-B-2026-12-11-BE (filled 0.0)",
   "[B] cancel unfilled entry orbs-B-2026-12-11-MSTR (filled 0.0)",
-  "[B] cancel unfilled entry orbs-B-2026-12-11-GEV (filled 0.0)"
+  "[B] cancel unfilled entry orbs-B-2026-12-11-GEV (filled 0.0)",
+  "[B] close orb-B-2026-12-11-LLY 3 (flat-by, day) -> 200",
+  "[B] close scan-B-2026-12-11-MOD 19 (flat-by, day) -> 200"
  ],
  "placed": [
   {
@@ -914,5 +917,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }

@@ -180,7 +180,7 @@
     "id": "4514477b-59a8-4c26-9ba8-685f45c84961",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -193,7 +193,7 @@
     "id": "177e37de-dbcc-45c2-b531-b145752f86ea",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -203,9 +203,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "577891ec-e452-4310-9193-f5a11e7078bc",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 3.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 3.0
+  "remaining": 3.0,
+  "exit_order_ids": [
+   "577891ec-e452-4310-9193-f5a11e7078bc"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-11 15:41",
+    "what": "close (flat-by) day",
+    "qty": 3,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "scan-B-2026-12-11-MOD",
@@ -266,7 +293,7 @@
     "id": "7989c17a-1784-4473-9c9c-c9093d97a624",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 19.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -279,7 +306,7 @@
     "id": "31568038-7673-4a20-abd7-893d373999cb",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 19.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -289,9 +316,37 @@
     "tif": "day"
    }
   ],
-  "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 19.0
+  "exits": [
+   {
+    "id": "30852cfd-2331-42fc-8406-f5fa7f369b3b",
+    "type": "market",
+    "side": "sell",
+    "status": "filled",
+    "qty": 19.0,
+    "filled_qty": 19.0,
+    "avg": 253.48,
+    "filled_at": "2026-12-11T20:41:17.560718975Z",
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exit_filled": 19.0,
+  "remaining": 0.0,
+  "exit_order_ids": [
+   "30852cfd-2331-42fc-8406-f5fa7f369b3b"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-11 15:41",
+    "what": "close (flat-by) day",
+    "qty": 19,
+    "http": 200,
+    "msg": null
+   }
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-11-NVDA",
