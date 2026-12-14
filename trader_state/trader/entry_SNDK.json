@@ -3,20 +3,20 @@
   "symbol": "SNDK",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-09",
+  "date": "2026-12-14",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 91.36,
-  "level": 91.06,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 93.38,
+  "level": 93.11,
   "interval": "5m",
   "opening_range": {
-    "high": 91.06,
-    "low": 87.85,
+    "high": 93.11,
+    "low": 86.64,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T15:23:46Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-14T15:23:57Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

@@ -3,20 +3,20 @@
   "symbol": "MSTR",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "waiting",
   "time": null,
   "bar_start": null,
   "bar_index": null,
   "price": null,
-  "level": 69.13,
+  "level": 64.0,
   "interval": "5m",
   "opening_range": {
-    "high": 64.0,
-    "low": 61.65,
+    "high": 62.62,
+    "low": 60.38,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:24:21Z",
-  "reason": "last close $61.18 (10:15 bar), $7.95 under the level $69.13 (-11.50%)"
+  "checked_at": "2026-12-14T15:24:17Z",
+  "reason": "last close $62.03 (10:15 bar), $1.97 under the level $64.00 (-3.08%)"
 }

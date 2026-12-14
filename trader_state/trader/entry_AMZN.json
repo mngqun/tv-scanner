@@ -3,20 +3,20 @@
   "symbol": "AMZN",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-08",
+  "date": "2026-12-14",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 261.12,
-  "level": 260.34,
+  "price": 255.2,
+  "level": 254.25,
   "interval": "5m",
   "opening_range": {
-    "high": 260.34,
-    "low": 255.66,
+    "high": 254.25,
+    "low": 250.74,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T15:23:45Z",
+  "checked_at": "2026-12-14T15:24:01Z",
   "reason": "the 9:45 bar closed above the range high"
 }
