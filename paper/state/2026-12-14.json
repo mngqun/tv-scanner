@@ -30,7 +30,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -57,7 +58,11 @@
   "[B] cancel unfilled entry scan-B-2026-12-14-MRVL (filled 0.0)",
   "[B] cancel unfilled entry orbs-B-2026-12-14-PG (filled 0.0)",
   "[B] cancel unfilled entry orbs-B-2026-12-14-GILD (filled 0.0)",
-  "[B] cancel unfilled entry orbs-B-2026-12-14-INTU (filled 0.0)"
+  "[B] cancel unfilled entry orbs-B-2026-12-14-INTU (filled 0.0)",
+  "[B] close scan-B-2026-12-14-AVGO 3 (flat-by, day) -> 200",
+  "[B] close scan-B-2026-12-14-SHOP 8 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-14-MRNA 21 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-14-COIN 51 (flat-by, day) -> 200"
  ],
  "rulec": {
   "at": "09:37",
@@ -907,5 +912,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }
