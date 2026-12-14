@@ -3,8 +3,136 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "ACM",
+    "why": "gap 0.52% / 0.17 ATR"
+   },
+   {
+    "symbol": "OGE",
+    "why": "gap 0.66% / 0.42 ATR"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap 0.98% / 0.21 ATR"
+   },
+   {
+    "symbol": "RKLB",
+    "why": "gap 3.85% / 0.52 ATR"
+   },
+   {
+    "symbol": "OTIS",
+    "why": "gap 0.82% / 0.33 ATR"
+   },
+   {
+    "symbol": "ORCL",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "MDLN",
+    "why": "gap 2.26% / 0.61 ATR"
+   },
+   {
+    "symbol": "GEV",
+    "why": "gap 2.54% / 0.40 ATR"
+   },
+   {
+    "symbol": "RBLX",
+    "why": "gap 2.35% / 0.44 ATR"
+   },
+   {
+    "symbol": "PS",
+    "why": "gap 2.00% / 0.26 ATR"
+   },
+   {
+    "symbol": "TIGO",
+    "why": "gap 1.82% / 0.50 ATR"
+   },
+   {
+    "symbol": "TSLA",
+    "why": "gap 2.30% / 0.38 ATR"
+   },
+   {
+    "symbol": "NWS",
+    "why": "gap 1.19% / 0.50 ATR"
+   },
+   {
+    "symbol": "IP",
+    "why": "gap 1.25% / 0.21 ATR"
+   },
+   {
+    "symbol": "TPR",
+    "why": "gap 1.21% / 0.31 ATR"
+   },
+   {
+    "symbol": "VYLR",
+    "why": "gap 1.07% / 0.31 ATR"
+   },
+   {
+    "symbol": "NTRA",
+    "why": "gap 1.77% / 0.33 ATR"
+   },
+   {
+    "symbol": "BAX",
+    "why": "gap 1.88% / 0.54 ATR"
+   },
+   {
+    "symbol": "BG",
+    "why": "gap 1.58% / 0.41 ATR"
+   },
+   {
+    "symbol": "PRU",
+    "why": "gap 1.24% / 0.43 ATR"
+   },
+   {
+    "symbol": "DECK",
+    "why": "gap 2.15% / 0.51 ATR"
+   },
+   {
+    "symbol": "MRVL",
+    "why": "gap 1.93% / 0.24 ATR"
+   },
+   {
+    "symbol": "EIX",
+    "why": "gap 2.16% / 0.96 ATR"
+   },
+   {
+    "symbol": "FISV",
+    "why": "gap 2.08% / 0.42 ATR"
+   },
+   {
+    "symbol": "DINO",
+    "why": "gap 0.67% / 0.17 ATR"
+   },
+   {
+    "symbol": "YPF",
+    "why": "gap 1.24% / 0.24 ATR"
+   },
+   {
+    "symbol": "SW",
+    "why": "gap 1.38% / 0.31 ATR"
+   },
+   {
+    "symbol": "TAK",
+    "why": "gap 1.89% / 0.90 ATR"
+   },
+   {
+    "symbol": "MDT",
+    "why": "gap 1.81% / 0.62 ATR"
+   },
+   {
+    "symbol": "AFRM",
+    "why": "gap 1.93% / 0.37 ATR"
+   }
+  ],
+  "placed": []
+ }
 }
