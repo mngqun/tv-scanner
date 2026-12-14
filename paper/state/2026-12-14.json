@@ -5,7 +5,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [],
@@ -135,5 +136,73 @@
    }
   ],
   "placed": []
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 636,
+   "fetched": 636,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 635,
+   "hits": 137
+  },
+  "hits": 137,
+  "picks": [
+   {
+    "symbol": "SPCX",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 146.9,
+    "prev_close": 144.75999450683594,
+    "sector": "Communications"
+   },
+   {
+    "symbol": "AVGO",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 353.22,
+    "prev_close": 350.79998779296875,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "META",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 688.0,
+    "prev_close": 687.3400268554688,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "MRVL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 150.98,
+    "prev_close": 148.86000061035156,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SHOP",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 163.0,
+    "prev_close": 161.27999877929688,
+    "sector": "Commercial Services"
+   },
+   {
+    "symbol": "MSTR",
+    "setups": [
+     "oversold"
+    ],
+    "level": 64.0,
+    "prev_close": 60.15999984741211,
+    "sector": "Finance"
+   }
+  ]
  }
 }
