@@ -1,6 +1,6 @@
 {
- "legs": 206,
- "trades": 198,
+ "legs": 212,
+ "trades": 204,
  "arms": {
   "A:tqqq": {
    "trades": 8,
@@ -42,33 +42,33 @@
    "go_live": false
   },
   "B:orb": {
-   "trades": 74,
-   "win_rate": 0.392,
-   "avg_R": -0.09,
-   "total_R": -6.66,
-   "pess_trades": 74,
-   "pess_avg_R": -0.09,
+   "trades": 76,
+   "win_rate": 0.382,
+   "avg_R": -0.115,
+   "total_R": -8.71,
+   "pess_trades": 76,
+   "pess_avg_R": -0.115,
    "pess_ci95": [
-    -0.299,
-    0.132
+    -0.322,
+    0.103
    ],
    "max_dd_R": 13.71,
    "worst_day_usd": -183.26,
-   "avg_slippage_R": 0.048,
-   "median_mfe_R": 0.88,
-   "median_mae_R": 0.71,
+   "avg_slippage_R": 0.047,
+   "median_mfe_R": 0.81,
+   "median_mae_R": 0.74,
    "exit_mix": {
     "target": 5,
-    "stop": 24,
+    "stop": 26,
     "flat-by": 45
    },
    "first": "2026-11-02",
-   "last": "2026-12-11",
-   "avg_R_fill": -0.089,
-   "days": 25,
+   "last": "2026-12-14",
+   "avg_R_fill": -0.113,
+   "days": 26,
    "pess_ci95_days": [
-    -0.407,
-    0.224
+    -0.429,
+    0.194
    ],
    "go_live_checks": {
     "n>=40": true,
@@ -155,37 +155,37 @@
    "go_live": false
   },
   "B:orb:spy_inside": {
-   "trades": 41,
-   "win_rate": 0.488,
-   "avg_R": 0.114,
-   "total_R": 4.68,
-   "pess_trades": 41,
-   "pess_avg_R": 0.114,
+   "trades": 43,
+   "win_rate": 0.465,
+   "avg_R": 0.061,
+   "total_R": 2.62,
+   "pess_trades": 43,
+   "pess_avg_R": 0.061,
    "pess_ci95": [
-    -0.161,
-    0.4
+    -0.213,
+    0.344
    ],
-   "max_dd_R": 8.2,
+   "max_dd_R": 10.26,
    "worst_day_usd": -116.24,
-   "avg_slippage_R": 0.039,
-   "median_mfe_R": 1.14,
-   "median_mae_R": 0.52,
+   "avg_slippage_R": 0.038,
+   "median_mfe_R": 1.02,
+   "median_mae_R": 0.55,
    "exit_mix": {
-    "stop": 9,
+    "stop": 11,
     "flat-by": 29,
     "target": 3
    },
    "first": "2026-11-03",
-   "last": "2026-12-11",
-   "avg_R_fill": 0.11,
-   "days": 14,
+   "last": "2026-12-14",
+   "avg_R_fill": 0.058,
+   "days": 15,
    "pess_ci95_days": [
-    -0.348,
-    0.529
+    -0.396,
+    0.466
    ],
    "go_live_checks": {
     "n>=40": true,
-    "avg>=+0.10R": true,
+    "avg>=+0.10R": false,
     "ci_low_by_day>0": false,
     "max_dd<=8R": false,
     "slippage<=0.05R": true
@@ -193,33 +193,33 @@
    "go_live": false
   },
   "B:orb_short": {
-   "trades": 62,
-   "win_rate": 0.387,
-   "avg_R": -0.128,
-   "total_R": -7.97,
-   "pess_trades": 62,
-   "pess_avg_R": -0.128,
+   "trades": 64,
+   "win_rate": 0.391,
+   "avg_R": -0.116,
+   "total_R": -7.4,
+   "pess_trades": 64,
+   "pess_avg_R": -0.116,
    "pess_ci95": [
-    -0.371,
-    0.122
+    -0.35,
+    0.135
    ],
    "max_dd_R": 13.25,
    "worst_day_usd": -159.36,
    "avg_slippage_R": 0.038,
-   "median_mfe_R": 0.6,
+   "median_mfe_R": 0.65,
    "median_mae_R": 0.82,
    "exit_mix": {
     "stop": 25,
-    "flat-by": 33,
+    "flat-by": 35,
     "target": 4
    },
    "first": "2026-11-03",
-   "last": "2026-12-10",
-   "avg_R_fill": -0.128,
-   "days": 25,
+   "last": "2026-12-14",
+   "avg_R_fill": -0.115,
+   "days": 26,
    "pess_ci95_days": [
-    -0.415,
-    0.171
+    -0.395,
+    0.175
    ],
    "go_live_checks": {
     "n>=40": true,
@@ -271,32 +271,32 @@
    "go_live": false
   },
   "B:scan": {
-   "trades": 20,
-   "win_rate": 0.4,
-   "avg_R": -0.063,
-   "total_R": -1.26,
-   "pess_trades": 20,
-   "pess_avg_R": -0.063,
+   "trades": 22,
+   "win_rate": 0.364,
+   "avg_R": -0.117,
+   "total_R": -2.58,
+   "pess_trades": 22,
+   "pess_avg_R": -0.117,
    "pess_ci95": [
-    -0.359,
-    0.242
+    -0.397,
+    0.168
    ],
    "max_dd_R": 2.8,
-   "worst_day_usd": -46.6,
+   "worst_day_usd": -57.0,
    "avg_slippage_R": 0.054,
-   "median_mfe_R": 0.41,
-   "median_mae_R": 0.45,
+   "median_mfe_R": 0.36,
+   "median_mae_R": 0.46,
    "exit_mix": {
     "stop": 3,
-    "flat-by": 17
+    "flat-by": 19
    },
    "first": "2026-11-02",
-   "last": "2026-12-11",
-   "avg_R_fill": -0.05,
-   "days": 13,
+   "last": "2026-12-14",
+   "avg_R_fill": -0.103,
+   "days": 14,
    "pess_ci95_days": [
-    -0.286,
-    0.155
+    -0.347,
+    0.114
    ],
    "go_live_checks": {
     "n>=40": false,
@@ -308,31 +308,31 @@
    "go_live": false
   },
   "B:scan:level:breakout_20d": {
-   "trades": 7,
-   "win_rate": 0.429,
-   "avg_R": 0.022,
-   "total_R": 0.15,
-   "pess_trades": 7,
-   "pess_avg_R": 0.022,
+   "trades": 8,
+   "win_rate": 0.375,
+   "avg_R": -0.039,
+   "total_R": -0.31,
+   "pess_trades": 8,
+   "pess_avg_R": -0.039,
    "pess_ci95": [
-    -0.328,
-    0.426
+    -0.359,
+    0.351
    ],
    "max_dd_R": 1.42,
    "worst_day_usd": -28.8,
-   "avg_slippage_R": 0.063,
-   "median_mfe_R": 0.39,
-   "median_mae_R": 0.43,
+   "avg_slippage_R": 0.067,
+   "median_mfe_R": 0.35,
+   "median_mae_R": 0.45,
    "exit_mix": {
-    "flat-by": 7
+    "flat-by": 8
    },
    "first": "2026-11-02",
-   "last": "2026-12-11",
-   "avg_R_fill": 0.019,
-   "days": 7,
+   "last": "2026-12-14",
+   "avg_R_fill": -0.036,
+   "days": 8,
    "pess_ci95_days": [
-    -0.328,
-    0.426
+    -0.359,
+    0.351
    ],
    "go_live_checks": {
     "n>=40": false,
@@ -524,36 +524,36 @@
    "go_live": false
   },
   "B:scan:level:reclaim_ma20": {
-   "trades": 6,
-   "win_rate": 0.5,
-   "avg_R": 0.153,
-   "total_R": 0.92,
-   "pess_trades": 6,
-   "pess_avg_R": 0.153,
+   "trades": 7,
+   "win_rate": 0.429,
+   "avg_R": 0.008,
+   "total_R": 0.06,
+   "pess_trades": 7,
+   "pess_avg_R": 0.008,
    "pess_ci95": [
-    -0.507,
-    0.845
+    -0.596,
+    0.671
    ],
-   "max_dd_R": 1.32,
-   "worst_day_usd": -22.65,
-   "avg_slippage_R": 0.036,
-   "median_mfe_R": 0.9,
-   "median_mae_R": 0.34,
+   "max_dd_R": 2.18,
+   "worst_day_usd": -36.52,
+   "avg_slippage_R": 0.031,
+   "median_mfe_R": 0.85,
+   "median_mae_R": 0.46,
    "exit_mix": {
-    "flat-by": 5,
+    "flat-by": 6,
     "stop": 1
    },
    "first": "2026-11-11",
-   "last": "2026-12-03",
-   "avg_R_fill": 0.144,
-   "days": 4,
+   "last": "2026-12-14",
+   "avg_R_fill": 0.001,
+   "days": 5,
    "pess_ci95_days": [
-    -0.411,
-    0.435
+    -0.61,
+    0.352
    ],
    "go_live_checks": {
     "n>=40": false,
-    "avg>=+0.10R": true,
+    "avg>=+0.10R": false,
     "ci_low_by_day>0": false,
     "max_dd<=8R": true,
     "slippage<=0.05R": true

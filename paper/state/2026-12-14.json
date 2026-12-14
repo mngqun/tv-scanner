@@ -33,7 +33,8 @@
   "15:37",
   "15:41",
   "15:47",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [],
  "log": [
@@ -64,7 +65,8 @@
   "[B] close scan-B-2026-12-14-AVGO 3 (flat-by, day) -> 200",
   "[B] close scan-B-2026-12-14-SHOP 8 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-14-MRNA 21 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-14-COIN 51 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-14-COIN 51 (flat-by, day) -> 200",
+  "ledger 2026-12-14: 6 legs closed, 9 unfilled, 0 still open"
  ],
  "rulec": {
   "at": "09:37",
@@ -915,5 +917,342 @@
   ],
   "news_status": 0
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-14-MU",
+   "base": "orb-B-2026-12-14-MU",
+   "symbol": "MU",
+   "side": "long",
+   "qty": 2.0,
+   "entry_type": "limit",
+   "plan_entry": 798.47,
+   "stop": 781.92,
+   "target": 831.57,
+   "avg_entry": 798.78,
+   "avg_exit": 781.82,
+   "exit": "stop",
+   "pnl": -33.92,
+   "planned_risk": 33.1,
+   "R": -1.025,
+   "slippage_R": 0.019,
+   "filled_at": "2026-12-14T15:25:17.265905142Z",
+   "exited_at": "2026-12-14T16:26:19.149382812Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Electronic Technology",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 20 % (target first 13.2 % vs stop first 52.7 %).",
+    "tm_hist": {
+     "triggered": 31,
+     "target": 5,
+     "stop": 12,
+     "avg_R": 0.074
+    },
+    "risk": "PASS",
+    "news": [],
+    "trigger": "9:50 AM",
+    "setups": null
+   },
+   "mfe_R": 0.06,
+   "mae_R": 1.03,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-14-AMZN",
+   "base": "orb-B-2026-12-14-AMZN",
+   "symbol": "AMZN",
+   "side": "long",
+   "qty": 18.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 255.2,
+   "stop": 252.49,
+   "target": 260.62,
+   "avg_entry": 255.22,
+   "avg_exit": 252.43,
+   "exit": "stop",
+   "pnl": -50.22,
+   "planned_risk": 48.78,
+   "R": -1.03,
+   "slippage_R": 0.007,
+   "filled_at": "2026-12-14T15:25:27.120124161Z",
+   "exited_at": "2026-12-14T17:16:23.002520228Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Retail Trade",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 10.1 % vs stop first 48.8 %).",
+    "tm_hist": {
+     "triggered": 36,
+     "target": 6,
+     "stop": 21,
+     "avg_R": -0.113
+    },
+    "risk": "PASS",
+    "news": [
+     "deal: Nielsen Unveils Bespoke Measurement Deal With Microsoft Ads"
+    ],
+    "trigger": "9:50 AM",
+    "setups": null
+   },
+   "mfe_R": 0.13,
+   "mae_R": 1.08,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "scan",
+   "setup": "level:reclaim_ma20",
+   "id": "scan-B-2026-12-14-AVGO",
+   "base": "scan-B-2026-12-14-AVGO",
+   "symbol": "AVGO",
+   "side": "long",
+   "qty": 3.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 363.33,
+   "stop": 349.15,
+   "target": 391.69,
+   "avg_entry": 363.36,
+   "avg_exit": 351.1867,
+   "exit": "flat-by",
+   "pnl": -36.52,
+   "planned_risk": 42.54,
+   "R": -0.858,
+   "slippage_R": 0.002,
+   "filled_at": "2026-12-14T16:04:56.183112638Z",
+   "exited_at": "2026-12-14T20:41:22.023223582Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Electronic Technology",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 0 % (target first 0.0 % vs stop first 8.5 %).",
+    "tm_hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "news": [],
+    "trigger": "9:45 AM",
+    "setups": [
+     "reclaim_ma20"
+    ]
+   },
+   "mfe_R": 0.03,
+   "mae_R": 0.93,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "scan",
+   "setup": "level:breakout_20d",
+   "id": "scan-B-2026-12-14-SHOP",
+   "base": "scan-B-2026-12-14-SHOP",
+   "symbol": "SHOP",
+   "side": "long",
+   "qty": 8.0,
+   "entry_type": "limit",
+   "plan_entry": 166.49,
+   "stop": 160.97,
+   "target": 177.53,
+   "avg_entry": 167.01,
+   "avg_exit": 164.45,
+   "exit": "flat-by",
+   "pnl": -20.48,
+   "planned_risk": 44.16,
+   "R": -0.464,
+   "slippage_R": 0.094,
+   "filled_at": "2026-12-14T15:25:32.12371595Z",
+   "exited_at": "2026-12-14T20:41:20.782947814Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Commercial Services",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 2.0 % vs stop first 17.3 %).",
+    "tm_hist": {
+     "triggered": 0,
+     "target": null,
+     "stop": null,
+     "avg_R": null
+    },
+    "risk": null,
+    "news": [],
+    "trigger": "9:45 AM",
+    "setups": [
+     "breakout_20d"
+    ]
+   },
+   "mfe_R": 0.05,
+   "mae_R": 0.85,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "orb_short",
+   "setup": "orb_breakdown",
+   "id": "orbs-B-2026-12-14-MRNA",
+   "base": "orbs-B-2026-12-14-MRNA",
+   "symbol": "MRNA",
+   "side": "short",
+   "qty": 21.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 230.74,
+   "stop": 234.99,
+   "target": 222.22,
+   "avg_entry": 230.53,
+   "avg_exit": 231.09,
+   "exit": "flat-by",
+   "pnl": -11.76,
+   "planned_risk": 89.25,
+   "R": -0.132,
+   "slippage_R": 0.049,
+   "filled_at": "2026-12-14T15:27:01.784680904Z",
+   "exited_at": "2026-12-14T20:41:24.531313648Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Health Technology",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "trigger": "10:05",
+    "earnings_today": false
+   },
+   "mfe_R": 0.91,
+   "mae_R": 0.97,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-14",
+   "closed_day": "2026-12-14",
+   "account": "B",
+   "arm": "orb_short",
+   "setup": "orb_breakdown",
+   "id": "orbs-B-2026-12-14-COIN",
+   "base": "orbs-B-2026-12-14-COIN",
+   "symbol": "COIN",
+   "side": "short",
+   "qty": 51.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 96.87,
+   "stop": 98.54,
+   "target": 93.54,
+   "avg_entry": 96.85,
+   "avg_exit": 95.68,
+   "exit": "flat-by",
+   "pnl": 59.67,
+   "planned_risk": 85.17,
+   "R": 0.701,
+   "slippage_R": 0.012,
+   "filled_at": "2026-12-14T15:56:45.793008267Z",
+   "exited_at": "2026-12-14T20:41:30.130130051Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Finance",
+   "features": {
+    "regime": "short",
+    "spy_or": "inside",
+    "trigger": "09:55",
+    "earnings_today": false
+   },
+   "mfe_R": 1.31,
+   "mae_R": 0.28,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "orb-B-2026-12-14-SNDK",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNDK",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-14-INTC",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "INTC",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-14-TSM",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "TSM",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-14-SPCX",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "SPCX",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-14-META",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "META",
+   "status": "canceled"
+  },
+  {
+   "id": "scan-B-2026-12-14-MRVL",
+   "account": "B",
+   "arm": "scan",
+   "symbol": "MRVL",
+   "status": "canceled"
+  },
+  {
+   "id": "orbs-B-2026-12-14-PG",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "PG",
+   "status": "canceled"
+  },
+  {
+   "id": "orbs-B-2026-12-14-GILD",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "GILD",
+   "status": "canceled"
+  },
+  {
+   "id": "orbs-B-2026-12-14-INTU",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "INTU",
+   "status": "canceled"
+  }
+ ]
 }
