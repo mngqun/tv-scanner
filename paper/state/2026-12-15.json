@@ -6,8 +6,136 @@
   "06:57",
   "08:28",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "NET",
+    "why": "gap 6.06% / 0.72 ATR"
+   },
+   {
+    "symbol": "ORCL",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "SYM",
+    "why": "gap 4.02% / 0.53 ATR"
+   },
+   {
+    "symbol": "SMTC",
+    "why": "gap 5.18% / 0.63 ATR"
+   },
+   {
+    "symbol": "TSLA",
+    "why": "gap 3.63% / 0.69 ATR"
+   },
+   {
+    "symbol": "NVT",
+    "why": "gap 3.52% / 0.67 ATR"
+   },
+   {
+    "symbol": "NBIS",
+    "why": "gap 3.07% / 0.26 ATR"
+   },
+   {
+    "symbol": "CNP",
+    "why": "gap 0.43% / 0.22 ATR"
+   },
+   {
+    "symbol": "CMCSA",
+    "why": "gap 2.95% / 0.85 ATR"
+   },
+   {
+    "symbol": "SOLS",
+    "why": "gap 2.18% / 0.56 ATR"
+   },
+   {
+    "symbol": "OKTA",
+    "why": "gap 2.49% / 0.28 ATR"
+   },
+   {
+    "symbol": "META",
+    "why": "gap 2.19% / 0.54 ATR"
+   },
+   {
+    "symbol": "ALAB",
+    "why": "gap 2.65% / 0.25 ATR"
+   },
+   {
+    "symbol": "WELL",
+    "why": "gap 0.48% / 0.25 ATR"
+   },
+   {
+    "symbol": "MU",
+    "why": "gap 2.42% / 0.29 ATR"
+   },
+   {
+    "symbol": "UAL",
+    "why": "gap 2.90% / 0.66 ATR"
+   },
+   {
+    "symbol": "PLTR",
+    "why": "gap 2.23% / 0.48 ATR"
+   },
+   {
+    "symbol": "CTSH",
+    "why": "gap -0.71% / -0.18 ATR"
+   },
+   {
+    "symbol": "QNT",
+    "why": "gap 1.46% / 0.13 ATR"
+   },
+   {
+    "symbol": "ANT",
+    "why": "gap 1.96% / 0.21 ATR"
+   },
+   {
+    "symbol": "DAL",
+    "why": "gap 1.57% / 0.43 ATR"
+   },
+   {
+    "symbol": "LSCC",
+    "why": "gap 2.41% / 0.31 ATR"
+   },
+   {
+    "symbol": "GMAB",
+    "why": "gap 2.10% / 0.45 ATR"
+   },
+   {
+    "symbol": "MTSI",
+    "why": "gap 2.61% / 0.35 ATR"
+   },
+   {
+    "symbol": "BKNG",
+    "why": "gap 2.51% / 0.73 ATR"
+   },
+   {
+    "symbol": "ARMK",
+    "why": "gap 0.68% / 0.29 ATR"
+   },
+   {
+    "symbol": "CBRS",
+    "why": "gap 1.79% / 0.16 ATR"
+   },
+   {
+    "symbol": "COHR",
+    "why": "gap 1.89% / 0.21 ATR"
+   },
+   {
+    "symbol": "AMRZ",
+    "why": "gap 2.07% / 0.63 ATR"
+   },
+   {
+    "symbol": "IOT",
+    "why": "gap 0.15% / 0.03 ATR"
+   }
+  ],
+  "placed": []
+ }
 }
