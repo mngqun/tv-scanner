@@ -8,7 +8,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:06"
  ],
  "queue_done": [],
  "log": [],
@@ -138,5 +139,73 @@
    }
   ],
   "placed": []
+ },
+ "scan": {
+  "at": "10:06",
+  "counts": {
+   "requested": 616,
+   "fetched": 616,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 615,
+   "hits": 125
+  },
+  "hits": 125,
+  "picks": [
+   {
+    "symbol": "SPCX",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 148.83,
+    "prev_close": 146.9499969482422,
+    "sector": "Communications"
+   },
+   {
+    "symbol": "MSFT",
+    "setups": [
+     "oversold"
+    ],
+    "level": 443.05,
+    "prev_close": 428.19000244140625,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 124.49,
+    "prev_close": 119.01000213623047,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SHOP",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 167.85,
+    "prev_close": 164.22999572753906,
+    "sector": "Commercial Services"
+   },
+   {
+    "symbol": "MSTR",
+    "setups": [
+     "oversold"
+    ],
+    "level": 62.62,
+    "prev_close": 59.04999923706055,
+    "sector": "Finance"
+   },
+   {
+    "symbol": "APP",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 459.13,
+    "prev_close": 431.92999267578125,
+    "sector": "Technology Services"
+   }
+  ]
  }
 }
