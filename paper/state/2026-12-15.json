@@ -35,7 +35,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -57,7 +58,8 @@
   "[B] close orb-B-2026-12-15-RBLX 30 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-15-AAPL 15 (flat-by, day) -> 200",
   "[B] close orbs-B-2026-12-15-SNDK 37 (flat-by, day) -> 200",
-  "[B] close orbs-B-2026-12-15-AMZN 19 (flat-by, day) -> 200"
+  "[B] close orbs-B-2026-12-15-AMZN 19 (flat-by, day) -> 200",
+  "[B] reconcile INTC: actual -96.0 expected 0 in-flight 0 -> 200"
  ],
  "rulec": {
   "at": "09:37",
@@ -885,5 +887,17 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2,
+ "reconcile": [
+  {
+   "at": "15:47",
+   "account": "B",
+   "symbol": "INTC",
+   "actual": -96.0,
+   "expected": 0,
+   "in_flight": 0,
+   "order_http": 200,
+   "msg": null
+  }
+ ]
 }

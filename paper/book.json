@@ -337,18 +337,18 @@
     "id": "6dbdea6a-6fd3-4d50-869d-8a8657a196b2",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 30.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 30.0,
+    "avg": 72.110667,
+    "filled_at": "2026-12-15T20:41:20.137793127Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 30.0,
+  "exit_filled": 30.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "6dbdea6a-6fd3-4d50-869d-8a8657a196b2"
   ],
@@ -361,7 +361,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-15-SPCX",
@@ -600,18 +601,18 @@
     "id": "6cb43a90-1ce4-4688-bd34-5de901da7e6b",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 15.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 15.0,
+    "avg": 329.03,
+    "filled_at": "2026-12-15T20:41:17.670515193Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 15.0,
+  "exit_filled": 15.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "6cb43a90-1ce4-4688-bd34-5de901da7e6b"
   ],
@@ -624,7 +625,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-15-MSFT",
@@ -849,18 +851,18 @@
     "id": "cce0253f-5642-4d24-9d27-623a8998387d",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 37.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 37.0,
+    "avg": 82.81,
+    "filled_at": "2026-12-15T20:41:18.971582729Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 37.0,
+  "exit_filled": 37.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "cce0253f-5642-4d24-9d27-623a8998387d"
   ],
@@ -873,7 +875,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-15-AMZN",
@@ -949,18 +952,18 @@
     "id": "b3f02b7a-6aa6-4b44-ad81-8c3f29f5cb0a",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 19.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 19.0,
+    "avg": 252.63,
+    "filled_at": "2026-12-15T20:41:19.684165355Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 19.0,
+  "exit_filled": 19.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "b3f02b7a-6aa6-4b44-ad81-8c3f29f5cb0a"
   ],
@@ -973,6 +976,7 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  }
 ]
