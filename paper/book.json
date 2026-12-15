@@ -527,16 +527,16 @@
   "sessions": [
    "2026-12-15"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 15.0,
+  "entry_avg": 330.166,
+  "filled_at": "2026-12-15T15:23:41.711577643Z",
   "legs": [
    {
     "id": "41c9ed79-b368-4759-a7c2-1fcd2e86cb85",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 15.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -561,7 +561,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 15.0
  },
  {
   "id": "orbs-B-2026-12-15-MSFT",
@@ -600,16 +600,16 @@
   "sessions": [
    "2026-12-15"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 11.0,
+  "entry_avg": 431.15,
+  "filled_at": "2026-12-15T15:23:27.289696636Z",
   "legs": [
    {
     "id": "3c64e4be-5d3b-4008-8025-e99e0dee4e52",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -634,7 +634,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 11.0
  },
  {
   "id": "orbs-B-2026-12-15-AMD",
@@ -746,16 +746,16 @@
   "sessions": [
    "2026-12-15"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 37.0,
+  "entry_avg": 84.583513,
+  "filled_at": "2026-12-15T15:23:16.816818732Z",
   "legs": [
    {
     "id": "215f02f0-7a87-4d4c-a171-354d9187b685",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 37.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -780,7 +780,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 37.0
  },
  {
   "id": "orbs-B-2026-12-15-AMZN",
@@ -819,16 +819,16 @@
   "sessions": [
    "2026-12-15"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 19.0,
+  "entry_avg": 255.57,
+  "filled_at": "2026-12-15T15:23:16.184606218Z",
   "legs": [
    {
     "id": "10330722-2251-4996-aede-7509f4b3b258",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 19.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -853,6 +853,6 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 19.0
  }
 ]
