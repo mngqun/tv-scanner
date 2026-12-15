@@ -691,7 +691,7 @@
     "id": "65f711d0-59c5-45bb-935e-69d069902965",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -704,19 +704,20 @@
     "id": "4161e4f0-30c7-429b-ac23-9eaafd5f8bb4",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "filled",
     "qty": 12.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 12.0,
+    "avg": 415.17,
+    "filled_at": "2026-12-15T16:52:05.448590458Z",
     "stop_price": "414.84",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 12.0
+  "exit_filled": 12.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-15-SNDK",
