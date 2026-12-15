@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "BAC",
+  "side": "buy",
+  "date": "2026-12-15",
+  "setup": "orb",
+  "entry": 44.35,
+  "entry_time": "9:55 AM",
+  "entry_bar": 4,
+  "interval": "5m",
+  "opening_range": {
+    "high": 44.35,
+    "low": 43.95,
+    "minutes": 15
+  },
+  "stop": 44.15,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 44.75,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.2,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($44.35 + $43.95) / 2 = $44.15",
+  "created_at": "2026-12-15T15:22:43Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

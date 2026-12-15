@@ -1,0 +1,32 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-15T15:22:49Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (CEG orb 2026-12-15)",
+  "orders": [
+    {
+      "symbol": "CEG",
+      "side": "buy",
+      "qty": "10",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": "244.77",
+      "order_class": "bracket",
+      "take_profit_limit_price": "254.71",
+      "stop_loss_stop_price": "239.80",
+      "why": "opening-range breakout on CEG: 10 shares, bound by your $50 max loss per trade (10 x 4.97 = $49.70 at the stop)",
+      "plan": {
+        "entry": 244.77,
+        "stop": 239.8,
+        "target": 254.71,
+        "risk_per_share": 4.97,
+        "max_loss": 49.7,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:40"
+      }
+    }
+  ]
+}

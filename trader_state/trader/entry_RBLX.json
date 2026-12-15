@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "RBLX",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-15",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 70.68,
+  "level": 70.42,
+  "interval": "5m",
+  "opening_range": {
+    "high": 70.42,
+    "low": 67.69,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-15T15:22:49Z",
+  "reason": "the 9:50 bar closed above the range high"
+}

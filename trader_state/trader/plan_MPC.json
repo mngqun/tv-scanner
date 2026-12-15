@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "MPC",
+  "side": "buy",
+  "date": "2026-12-15",
+  "setup": "orb",
+  "entry": 346.28,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 345.64,
+    "low": 337.41,
+    "minutes": 15
+  },
+  "stop": 341.52,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 355.8,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 4.76,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($345.64 + $337.41) / 2 = $341.525, rounded down",
+  "created_at": "2026-12-15T15:22:46Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

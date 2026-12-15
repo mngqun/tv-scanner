@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "CEG",
+  "side": "buy",
+  "date": "2026-12-15",
+  "setup": "orb",
+  "entry": 244.77,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 242.76,
+    "low": 236.84,
+    "minutes": 15
+  },
+  "stop": 239.8,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 254.71,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 4.97,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($242.76 + $236.84) / 2 = $239.8",
+  "created_at": "2026-12-15T15:22:48Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
