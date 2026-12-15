@@ -34,7 +34,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -52,7 +53,11 @@
   "[B] cancel unfilled entry orb-B-2026-12-15-CVX (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-15-PM (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-15-CEG (filled 0.0)",
-  "[B] cancel unfilled entry scan-B-2026-12-15-SPCX (filled 0.0)"
+  "[B] cancel unfilled entry scan-B-2026-12-15-SPCX (filled 0.0)",
+  "[B] close orb-B-2026-12-15-RBLX 30 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-15-AAPL 15 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-15-SNDK 37 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-15-AMZN 19 (flat-by, day) -> 200"
  ],
  "rulec": {
   "at": "09:37",
@@ -879,5 +884,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }
