@@ -1,59 +1,58 @@
 {
- "generated_new_york": "2026-12-15T04:58:51-05:00",
+ "generated_new_york": "2026-12-15T05:16:24-05:00",
  "tickers": [
   "ORCL",
-  "ANT",
-  "SNDK",
-  "NBIS",
   "MU",
-  "CRWV",
-  "MSTR"
+  "SNDK",
+  "ANT",
+  "MSTR",
+  "CRCL"
  ],
  "snapshot": {
   "source": "TradingView scanner (tier per row: streaming = real-time); fallbacks Yahoo chart JSON, FRED",
-  "fetched": "2026-12-15T04:58:51-05:00",
+  "fetched": "2026-12-15T05:16:24-05:00",
   "items": {
    "VIX": {
     "symbol": "CBOE:VIX",
-    "last": 23.8,
-    "chg_pct": -3.29,
-    "chg": -0.8099999999999987,
+    "last": 23.61,
+    "chg_pct": -4.06,
+    "chg": -1,
     "high": 23.84,
     "low": 23.56,
     "tier": "delayed_streaming_900"
    },
    "US10Y": {
     "symbol": "TVC:US10Y",
-    "last": 4.859,
-    "chg_pct": 0.25,
-    "chg": 0.011999999999999567,
+    "last": 4.855,
+    "chg_pct": 0.17,
+    "chg": 0.008000000000000007,
     "high": 4.871,
     "low": 4.839,
     "tier": "streaming"
    },
    "US02Y": {
     "symbol": "TVC:US02Y",
-    "last": 4.719,
-    "chg_pct": 0,
-    "chg": 0,
+    "last": 4.713,
+    "chg_pct": -0.13,
+    "chg": -0.006000000000000227,
     "high": 4.732,
     "low": 4.706,
     "tier": "streaming"
    },
    "US30Y": {
     "symbol": "TVC:US30Y",
-    "last": 5.249,
-    "chg_pct": 0.32,
-    "chg": 0.01699999999999946,
+    "last": 5.247,
+    "chg_pct": 0.29,
+    "chg": 0.01499999999999968,
     "high": 5.254,
     "low": 5.223,
     "tier": "streaming"
    },
    "DXY": {
     "symbol": "TVC:DXY",
-    "last": 105.948,
-    "chg_pct": 0.02,
-    "chg": 0.020999999999986585,
+    "last": 105.956,
+    "chg_pct": 0.03,
+    "chg": 0.028999999999996362,
     "high": 106.077,
     "low": 105.888,
     "tier": "streaming"
@@ -96,18 +95,18 @@
    },
    "ES_fut": {
     "symbol": "CME_MINI:ES1!",
-    "last": 7095,
-    "chg_pct": 1.48,
-    "chg": 103.25,
+    "last": 7096,
+    "chg_pct": 1.49,
+    "chg": 104.25,
     "high": 7126,
     "low": 7058.75,
     "tier": "delayed_streaming_600"
    },
    "NQ_fut": {
     "symbol": "CME_MINI:NQ1!",
-    "last": 26411.75,
-    "chg_pct": 1.63,
-    "chg": 424.5,
+    "last": 26422.25,
+    "chg_pct": 1.67,
+    "chg": 435,
     "high": 26524,
     "low": 26247,
     "tier": "delayed_streaming_600"
@@ -123,18 +122,18 @@
    },
    "RTY_fut": {
     "symbol": "CME_MINI:RTY1!",
-    "last": 2635.2,
-    "chg_pct": 0.46,
-    "chg": 12,
+    "last": 2635.8,
+    "chg_pct": 0.48,
+    "chg": 12.600000000000364,
     "high": 2643.4,
     "low": 2623.5,
     "tier": "delayed_streaming_600"
    },
    "BTC": {
     "symbol": "BITSTAMP:BTCUSD",
-    "last": 44875.17,
-    "chg_pct": -1.79,
-    "chg": -817.9900000000052,
+    "last": 45015.6,
+    "chg_pct": -1.48,
+    "chg": -677.560000000005,
     "high": 45858.43,
     "low": 43632.36,
     "tier": "streaming"
@@ -143,7 +142,7 @@
   "errors": {}
  },
  "economic": {
-  "fetched": "2026-12-15T04:58:52-05:00",
+  "fetched": "2026-12-15T05:16:24-05:00",
   "events": [
    {
     "time_utc": "2026-12-15T13:15:00.000Z",
@@ -1713,7 +1712,7 @@
  },
  "earnings": {
   "source": "Nasdaq earnings calendar API (api.nasdaq.com)",
-  "fetched": "2026-12-15T04:58:52-05:00",
+  "fetched": "2026-12-15T05:16:24-05:00",
   "days": {
    "2026-12-15": {
     "all": 21,
@@ -1755,8 +1754,206 @@
  },
  "news": {
   "source": "Alpaca news API (Benzinga)",
-  "fetched": "2026-12-15T04:58:56-05:00",
+  "fetched": "2026-12-15T05:16:30-05:00",
   "market": [
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "SAP SE Announces Share Disposals by Executives for Tax Settlement",
+    "summary": "SAP SE reported that executives Muhammad Alam and Sebastian Steinh\u00e4user disposed of company shares to cover taxes and duties related to the 'MOVE SAP' employee participation program.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "SAP"
+    ],
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fverkstadsaktier-pressas-pa-svag-bors-2026-12-15"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "Additional SAP SE Executives Report Share Disposals for Tax Purposes",
+    "summary": "SAP SE executives Eva Klein and Lars Lamade disposed of company shares to settle tax obligations associated with the 'MOVE SAP' employee participation program.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "SAP"
+    ],
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_a5d74a66-0569-448b-b49d-e8241466a401"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "State Street Reportedly Considering Potential Joint Venture with UBS",
+    "summary": "State Street is reportedly exploring a potential joint venture with UBS, focusing on the bank's US banking unit and asset management division.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "UBS"
+    ],
+    "url": "https://www.marketscreener.com/news/state-street-pursues-potential-deals-for-ubs-businesses-ce7850ded18af720"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "Unimicron Technology Buys Equipment From OFUNA Technology for NT$1.38 Billion",
+    "summary": "Unimicron Technology Corp. has announced the purchase of manufacturing equipment from OFUNA Technology for a total value of NT$1.38 billion.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "3037"
+    ],
+    "url": "https://www.marketscreener.com/news/unimicron-technology-buys-equipment-from-ofuna-technology-for-nt-1-38-billion-ce7850ded18af023"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "Unimicron Technology Purchases Equipment Worth NT$2.15 Billion",
+    "summary": "Unimicron Technology Corp. disclosed a separate equipment procurement deal valued at NT$2.15 billion.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "3037"
+    ],
+    "url": "https://de.marketscreener.com/boerse-nachrichten/unimicron-technology-kauft-ausruestung-im-wert-von-2-15-mrd-nt-ce7850ded18aff27"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "Quanta Computer to Inject $43 Million in US Units",
+    "summary": "Quanta Computer Inc. has announced a capital injection of $43 million into its United States-based subsidiaries.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "2382"
+    ],
+    "url": "https://www.marketscreener.com/news/quanta-computer-to-inject-43-million-in-us-units-ce7850dede80f422"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:02",
+    "headline": "DHL Global Forwarding Launches New Airfreight Connection Between Kenya and Belgium",
+    "summary": "DHL Group's air and ocean freight division has established a new weekly airfreight service connecting Nairobi, Kenya, and Li\u00e8ge, Belgium, to increase cargo capacity.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "DHL"
+    ],
+    "url": "https://www.marketscreener.com/news/dhl-unit-opens-new-airfreight-link-between-kenya-belgium-ce7850ded189f327"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Novo Nordisk Receives WHO Nod for Seven Injectable Semaglutide Products",
+    "summary": "The World Health Organization (WHO) has granted approval for seven of Novo Nordisk's injectable semaglutide products, facilitating their international procurement.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "NVO"
+    ],
+    "url": "https://www.marketscreener.com/news/novo-nordisk-receives-who-nod-for-seven-injectable-semaglutide-products-ce7850ded188f42d"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Equinor ASA: Share Buy-Back Transactions",
+    "summary": "Equinor ASA has provided an update regarding transactions executed under the fourth tranche of its 2026 share buy-back program.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "EQNR"
+    ],
+    "url": "https://ayondo.com/en/market-news/newswire?isin=JP3142500002"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Prudential General Insurance Hong Kong Launches \"Prudential Furkid Bus Tour\"",
+    "summary": "Prudential General Insurance Hong Kong Limited has introduced a complimentary open-top bus tour for dog owners and their pets.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "PUK"
+    ],
+    "url": "https://www.finanzen.ch/nachrichten/aktien/prudential-invites-dog-owners-and-their-furkids-on-a-free-festive-open-top-bus-tour-1036841940"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Deutsche Bank Initiates Coverage on Unipol",
+    "summary": "Deutsche Bank has begun coverage of the Italian financial services group Unipol with a \"Buy\" rating and a price target of 32 euros.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "DB"
+    ],
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-unipol-db-avvia-copertura-con-buy-202612151036021488"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "SoftBank Corp. Unveils \u201cAI INNOVENDOR\u201d Brand Concept for Global Expansion",
+    "summary": "SoftBank Corp. has announced its new \"AI INNOVENDOR\" brand concept aimed at global expansion, alongside details regarding its CEO's upcoming keynote at MWC27 Barcelona.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "9984"
+    ],
+    "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Wang Xing Reduces Stake in Li Auto",
+    "summary": "Li Auto disclosed that major shareholder Wang Xing sold 18.6682 million Class A ordinary shares between December 1 and December 10, 2026.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "LI"
+    ],
+    "url": "https://www.moomoo.com/ja/news/post/1007613006/hong-kong-stock-market-close-dec-15-hang-seng-index"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "SalonCentric Canada to Acquire Maritime Beauty Supply",
+    "summary": "SalonCentric Canada, a subsidiary of L'Or\u00e9al Canada, has announced the acquisition of the assets of Maritime Beauty Supply.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "OR"
+    ],
+    "url": "https://www.newswire.ca/news-releases/photos/photos-list/"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+    "summary": "SWI Compute, the AI infrastructure division of SWI Group, has appointed GIGABYTE as its primary original equipment manufacturer (OEM) to support its NVIDIA-accelerated AI cloud operations across Europe.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "SWICH"
+    ],
+    "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/financial-services-latest-news-list/"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Futu Appoints Ginnie Ding as Global Ambassador",
+    "summary": "Futu has named Ginnie Ding as its new global ambassador, supporting her efforts to qualify for the 2028 Olympic Games.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "FUTU"
+    ],
+    "url": "https://www.manilatimes.net/author/ludwig-o-federigan"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "Allianz Participates in KfW Capital Market Conference",
+    "summary": "Allianz is among the institutional investors participating in a capital market conference hosted by KfW, which focuses on large-scale investment strategies.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "ALV"
+    ],
+    "url": "https://www.finanzen.at/nachrichten/aktien/bund-kfw-und-deutsche-bank-umwerben-investoren-fuer-standort-1036841917"
+   },
+   {
+    "time_ny": "Tue 15 Dec 05:01",
+    "headline": "AlphaValue Downgrades Herm\u00e8s to 'Sell' Amid China Market Concerns",
+    "summary": "Analyst firm AlphaValue has downgraded its recommendation for Herm\u00e8s from 'buy' to 'sell', citing concerns over the company's performance in the Chinese luxury market.",
+    "source": "fiscal.ai",
+    "author": "",
+    "symbols": [
+     "RMS"
+    ],
+    "url": "https://www.abcbourse.com/marches/le-secteur-du-luxe-pourrait-etre-confronte-a-un-changement-structurel-en-chine_707645"
+   },
    {
     "time_ny": "Tue 15 Dec 04:31",
     "headline": "Alibaba's Qwen Model Integrated into Apple Intelligence in China",
@@ -2108,204 +2305,6 @@
      "BMV"
     ],
     "url": "https://www.investegate.co.uk/announcement/rns/bluebird-merchant-ventures-di---bmv/transaction-in-own-shares/9924251"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Acuity RM Group Plc: Holding(s) in Company",
-    "summary": "Jonathan Mark Swann has increased his stake in Acuity RM Group Plc to 6.41% of voting rights.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "ACRM"
-    ],
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70376378-acuity-rm-group-plc-holding-s-in-company-008.htm"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "NuCana Announces Plans to Advance NUC-7738 into First-Line Melanoma Treatment",
-    "summary": "NuCana plc plans to initiate a Phase 1b clinical trial, NuTide:702, to evaluate NUC-7738 in combination with Opdualag for first-line treatment of advanced melanoma.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "NCNA"
-    ],
-    "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-nucana-plc-6826698"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "ECR Minerals Intersects Targeted Gold-Bearing Reef at Maddens Gold Project",
-    "summary": "ECR Minerals has successfully intersected the targeted gold-bearing reef at its Maddens Gold Project in North Queensland, marking a key operational milestone.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "ECR"
-    ],
-    "url": "https://www.voxmarkets.com/articles/ecr-minerals-intersects-targeted-gold-bearing-reef-at-maddens"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "ICORP Sarl Acquires 22.47% Stake in Angus Energy plc",
-    "summary": "French investment group ICORP Sarl has acquired 1.8 billion ordinary shares of Angus Energy plc from Forum Energy Services Limited, representing a 22.47% stake in the company.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "ANGS"
-    ],
-    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-14-angus-energy-ecr-image-scan-jangada-nativo-orcadian-panthera"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Uniphar CEO Gerard Rabbette and Associate Sell Shares",
-    "summary": "Uniphar PLC disclosed that CEO Gerard Rabbette and his spouse, Hilary McCowen, sold a combined total of 73,450 ordinary shares on December 8, 2026.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "UPR"
-    ],
-    "url": "https://kalkinemedia.com/uk/news/announcements/uniphar-plcs-gerard-rabbette-and-associate-offload-shares-at-4225-each-on-euronext-dublin"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Orcadian Energy Enters Letter of Intent with Risercloud Inc.",
-    "summary": "Orcadian Energy has signed a non-binding letter of intent with Risercloud Inc. to explore the deployment of offshore power and data center infrastructure.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "ORCA"
-    ],
-    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-14-angus-energy-ecr-image-scan-jangada-nativo-orcadian-panthera"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Great Southern Copper Intersects Visible Copper Mineralisation at Cerro Negro",
-    "summary": "Great Southern Copper has identified visible copper mineralisation approximately 400 metres south of its Mostaza mine at the Cerro Negro prospect in Chile.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "GSCU"
-    ],
-    "url": "https://www.voxmarkets.com/articles/great-southern-copper-drilling-points-to-larger-mineralised-system-at-mostaza"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Gulf Keystone Petroleum Reports Production Recovery and Sets Merger Vote Date",
-    "summary": "Gulf Keystone Petroleum announced a significant rebound in production at its Shaikan field and confirmed the timeline for its upcoming merger with ShaMaran Petroleum.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "GKP"
-    ],
-    "url": "https://kalkinemedia.com/uk/stocks/oil-gas/gulf-keystone-petroleum-lsegkp-returns-to-a-growth-path-ahead-of-its-shamaran-merger-vote"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Liontrust Restructures Global Equities Capability",
-    "summary": "Liontrust is restructuring its global equities business to streamline its fund range, reduce duplication, and focus resources on strategies with stronger demand.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "LIO"
-    ],
-    "url": "https://www.wealthbriefing.com/posts/restructuring"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Richmond Hill Resources Reports Further Positive Assay Results from Sakoose Gold Mine",
-    "summary": "Richmond Hill Resources has announced additional positive assay results from its maiden diamond drilling program at the Sakoose Gold Mine, part of the Martello Gold Project in Ontario, Canada.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "RHR"
-    ],
-    "url": "https://www.voxmarkets.com/articles/richmond-hill-resources-drills-further-high-grade-gold-at-sakoose"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Raspberry Pi Releases Imager 2.1 Software Update",
-    "summary": "Raspberry Pi has released version 2.1 of its Imager utility, which introduces security improvements and new configuration options.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "RPI"
-    ],
-    "url": "https://9to5linux.com/raspberry-pi-imager-2-1-released-no-longer-runs-as-root-or-administrator"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Linux 7.5 Kernel to Add Jumbo Frames Support for Raspberry Pi 4",
-    "summary": "The upcoming Linux 7.5 kernel will include jumbo frames support for the Broadcom GENET Ethernet driver used in Raspberry Pi 4 hardware.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "RPI"
-    ],
-    "url": "https://lxer.com/module/newswire/view/370256/index.html"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "SulNOx Granted Patent in Indonesia for Fuel Oil Reclamation Technology",
-    "summary": "SulNOx has secured a patent in Indonesia for its 'Sulnox Reclaim' technology, which improves the efficiency of fuel oil reclamation and water separation processes.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "SNOX"
-    ],
-    "url": "https://www.investegate.co.uk/announcement/rns/sulnox-group-plc--snox/indonesia-patent-granted-for-fuel-oil-reclamation-/9922678"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Botswana Minerals Partners with Planetary AI for Mineral Prospectivity",
-    "summary": "Botswana Minerals has partnered with Planetary AI to utilize the Xplore mineral prospectivity platform for analyzing a vast geological database.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "BMIN"
-    ],
-    "url": "https://www.financialfortunemedia.com/african-miners-have-turned-to-ai-to-find-hidden-mineral-deposits/"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:02",
-    "headline": "Gattaca PLC Grants LTIP Options to CEO and CFO",
-    "summary": "Gattaca PLC has announced the grant of conditional share awards to its Chief Executive Officer and Chief Financial Officer under the Matchtech Group Plc 2026 Long Term Incentive Plan.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "GATC"
-    ],
-    "url": "https://www.investegate.co.uk/announcement/rns/gattaca--gatc/grant-of-options-for-director-pdmr/9925108"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:01",
-    "headline": "Barclays Downgrades Aston Martin Lagonda to Equal Weight",
-    "summary": "Barclays analysts downgraded Aston Martin Lagonda Global Holdings plc from Overweight to Equal Weight and reduced the price target.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "AML"
-    ],
-    "url": "https://www.milanofinanza.it/news/auto-europee-barclays-promuove-il-settore-doppio-salto-per-bmw-ecco-i-promossi-e-i-bocciati-chi-puo-correre-202612141057115117"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:01",
-    "headline": "Jangada Mines Reports High-Grade Gold Assay Results from Molly Gold Project",
-    "summary": "Jangada Mines plc announced high-grade gold assay results from Phase 2 diamond drilling at the Molly 1 target and maiden diamond drilling at the Vivi target within its Molly Gold Project in Brazil.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "JAN"
-    ],
-    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-14-angus-energy-ecr-image-scan-jangada-nativo-orcadian-panthera"
-   },
-   {
-    "time_ny": "Tue 15 Dec 04:01",
-    "headline": "Image Scan Holdings plc Announces Final Results for the Year Ended 30 September 2026",
-    "summary": "Image Scan Holdings plc reported a year of strong recovery and profitable growth, with sales and order intake more than doubling compared to the previous year.",
-    "source": "fiscal.ai",
-    "author": "",
-    "symbols": [
-     "IGE"
-    ],
-    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-14-angus-energy-ecr-image-scan-jangada-nativo-orcadian-panthera"
    }
   ],
   "tickers": {
@@ -2322,6 +2321,20 @@
      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
     }
    ],
+   "MU": [
+    {
+     "time_ny": "Mon 14 Dec 14:01",
+     "headline": "Micron Technology Officer Proposes Sale of Common Stock",
+     "summary": "A Micron Technology officer, Scott J. Deboer, has filed a Form 144 indicating an intent to sell 57,088 shares of company common stock.",
+     "source": "fiscal.ai",
+     "author": "",
+     "symbols": [
+      "MU"
+     ],
+     "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D"
+    }
+   ],
+   "SNDK": [],
    "ANT": [
     {
      "time_ny": "Mon 14 Dec 20:01",
@@ -2346,1387 +2359,687 @@
      "url": "https://www.prnewswire.com/news-releases/mngu-update-anthropic-exposure-added-to-the-first-us-mangos-themed-exchange-traded-product-302966683.html"
     }
    ],
-   "SNDK": [],
-   "NBIS": [],
-   "MU": [
-    {
-     "time_ny": "Mon 14 Dec 14:01",
-     "headline": "Micron Technology Officer Proposes Sale of Common Stock",
-     "summary": "A Micron Technology officer, Scott J. Deboer, has filed a Form 144 indicating an intent to sell 57,088 shares of company common stock.",
-     "source": "fiscal.ai",
-     "author": "",
-     "symbols": [
-      "MU"
-     ],
-     "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D"
-    },
-    {
-     "time_ny": "Mon 14 Dec 11:02",
-     "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
-     "summary": "Morgan Stanley has revised its price target for Micron Technology, lowering it from $1,200 to $1,080.",
-     "source": "fiscal.ai",
-     "author": "",
-     "symbols": [
-      "MU"
-     ],
-     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-micron-technology-to-1-080-from-1-200-ce7850ded888f426"
-    }
-   ],
-   "CRWV": [],
-   "MSTR": []
+   "MSTR": [],
+   "CRCL": []
   },
   "errors": {}
  },
  "history": {
   "source": "Alpaca market data, SIP daily bars (split-adjusted)",
-  "fetched": "2026-12-15T04:58:57-05:00",
+  "fetched": "2026-12-15T05:16:30-05:00",
   "symbols": {
-   "SPY": [
+   "CRCL": [
     {
      "date": "2026-08-17",
-     "o": 776.18,
-     "h": 776.775,
-     "l": 772.51,
-     "c": 772.67,
-     "v": 34446890
+     "o": 71.205,
+     "h": 75.67,
+     "l": 70.7265,
+     "c": 74.59,
+     "v": 9776046
     },
     {
      "date": "2026-08-18",
-     "o": 768.7,
-     "h": 769.5,
-     "l": 766.92,
-     "c": 767.45,
-     "v": 43987202
+     "o": 72.81,
+     "h": 74.22,
+     "l": 71.41,
+     "c": 71.73,
+     "v": 9003157
     },
     {
      "date": "2026-08-19",
-     "o": 770.36,
-     "h": 772.47,
-     "l": 768.1,
-     "c": 769.06,
-     "v": 40368835
+     "o": 73.765,
+     "h": 81.22,
+     "l": 73.69,
+     "c": 78.59,
+     "v": 23241949
     },
     {
      "date": "2026-08-20",
-     "o": 765.96,
-     "h": 768.15,
-     "l": 762.04,
-     "c": 762.6,
-     "v": 45445186
+     "o": 82.99,
+     "h": 85.28,
+     "l": 79.5,
+     "c": 83.66,
+     "v": 22194737
     },
     {
      "date": "2026-08-21",
-     "o": 766.05,
-     "h": 767.85,
-     "l": 764.17,
-     "c": 765.72,
-     "v": 39255402
+     "o": 87.98,
+     "h": 92.97,
+     "l": 86.36,
+     "c": 87.98,
+     "v": 26023971
     },
     {
      "date": "2026-08-24",
-     "o": 764.78,
-     "h": 765.22,
-     "l": 762.08,
-     "c": 763.47,
-     "v": 32511245
+     "o": 89.93,
+     "h": 92.307,
+     "l": 86.64,
+     "c": 87.72,
+     "v": 17475173
     },
     {
      "date": "2026-08-25",
-     "o": 766.16,
-     "h": 766.78,
-     "l": 763.0501,
-     "c": 765.91,
-     "v": 27485191
+     "o": 84.73,
+     "h": 93.45,
+     "l": 84.25,
+     "c": 92.02,
+     "v": 18137054
     },
     {
      "date": "2026-08-26",
-     "o": 764.73,
-     "h": 767.35,
-     "l": 763.93,
-     "c": 766.08,
-     "v": 28815921
+     "o": 89.71,
+     "h": 92.9561,
+     "l": 87.02,
+     "c": 89.91,
+     "v": 15279486
     },
     {
      "date": "2026-08-27",
-     "o": 768.5,
-     "h": 772.355,
-     "l": 767.16,
-     "c": 771.1,
-     "v": 34619842
+     "o": 92.15,
+     "h": 96.2388,
+     "l": 90.35,
+     "c": 94.24,
+     "v": 14323729
     },
     {
      "date": "2026-08-28",
-     "o": 771.76,
-     "h": 775.3,
-     "l": 768.3076,
-     "c": 769.35,
-     "v": 36816686
+     "o": 92.61,
+     "h": 93.958,
+     "l": 86.91,
+     "c": 87.14,
+     "v": 14731886
     },
     {
      "date": "2026-08-31",
-     "o": 767.33,
-     "h": 767.995,
-     "l": 764.715,
-     "c": 767.05,
-     "v": 38903113
+     "o": 87.04,
+     "h": 96.4,
+     "l": 86.42,
+     "c": 95.55,
+     "v": 19891315
     },
     {
      "date": "2026-09-01",
-     "o": 762.01,
-     "h": 764.67,
-     "l": 759.48,
-     "c": 761.78,
-     "v": 41199728
+     "o": 92.125,
+     "h": 93.3,
+     "l": 88.11,
+     "c": 89.48,
+     "v": 13702444
     },
     {
      "date": "2026-09-02",
-     "o": 762.45,
-     "h": 766.43,
-     "l": 761.73,
-     "c": 765.16,
-     "v": 29630086
+     "o": 87.755,
+     "h": 89.68,
+     "l": 85.87,
+     "c": 88.64,
+     "v": 8371998
     },
     {
      "date": "2026-09-03",
-     "o": 767.9,
-     "h": 774.03,
-     "l": 767.45,
-     "c": 773.17,
-     "v": 43573653
+     "o": 92.075,
+     "h": 103.28,
+     "l": 91.7,
+     "c": 103.23,
+     "v": 24732768
     },
     {
      "date": "2026-09-04",
-     "o": 772.01,
-     "h": 772.87,
-     "l": 769,
-     "c": 770.19,
-     "v": 34124072
+     "o": 97.98,
+     "h": 102.7851,
+     "l": 97.1,
+     "c": 102.05,
+     "v": 14225073
     },
     {
      "date": "2026-09-08",
-     "o": 769.07,
-     "h": 769.7,
-     "l": 765.14,
-     "c": 765.96,
-     "v": 44834766
+     "o": 100.65,
+     "h": 100.8,
+     "l": 95.85,
+     "c": 96.18,
+     "v": 12932733
     },
     {
      "date": "2026-09-09",
-     "o": 764.08,
-     "h": 764.47,
-     "l": 760.94,
-     "c": 762.4,
-     "v": 32878024
+     "o": 98.905,
+     "h": 98.905,
+     "l": 92.81,
+     "c": 92.99,
+     "v": 9372615
     },
     {
      "date": "2026-09-10",
-     "o": 758.03,
-     "h": 760.11,
-     "l": 756.64,
-     "c": 757.83,
-     "v": 42806537
+     "o": 90,
+     "h": 92.96,
+     "l": 89.5,
+     "c": 90.32,
+     "v": 8346810
     },
     {
      "date": "2026-09-11",
-     "o": 764.72,
-     "h": 766.38,
-     "l": 763.6,
-     "c": 764.29,
-     "v": 45577528
+     "o": 92,
+     "h": 95.7996,
+     "l": 90.1401,
+     "c": 90.6,
+     "v": 10407971
     },
     {
      "date": "2026-09-14",
-     "o": 759,
-     "h": 763.52,
-     "l": 757.93,
-     "c": 760.88,
-     "v": 44071147
+     "o": 92.105,
+     "h": 97.75,
+     "l": 92,
+     "c": 97.42,
+     "v": 16961063
     },
     {
      "date": "2026-09-15",
-     "o": 760.117,
-     "h": 760.35,
-     "l": 756.15,
-     "c": 757.39,
-     "v": 46265454
+     "o": 92.3,
+     "h": 93.29,
+     "l": 84.8,
+     "c": 86.3,
+     "v": 23099530
     },
     {
      "date": "2026-09-16",
-     "o": 759.5,
-     "h": 761.67,
-     "l": 749.6,
-     "c": 754.05,
-     "v": 59284357
+     "o": 85.715,
+     "h": 85.96,
+     "l": 78.26,
+     "c": 80.45,
+     "v": 25820656
     },
     {
      "date": "2026-09-17",
-     "o": 763.15,
-     "h": 763.57,
-     "l": 759.96,
-     "c": 762.6,
-     "v": 49714086
+     "o": 83,
+     "h": 85.95,
+     "l": 81.51,
+     "c": 85.09,
+     "v": 14264359
     },
     {
      "date": "2026-09-18",
-     "o": 761.31,
-     "h": 762,
-     "l": 757.971,
-     "c": 761.69,
-     "v": 65463233
+     "o": 87.405,
+     "h": 92.5525,
+     "l": 87.02,
+     "c": 91.78,
+     "v": 30542278
     },
     {
      "date": "2026-09-21",
-     "o": 766.251,
-     "h": 774.89,
-     "l": 766.03,
-     "c": 773.5,
-     "v": 50586408
+     "o": 98.09,
+     "h": 99.97,
+     "l": 93.12,
+     "c": 94.49,
+     "v": 16519143
     },
     {
      "date": "2026-09-22",
-     "o": 774.03,
-     "h": 775.14,
-     "l": 772.57,
-     "c": 773.38,
-     "v": 34888946
+     "o": 96.98,
+     "h": 97.56,
+     "l": 93.05,
+     "c": 94.59,
+     "v": 12453477
     },
     {
      "date": "2026-09-23",
-     "o": 772.79,
-     "h": 773.05,
-     "l": 766.5,
-     "c": 767.81,
-     "v": 55023972
-    },
-    {
-     "date": "2026-09-24",
-     "o": 764.065,
-     "h": 768.95,
-     "l": 763.245,
-     "c": 767.18,
-     "v": 44086204
-    },
-    {
-     "date": "2026-09-25",
-     "o": 768.78,
-     "h": 772.28,
-     "l": 766.29,
-     "c": 771.35,
-     "v": 36764606
-    },
-    {
-     "date": "2026-09-28",
-     "o": 768.35,
-     "h": 769.54,
-     "l": 763.715,
-     "c": 765.61,
-     "v": 42816273
-    },
-    {
-     "date": "2026-09-29",
-     "o": 766.83,
-     "h": 766.98,
-     "l": 762.35,
-     "c": 764.2,
-     "v": 37009343
-    },
-    {
-     "date": "2026-09-30",
-     "o": 766.45,
-     "h": 769.41,
-     "l": 762.18,
-     "c": 762.63,
-     "v": 62848369
-    },
-    {
-     "date": "2026-10-01",
-     "o": 764.36,
-     "h": 765.65,
-     "l": 758.7901,
-     "c": 763.99,
-     "v": 48524799
-    },
-    {
-     "date": "2026-10-02",
-     "o": 770.58,
-     "h": 772.65,
-     "l": 767.145,
-     "c": 769.64,
-     "v": 46848733
-    },
-    {
-     "date": "2026-10-05",
-     "o": 769.69,
-     "h": 776.605,
-     "l": 769.63,
-     "c": 774.83,
-     "v": 44929602
-    },
-    {
-     "date": "2026-10-06",
-     "o": 778.15,
-     "h": 781.62,
-     "l": 777.96,
-     "c": 779.09,
-     "v": 36140884
-    },
-    {
-     "date": "2026-10-07",
-     "o": 775.77,
-     "h": 779.1021,
-     "l": 773.61,
-     "c": 777.22,
-     "v": 31071421
-    },
-    {
-     "date": "2026-10-08",
-     "o": 774.86,
-     "h": 777.09,
-     "l": 770.435,
-     "c": 773.93,
-     "v": 40507321
-    },
-    {
-     "date": "2026-10-09",
-     "o": 776.24,
-     "h": 779.42,
-     "l": 775.14,
-     "c": 778.57,
-     "v": 22706632
-    },
-    {
-     "date": "2026-10-12",
-     "o": 778.78,
-     "h": 779.397,
-     "l": 777.05,
-     "c": 778.1,
-     "v": 18774728
-    },
-    {
-     "date": "2026-10-13",
-     "o": 777.34,
-     "h": 778.75,
-     "l": 775.95,
-     "c": 778.01,
-     "v": 25920577
-    },
-    {
-     "date": "2026-10-14",
-     "o": 774.92,
-     "h": 776.35,
-     "l": 766.71,
-     "c": 769.6,
-     "v": 55789045
-    },
-    {
-     "date": "2026-10-15",
-     "o": 766.25,
-     "h": 772.87,
-     "l": 764.43,
-     "c": 771.79,
-     "v": 43327603
-    },
-    {
-     "date": "2026-10-16",
-     "o": 773.24,
-     "h": 773.25,
-     "l": 760.64,
-     "c": 763.25,
-     "v": 64456707
-    },
-    {
-     "date": "2026-10-19",
-     "o": 767.23,
-     "h": 770.46,
-     "l": 765.824,
-     "c": 766.48,
-     "v": 38758918
-    },
-    {
-     "date": "2026-10-20",
-     "o": 765.86,
-     "h": 772.29,
-     "l": 764.25,
-     "c": 769.05,
-     "v": 35110782
-    },
-    {
-     "date": "2026-10-21",
-     "o": 771.17,
-     "h": 774.44,
-     "l": 768.4,
-     "c": 773.09,
-     "v": 32006759
-    },
-    {
-     "date": "2026-10-22",
-     "o": 766.37,
-     "h": 767.71,
-     "l": 761.165,
-     "c": 763.96,
-     "v": 54184869
-    },
-    {
-     "date": "2026-10-23",
-     "o": 759.896,
-     "h": 763.47,
-     "l": 758.68,
-     "c": 759.97,
-     "v": 33491058
-    },
-    {
-     "date": "2026-10-26",
-     "o": 762.25,
-     "h": 767.73,
-     "l": 761.63,
-     "c": 765.37,
-     "v": 31811570
-    },
-    {
-     "date": "2026-10-27",
-     "o": 767.34,
-     "h": 771.14,
-     "l": 765.21,
-     "c": 769.66,
-     "v": 28688329
-    },
-    {
-     "date": "2026-10-28",
-     "o": 771.43,
-     "h": 773.36,
-     "l": 769.24,
-     "c": 772.31,
-     "v": 30191094
-    },
-    {
-     "date": "2026-10-29",
-     "o": 768.79,
-     "h": 770.76,
-     "l": 766.62,
-     "c": 769.36,
-     "v": 40359980
-    },
-    {
-     "date": "2026-10-30",
-     "o": 761.38,
-     "h": 761.46,
-     "l": 750.36,
-     "c": 755.72,
-     "v": 77867645
-    },
-    {
-     "date": "2026-11-02",
-     "o": 759.45,
-     "h": 763.86,
-     "l": 751.6,
-     "c": 752.1,
-     "v": 50903131
-    },
-    {
-     "date": "2026-11-03",
-     "o": 752.73,
-     "h": 757.07,
-     "l": 752.39,
-     "c": 754.35,
-     "v": 32959754
-    },
-    {
-     "date": "2026-11-04",
-     "o": 762.99,
-     "h": 775.64,
-     "l": 762.64,
-     "c": 766.81,
-     "v": 62198570
-    },
-    {
-     "date": "2026-11-05",
-     "o": 765.47,
-     "h": 765.97,
-     "l": 732.71,
-     "c": 733,
-     "v": 125997389
-    },
-    {
-     "date": "2026-11-06",
-     "o": 734.82,
-     "h": 742.2104,
-     "l": 734.58,
-     "c": 735.29,
-     "v": 59068110
-    },
-    {
-     "date": "2026-11-09",
-     "o": 741.95,
-     "h": 755.42,
-     "l": 741.025,
-     "c": 752.69,
-     "v": 50371568
-    },
-    {
-     "date": "2026-11-10",
-     "o": 747.94,
-     "h": 752.139,
-     "l": 744.86,
-     "c": 749.92,
-     "v": 40770576
-    },
-    {
-     "date": "2026-11-11",
-     "o": 756.8,
-     "h": 762.51,
-     "l": 754.9,
-     "c": 759.81,
-     "v": 39209203
-    },
-    {
-     "date": "2026-11-12",
-     "o": 753.98,
-     "h": 763.04,
-     "l": 753.67,
-     "c": 757.12,
-     "v": 37526118
-    },
-    {
-     "date": "2026-11-13",
-     "o": 760.07,
-     "h": 760.12,
-     "l": 747.88,
-     "c": 754.37,
-     "v": 38797101
-    },
-    {
-     "date": "2026-11-16",
-     "o": 749.66,
-     "h": 749.82,
-     "l": 738.07,
-     "c": 739.95,
-     "v": 69296603
-    },
-    {
-     "date": "2026-11-17",
-     "o": 738.39,
-     "h": 739.76,
-     "l": 727,
-     "c": 732.44,
-     "v": 71710858
-    },
-    {
-     "date": "2026-11-18",
-     "o": 733.37,
-     "h": 735.06,
-     "l": 726.795,
-     "c": 730.2,
-     "v": 51872463
-    },
-    {
-     "date": "2026-11-19",
-     "o": 737.46,
-     "h": 739.8999,
-     "l": 715.65,
-     "c": 715.87,
-     "v": 76779335
-    },
-    {
-     "date": "2026-11-20",
-     "o": 713.56,
-     "h": 718.29,
-     "l": 686.75,
-     "c": 689.81,
-     "v": 151510010
-    },
-    {
-     "date": "2026-11-23",
-     "o": 724.33,
-     "h": 727.98,
-     "l": 713.53,
-     "c": 722.29,
-     "v": 88380120
-    },
-    {
-     "date": "2026-11-24",
-     "o": 715.148,
-     "h": 720.93,
-     "l": 712.14,
-     "c": 718.78,
-     "v": 64419519
-    },
-    {
-     "date": "2026-11-25",
-     "o": 703.2,
-     "h": 718.43,
-     "l": 695.45,
-     "c": 716.7,
-     "v": 73193208
-    },
-    {
-     "date": "2026-11-27",
-     "o": 725.86,
-     "h": 729.15,
-     "l": 719.61,
-     "c": 728.32,
-     "v": 40502030
-    },
-    {
-     "date": "2026-11-30",
-     "o": 731.83,
-     "h": 735.74,
-     "l": 728.83,
-     "c": 732.92,
-     "v": 60005372
-    },
-    {
-     "date": "2026-12-01",
-     "o": 735.52,
-     "h": 740.24,
-     "l": 733.44,
-     "c": 739.05,
-     "v": 42192597
-    },
-    {
-     "date": "2026-12-02",
-     "o": 737.95,
-     "h": 741.32,
-     "l": 736.7525,
-     "c": 738.86,
-     "v": 34550880
-    },
-    {
-     "date": "2026-12-03",
-     "o": 733.1,
-     "h": 740.735,
-     "l": 732.98,
-     "c": 739.18,
-     "v": 36830736
-    },
-    {
-     "date": "2026-12-04",
-     "o": 734.11,
-     "h": 736.2,
-     "l": 725.665,
-     "c": 728.08,
-     "v": 54154407
-    },
-    {
-     "date": "2026-12-07",
-     "o": 724.86,
-     "h": 725.64,
-     "l": 718.92,
-     "c": 721.14,
-     "v": 40094019
-    },
-    {
-     "date": "2026-12-08",
-     "o": 722.79,
-     "h": 725.8195,
-     "l": 719.36,
-     "c": 724.36,
-     "v": 33867541
-    },
-    {
-     "date": "2026-12-09",
-     "o": 722.22,
-     "h": 727.64,
-     "l": 714.55,
-     "c": 724.75,
-     "v": 46850652
-    },
-    {
-     "date": "2026-12-10",
-     "o": 717.96,
-     "h": 725.58,
-     "l": 702.75,
-     "c": 703.5,
-     "v": 69674969
-    },
-    {
-     "date": "2026-12-11",
-     "o": 702.84,
-     "h": 711.43,
-     "l": 701.79,
-     "c": 705.29,
-     "v": 61080082
-    },
-    {
-     "date": "2026-12-14",
-     "o": 707.55,
-     "h": 711.64,
-     "l": 697.33,
-     "c": 697.43,
-     "v": 51907330
-    }
-   ],
-   "CRWV": [
-    {
-     "date": "2026-08-17",
-     "o": 107.01,
-     "h": 109.9,
-     "l": 101.22,
-     "c": 106,
-     "v": 32403961
-    },
-    {
-     "date": "2026-08-18",
-     "o": 101.4,
-     "h": 102.38,
-     "l": 93.15,
-     "c": 93.17,
-     "v": 38037261
-    },
-    {
-     "date": "2026-08-19",
-     "o": 94.23,
-     "h": 94.3804,
-     "l": 88.8505,
-     "c": 90.87,
-     "v": 26705796
-    },
-    {
-     "date": "2026-08-20",
-     "o": 90.305,
-     "h": 93.77,
-     "l": 88.78,
-     "c": 89.76,
-     "v": 17647992
-    },
-    {
-     "date": "2026-08-21",
-     "o": 90.395,
-     "h": 91.52,
-     "l": 87.41,
-     "c": 87.85,
-     "v": 22191775
-    },
-    {
-     "date": "2026-08-24",
-     "o": 85.16,
-     "h": 87.2,
-     "l": 83.23,
-     "c": 86.25,
-     "v": 19587208
-    },
-    {
-     "date": "2026-08-25",
-     "o": 88.27,
-     "h": 90.25,
-     "l": 87.5,
-     "c": 88.04,
-     "v": 14227202
-    },
-    {
-     "date": "2026-08-26",
-     "o": 86.89,
-     "h": 89.9107,
-     "l": 86.75,
-     "c": 88.01,
-     "v": 14059539
-    },
-    {
-     "date": "2026-08-27",
-     "o": 90.75,
-     "h": 91.81,
-     "l": 86.51,
-     "c": 86.8,
-     "v": 19876248
-    },
-    {
-     "date": "2026-08-28",
-     "o": 85.17,
-     "h": 87.8999,
-     "l": 83.17,
-     "c": 84.23,
-     "v": 17336173
-    },
-    {
-     "date": "2026-08-31",
-     "o": 82.63,
-     "h": 85.23,
-     "l": 82.4,
-     "c": 84.89,
-     "v": 13241286
-    },
-    {
-     "date": "2026-09-01",
-     "o": 82.34,
-     "h": 82.81,
-     "l": 80.37,
-     "c": 81.85,
-     "v": 15856015
-    },
-    {
-     "date": "2026-09-02",
-     "o": 80.09,
-     "h": 82.53,
-     "l": 79.58,
-     "c": 80.93,
-     "v": 15578551
-    },
-    {
-     "date": "2026-09-03",
-     "o": 80.12,
-     "h": 84.85,
-     "l": 79.03,
-     "c": 84.56,
-     "v": 18790498
-    },
-    {
-     "date": "2026-09-04",
-     "o": 85.725,
-     "h": 89.63,
-     "l": 84.9,
-     "c": 89.36,
-     "v": 20800727
-    },
-    {
-     "date": "2026-09-08",
-     "o": 92.95,
-     "h": 104.59,
-     "l": 92.88,
-     "c": 99.83,
-     "v": 51205645
-    },
-    {
-     "date": "2026-09-09",
-     "o": 100.035,
-     "h": 100.5813,
-     "l": 94.61,
-     "c": 94.94,
-     "v": 22042961
-    },
-    {
-     "date": "2026-09-10",
-     "o": 89.91,
-     "h": 92.19,
-     "l": 88.73,
-     "c": 89.12,
-     "v": 27871203
-    },
-    {
-     "date": "2026-09-11",
-     "o": 91.08,
-     "h": 91.9899,
-     "l": 88.62,
-     "c": 88.99,
-     "v": 17685336
-    },
-    {
-     "date": "2026-09-14",
-     "o": 82.65,
-     "h": 85.93,
-     "l": 82.08,
-     "c": 82.98,
-     "v": 26528994
-    },
-    {
-     "date": "2026-09-15",
-     "o": 82.62,
-     "h": 83.86,
-     "l": 80.52,
-     "c": 80.92,
-     "v": 15682157
-    },
-    {
-     "date": "2026-09-16",
-     "o": 83.75,
-     "h": 85.258,
-     "l": 81.1571,
-     "c": 83.35,
-     "v": 18790924
-    },
-    {
-     "date": "2026-09-17",
-     "o": 81.45,
-     "h": 82.43,
-     "l": 78.27,
-     "c": 79.88,
-     "v": 79556128
-    },
-    {
-     "date": "2026-09-18",
-     "o": 79.83,
-     "h": 81.74,
-     "l": 79.16,
-     "c": 81.36,
-     "v": 66374618
-    },
-    {
-     "date": "2026-09-21",
-     "o": 81.56,
-     "h": 87.25,
-     "l": 80.92,
-     "c": 85.43,
-     "v": 39851007
-    },
-    {
-     "date": "2026-09-22",
-     "o": 85.71,
-     "h": 89.23,
-     "l": 84.6,
-     "c": 86.76,
-     "v": 26589380
-    },
-    {
-     "date": "2026-09-23",
-     "o": 88.985,
-     "h": 90.36,
-     "l": 86.55,
-     "c": 86.9,
-     "v": 31709254
-    },
-    {
-     "date": "2026-09-24",
-     "o": 88.905,
-     "h": 91.1225,
-     "l": 85.9362,
-     "c": 90.13,
-     "v": 33753188
-    },
-    {
-     "date": "2026-09-25",
-     "o": 90.365,
-     "h": 90.91,
-     "l": 86.8,
-     "c": 87.59,
-     "v": 23573513
-    },
-    {
-     "date": "2026-09-28",
-     "o": 86.205,
-     "h": 88.2158,
-     "l": 83.53,
-     "c": 85.07,
-     "v": 19756714
-    },
-    {
-     "date": "2026-09-29",
-     "o": 86.275,
-     "h": 90.47,
-     "l": 85.141,
-     "c": 85.93,
-     "v": 26030477
-    },
-    {
-     "date": "2026-09-30",
-     "o": 88.07,
-     "h": 89.72,
-     "l": 86.38,
-     "c": 87.12,
-     "v": 22351093
-    },
-    {
-     "date": "2026-10-01",
-     "o": 87.575,
-     "h": 88.88,
-     "l": 84.5,
-     "c": 88.57,
-     "v": 20468269
-    },
-    {
-     "date": "2026-10-02",
-     "o": 90.95,
-     "h": 92.8,
-     "l": 88.55,
-     "c": 89.62,
-     "v": 23597002
-    },
-    {
-     "date": "2026-10-05",
-     "o": 90.735,
-     "h": 90.85,
-     "l": 87.09,
-     "c": 87.39,
-     "v": 18245471
-    },
-    {
-     "date": "2026-10-06",
-     "o": 88.6,
-     "h": 93.21,
-     "l": 88.6,
+     "o": 93.02,
+     "h": 97.45,
+     "l": 91.53,
      "c": 91.72,
-     "v": 32055892
+     "v": 10950301
+    },
+    {
+     "date": "2026-09-24",
+     "o": 91.405,
+     "h": 95.3899,
+     "l": 90.33,
+     "c": 93,
+     "v": 12426911
+    },
+    {
+     "date": "2026-09-25",
+     "o": 92,
+     "h": 92.21,
+     "l": 87.59,
+     "c": 89,
+     "v": 11215992
+    },
+    {
+     "date": "2026-09-28",
+     "o": 86.995,
+     "h": 88.34,
+     "l": 84.82,
+     "c": 85.8,
+     "v": 9844289
+    },
+    {
+     "date": "2026-09-29",
+     "o": 87.72,
+     "h": 87.8199,
+     "l": 82.99,
+     "c": 83.7,
+     "v": 7542434
+    },
+    {
+     "date": "2026-09-30",
+     "o": 85.72,
+     "h": 86.95,
+     "l": 82.11,
+     "c": 82.17,
+     "v": 8717768
+    },
+    {
+     "date": "2026-10-01",
+     "o": 81.82,
+     "h": 84.7,
+     "l": 81.3,
+     "c": 82.91,
+     "v": 9315510
+    },
+    {
+     "date": "2026-10-02",
+     "o": 85.78,
+     "h": 88.4,
+     "l": 80.14,
+     "c": 81.25,
+     "v": 14428824
+    },
+    {
+     "date": "2026-10-05",
+     "o": 83.175,
+     "h": 85.48,
+     "l": 82.041,
+     "c": 83.3,
+     "v": 9521695
+    },
+    {
+     "date": "2026-10-06",
+     "o": 83.8,
+     "h": 86.74,
+     "l": 83.1118,
+     "c": 84.13,
+     "v": 7341029
     },
     {
      "date": "2026-10-07",
-     "o": 90.175,
-     "h": 90.4,
-     "l": 87.51,
-     "c": 88.45,
-     "v": 19904340
+     "o": 80.65,
+     "h": 81.37,
+     "l": 79.5501,
+     "c": 80.84,
+     "v": 8916770
     },
     {
      "date": "2026-10-08",
-     "o": 86.81,
-     "h": 86.85,
-     "l": 80.63,
-     "c": 81.58,
-     "v": 42327669
+     "o": 79.92,
+     "h": 81.46,
+     "l": 78.88,
+     "c": 80.84,
+     "v": 9938886
     },
     {
      "date": "2026-10-09",
-     "o": 82.75,
-     "h": 83.45,
-     "l": 81.21,
-     "c": 82.08,
-     "v": 20015117
+     "o": 82.14,
+     "h": 87.6,
+     "l": 80.4001,
+     "c": 84.51,
+     "v": 13021259
     },
     {
      "date": "2026-10-12",
-     "o": 80.33,
-     "h": 81.25,
-     "l": 79.03,
-     "c": 80.26,
-     "v": 19028589
+     "o": 83.51,
+     "h": 85.83,
+     "l": 82.4,
+     "c": 83.87,
+     "v": 7795139
     },
     {
      "date": "2026-10-13",
-     "o": 76.32,
-     "h": 78.944,
-     "l": 76.11,
-     "c": 77.81,
-     "v": 34289448
+     "o": 82.02,
+     "h": 84.96,
+     "l": 81.64,
+     "c": 84.27,
+     "v": 5948290
     },
     {
      "date": "2026-10-14",
-     "o": 71.74,
-     "h": 72.52,
-     "l": 64.41,
-     "c": 65.78,
-     "v": 111227420
+     "o": 82.515,
+     "h": 84,
+     "l": 78.2819,
+     "c": 79.55,
+     "v": 11943676
     },
     {
      "date": "2026-10-15",
-     "o": 61.43,
-     "h": 69.76,
-     "l": 59.51,
-     "c": 69.69,
-     "v": 130548038
+     "o": 75.27,
+     "h": 87.76,
+     "l": 75.27,
+     "c": 86.97,
+     "v": 16105274
     },
     {
      "date": "2026-10-16",
-     "o": 65.195,
-     "h": 66.685,
-     "l": 59.9,
-     "c": 61.39,
-     "v": 95405705
+     "o": 86.35,
+     "h": 87.52,
+     "l": 80.6203,
+     "c": 82.22,
+     "v": 11337736
     },
     {
      "date": "2026-10-19",
-     "o": 65.825,
-     "h": 65.92,
-     "l": 59.25,
-     "c": 61.12,
-     "v": 101019780
+     "o": 84.72,
+     "h": 84.8007,
+     "l": 81.22,
+     "c": 81.37,
+     "v": 5621666
     },
     {
      "date": "2026-10-20",
-     "o": 59.265,
-     "h": 64.39,
-     "l": 57.235,
-     "c": 62.13,
-     "v": 94785300
+     "o": 80.4,
+     "h": 86.66,
+     "l": 79.98,
+     "c": 85.87,
+     "v": 8459429
     },
     {
      "date": "2026-10-21",
-     "o": 64.36,
-     "h": 64.58,
-     "l": 59.31,
-     "c": 61.82,
-     "v": 76595672
+     "o": 87.05,
+     "h": 92.17,
+     "l": 85.51,
+     "c": 89.71,
+     "v": 13510641
     },
     {
      "date": "2026-10-22",
-     "o": 59.1,
-     "h": 60.4099,
-     "l": 53.5,
-     "c": 55.6,
-     "v": 81786243
+     "o": 85.69,
+     "h": 87.973,
+     "l": 84.586,
+     "c": 86.62,
+     "v": 11956228
     },
     {
      "date": "2026-10-23",
-     "o": 54.92,
-     "h": 56.11,
-     "l": 54.01,
-     "c": 54.235,
-     "v": 46952846
+     "o": 86.48,
+     "h": 88.33,
+     "l": 85.08,
+     "c": 85.91,
+     "v": 8675518
     },
     {
      "date": "2026-10-26",
-     "o": 51.96,
-     "h": 57.8,
-     "l": 51.24,
-     "c": 55.19,
-     "v": 68942380
+     "o": 82.36,
+     "h": 82.8,
+     "l": 78.81,
+     "c": 79.84,
+     "v": 11292730
     },
     {
      "date": "2026-10-27",
-     "o": 56.705,
-     "h": 59.945,
-     "l": 55.36,
-     "c": 59.57,
-     "v": 53553382
+     "o": 79.265,
+     "h": 81.77,
+     "l": 78.32,
+     "c": 81.58,
+     "v": 7343333
     },
     {
      "date": "2026-10-28",
-     "o": 60.55,
-     "h": 64.02,
-     "l": 58.55,
-     "c": 63.93,
-     "v": 61651119
+     "o": 80.44,
+     "h": 82.035,
+     "l": 79.26,
+     "c": 81.71,
+     "v": 6772736
     },
     {
      "date": "2026-10-29",
-     "o": 61.18,
-     "h": 64.39,
-     "l": 60.1101,
-     "c": 60.74,
-     "v": 47167067
+     "o": 79.74,
+     "h": 81.2,
+     "l": 78.58,
+     "c": 79.99,
+     "v": 6931005
     },
     {
      "date": "2026-10-30",
-     "o": 56.12,
-     "h": 56.9,
-     "l": 53.48,
-     "c": 54.87,
-     "v": 53581154
+     "o": 74.66,
+     "h": 74.8,
+     "l": 71,
+     "c": 72.54,
+     "v": 16474365
     },
     {
      "date": "2026-11-02",
-     "o": 55.59,
-     "h": 55.738,
-     "l": 49.46,
-     "c": 50.15,
-     "v": 48490914
+     "o": 71.96,
+     "h": 75.88,
+     "l": 71.5,
+     "c": 72.08,
+     "v": 9171808
     },
     {
      "date": "2026-11-03",
-     "o": 50.905,
-     "h": 53.925,
-     "l": 50.6,
-     "c": 53.74,
-     "v": 37429595
+     "o": 72.74,
+     "h": 76.62,
+     "l": 72.7,
+     "c": 75.22,
+     "v": 8716012
     },
     {
      "date": "2026-11-04",
-     "o": 50.49,
-     "h": 52.49,
-     "l": 48.02,
-     "c": 48.42,
-     "v": 60661615
+     "o": 74.04,
+     "h": 77.59,
+     "l": 72.38,
+     "c": 76.12,
+     "v": 14529191
     },
     {
      "date": "2026-11-05",
-     "o": 46.47,
-     "h": 47.2889,
-     "l": 40.58,
-     "c": 43.66,
-     "v": 86688103
+     "o": 73.5,
+     "h": 74.4,
+     "l": 64.8115,
+     "c": 69.48,
+     "v": 17609962
     },
     {
      "date": "2026-11-06",
-     "o": 46.915,
-     "h": 47.7,
-     "l": 43.105,
-     "c": 46.4,
-     "v": 59444997
+     "o": 68.73,
+     "h": 69.4325,
+     "l": 65.705,
+     "c": 67.88,
+     "v": 9112038
     },
     {
      "date": "2026-11-09",
-     "o": 46.375,
-     "h": 50.1,
-     "l": 45.15,
-     "c": 48.98,
-     "v": 49017249
+     "o": 65.98,
+     "h": 69.82,
+     "l": 65.41,
+     "c": 67.56,
+     "v": 7316590
     },
     {
      "date": "2026-11-10",
-     "o": 48.1,
-     "h": 51.02,
-     "l": 47.0575,
-     "c": 48.73,
-     "v": 90257919
+     "o": 65.31,
+     "h": 67.57,
+     "l": 63.56,
+     "c": 64.98,
+     "v": 8917134
     },
     {
      "date": "2026-11-11",
-     "o": 55.965,
-     "h": 62.025,
-     "l": 53.81,
-     "c": 60.77,
-     "v": 165147406
+     "o": 65.01,
+     "h": 68.9,
+     "l": 64.96,
+     "c": 67.12,
+     "v": 7393432
     },
     {
      "date": "2026-11-12",
-     "o": 50.905,
-     "h": 58.56,
-     "l": 50.17,
-     "c": 56.6,
-     "v": 108562972
+     "o": 63.3,
+     "h": 65.87,
+     "l": 62.77,
+     "c": 63.82,
+     "v": 7444002
     },
     {
      "date": "2026-11-13",
-     "o": 56.055,
-     "h": 56.36,
-     "l": 49.24,
-     "c": 53.13,
-     "v": 80152977
+     "o": 63.05,
+     "h": 63.8324,
+     "l": 60.56,
+     "c": 62.2,
+     "v": 8013048
     },
     {
      "date": "2026-11-16",
-     "o": 49.36,
-     "h": 52.06,
-     "l": 48.59,
-     "c": 49.88,
-     "v": 53573064
+     "o": 57.67,
+     "h": 59.8,
+     "l": 57.0821,
+     "c": 57.65,
+     "v": 10585720
     },
     {
      "date": "2026-11-17",
-     "o": 49.7,
-     "h": 50.79,
-     "l": 46.835,
-     "c": 49.89,
-     "v": 58681640
+     "o": 57.28,
+     "h": 57.66,
+     "l": 53.305,
+     "c": 54.63,
+     "v": 10737167
     },
     {
      "date": "2026-11-18",
-     "o": 51.07,
-     "h": 51.07,
-     "l": 46.21,
-     "c": 47.83,
-     "v": 61310316
+     "o": 55.115,
+     "h": 55.52,
+     "l": 52.78,
+     "c": 53.31,
+     "v": 7688200
     },
     {
      "date": "2026-11-19",
-     "o": 50.01,
-     "h": 52.86,
-     "l": 44.36,
-     "c": 44.91,
-     "v": 78253210
+     "o": 55.48,
+     "h": 56.68,
+     "l": 51.82,
+     "c": 51.88,
+     "v": 8998519
     },
     {
      "date": "2026-11-20",
-     "o": 43.2,
-     "h": 43.24,
-     "l": 39.28,
-     "c": 39.51,
-     "v": 77209766
+     "o": 51.375,
+     "h": 52.735,
+     "l": 47.32,
+     "c": 47.51,
+     "v": 14330015
     },
     {
      "date": "2026-11-23",
-     "o": 50.97,
-     "h": 51.9,
-     "l": 46.53,
-     "c": 48.33,
-     "v": 95216991
+     "o": 54.72,
+     "h": 54.9,
+     "l": 50.65,
+     "c": 51.34,
+     "v": 11542961
     },
     {
      "date": "2026-11-24",
-     "o": 46.65,
-     "h": 47.04,
-     "l": 41.22,
-     "c": 42.605,
-     "v": 61536773
+     "o": 50.03,
+     "h": 50.515,
+     "l": 47.05,
+     "c": 47.72,
+     "v": 11098531
     },
     {
      "date": "2026-11-25",
-     "o": 39.05,
-     "h": 43.02,
-     "l": 37.4,
-     "c": 42.57,
-     "v": 82510992
+     "o": 46.09,
+     "h": 48.5199,
+     "l": 43.11,
+     "c": 48.27,
+     "v": 13200502
     },
     {
      "date": "2026-11-27",
-     "o": 43.82,
-     "h": 44.52,
-     "l": 40.8801,
-     "c": 44.15,
-     "v": 41731731
+     "o": 50.265,
+     "h": 50.49,
+     "l": 47.79,
+     "c": 49.29,
+     "v": 6311798
     },
     {
      "date": "2026-11-30",
-     "o": 43.16,
-     "h": 48.97,
-     "l": 43.16,
-     "c": 47.96,
-     "v": 65862897
+     "o": 48.34,
+     "h": 50.2652,
+     "l": 47.225,
+     "c": 48.35,
+     "v": 12896722
     },
     {
      "date": "2026-12-01",
-     "o": 48.34,
-     "h": 52.59,
-     "l": 47.94,
-     "c": 51.03,
-     "v": 51080820
+     "o": 50.41,
+     "h": 51.2,
+     "l": 49.13,
+     "c": 49.52,
+     "v": 10604039
     },
     {
      "date": "2026-12-02",
-     "o": 49.085,
-     "h": 53.9,
-     "l": 49.01,
-     "c": 52.11,
-     "v": 44956043
+     "o": 48.21,
+     "h": 51.355,
+     "l": 48.06,
+     "c": 50.39,
+     "v": 7366029
     },
     {
      "date": "2026-12-03",
-     "o": 52.675,
-     "h": 56.93,
-     "l": 51.5301,
-     "c": 54.62,
-     "v": 47079459
+     "o": 46.33,
+     "h": 47.54,
+     "l": 45,
+     "c": 45.61,
+     "v": 24175437
     },
     {
      "date": "2026-12-04",
-     "o": 50.52,
-     "h": 50.83,
-     "l": 46.9807,
-     "c": 47.94,
-     "v": 53783421
+     "o": 45.07,
+     "h": 46.25,
+     "l": 43.6,
+     "c": 44.7,
+     "v": 13796882
     },
     {
      "date": "2026-12-07",
-     "o": 46.06,
-     "h": 47.11,
-     "l": 44.8,
-     "c": 45.23,
-     "v": 58987001
+     "o": 44.61,
+     "h": 47.8,
+     "l": 44,
+     "c": 45.57,
+     "v": 12241198
     },
     {
      "date": "2026-12-08",
-     "o": 45.88,
-     "h": 46.41,
-     "l": 44.4801,
-     "c": 44.87,
-     "v": 39322572
+     "o": 45.87,
+     "h": 47.44,
+     "l": 45.16,
+     "c": 46.42,
+     "v": 7450224
     },
     {
      "date": "2026-12-09",
-     "o": 44.65,
-     "h": 47.8,
-     "l": 44.58,
-     "c": 46.94,
-     "v": 46460952
+     "o": 48.77,
+     "h": 51.84,
+     "l": 47.9,
+     "c": 48.78,
+     "v": 13230834
     },
     {
      "date": "2026-12-10",
-     "o": 45.22,
-     "h": 47.28,
-     "l": 43.78,
-     "c": 43.93,
-     "v": 43121866
+     "o": 48.115,
+     "h": 49.12,
+     "l": 45.61,
+     "c": 45.88,
+     "v": 8116394
     },
     {
      "date": "2026-12-11",
-     "o": 44.555,
-     "h": 44.64,
-     "l": 40.62,
-     "c": 40.75,
-     "v": 54030162
+     "o": 45.725,
+     "h": 45.84,
+     "l": 44.05,
+     "c": 44.08,
+     "v": 6973479
     },
     {
      "date": "2026-12-14",
-     "o": 40.24,
-     "h": 44.71,
-     "l": 39.52,
-     "c": 39.55,
-     "v": 54850879
+     "o": 44.46,
+     "h": 45.75,
+     "l": 43.1,
+     "c": 43.35,
+     "v": 7637822
     }
    ],
    "MSTR": [
@@ -4403,678 +3716,1352 @@
      "v": 23027130
     }
    ],
-   "QQQ": [
+   "MU": [
     {
      "date": "2026-08-17",
-     "o": 732.95,
-     "h": 734.58,
-     "l": 729.27,
-     "c": 729.87,
-     "v": 26655637
+     "o": 999.55,
+     "h": 1036.13,
+     "l": 995.26,
+     "c": 1011.75,
+     "v": 33533345
     },
     {
      "date": "2026-08-18",
-     "o": 720.21,
-     "h": 722.13,
-     "l": 715.92,
-     "c": 717.51,
-     "v": 49176081
+     "o": 957.1,
+     "h": 978.67,
+     "l": 926.64,
+     "c": 940.76,
+     "v": 37403522
     },
     {
      "date": "2026-08-19",
-     "o": 720.39,
-     "h": 721.4999,
-     "l": 712.61,
-     "c": 716.08,
-     "v": 35972592
+     "o": 959.355,
+     "h": 960,
+     "l": 915.18,
+     "c": 937.105,
+     "v": 26972041
     },
     {
      "date": "2026-08-20",
-     "o": 712.09,
-     "h": 714.94,
-     "l": 708.52,
-     "c": 710.93,
-     "v": 32806388
+     "o": 935.01,
+     "h": 977.28,
+     "l": 929.07,
+     "c": 974.33,
+     "v": 25272004
     },
     {
      "date": "2026-08-21",
-     "o": 715.23,
-     "h": 715.6738,
-     "l": 709.2,
-     "c": 713.44,
-     "v": 33574292
+     "o": 989.675,
+     "h": 989.96,
+     "l": 958.26,
+     "c": 966.78,
+     "v": 21884778
     },
     {
      "date": "2026-08-24",
-     "o": 709.66,
-     "h": 709.79,
-     "l": 702.7,
-     "c": 706.32,
-     "v": 37735302
+     "o": 934.78,
+     "h": 936.45,
+     "l": 887.605,
+     "c": 910.43,
+     "v": 30117217
     },
     {
      "date": "2026-08-25",
-     "o": 711.22,
-     "h": 714.04,
-     "l": 707.45,
-     "c": 710.72,
-     "v": 24036578
+     "o": 928.975,
+     "h": 946.67,
+     "l": 916.3,
+     "c": 932.97,
+     "v": 19215438
     },
     {
      "date": "2026-08-26",
-     "o": 708.41,
-     "h": 713.02,
-     "l": 707.97,
-     "c": 711.37,
-     "v": 20561804
+     "o": 925.74,
+     "h": 945.7499,
+     "l": 924.6,
+     "c": 938.4,
+     "v": 18771574
     },
     {
      "date": "2026-08-27",
-     "o": 716.93,
-     "h": 721.35,
-     "l": 714.525,
-     "c": 721.11,
-     "v": 28886954
+     "o": 967.01,
+     "h": 968.71,
+     "l": 906.89,
+     "c": 935.39,
+     "v": 28915515
     },
     {
      "date": "2026-08-28",
-     "o": 719.74,
-     "h": 724.125,
-     "l": 715.085,
-     "c": 716.43,
-     "v": 34278222
+     "o": 919.29,
+     "h": 946.7999,
+     "l": 909.09,
+     "c": 932.86,
+     "v": 22947248
     },
     {
      "date": "2026-08-31",
-     "o": 715.17,
-     "h": 717.58,
-     "l": 713.16,
-     "c": 716.76,
-     "v": 32457615
+     "o": 931.39,
+     "h": 959.9699,
+     "l": 930.79,
+     "c": 958.73,
+     "v": 22628740
     },
     {
      "date": "2026-09-01",
-     "o": 707.39,
-     "h": 712.3,
-     "l": 704.66,
-     "c": 707.64,
-     "v": 35420378
+     "o": 941.125,
+     "h": 969.44,
+     "l": 922.39,
+     "c": 933.44,
+     "v": 27826266
     },
     {
      "date": "2026-09-02",
-     "o": 707.1,
-     "h": 709.7988,
-     "l": 705.1,
-     "c": 709.24,
-     "v": 23654570
+     "o": 930.825,
+     "h": 958,
+     "l": 927.1569,
+     "c": 956.08,
+     "v": 21491810
     },
     {
      "date": "2026-09-03",
-     "o": 710.85,
-     "h": 718.915,
-     "l": 709.69,
-     "c": 717.67,
-     "v": 29605900
+     "o": 956.91,
+     "h": 959.76,
+     "l": 918.8801,
+     "c": 958.16,
+     "v": 24228729
     },
     {
      "date": "2026-09-04",
-     "o": 719.345,
-     "h": 721.86,
-     "l": 716.56,
-     "c": 718.96,
-     "v": 33038882
+     "o": 971.335,
+     "h": 1017.77,
+     "l": 969,
+     "c": 1016.59,
+     "v": 35329103
     },
     {
      "date": "2026-09-08",
-     "o": 720.909,
-     "h": 721.886,
-     "l": 715.57,
-     "c": 718.36,
-     "v": 28583472
+     "o": 1036.4,
+     "h": 1041.07,
+     "l": 997.62,
+     "c": 1000.26,
+     "v": 26695758
     },
     {
      "date": "2026-09-09",
-     "o": 716.4,
-     "h": 719.7,
-     "l": 714.02,
-     "c": 716.31,
-     "v": 26965420
+     "o": 998.805,
+     "h": 1042.4,
+     "l": 992.29,
+     "c": 1027.77,
+     "v": 23870536
     },
     {
      "date": "2026-09-10",
-     "o": 707.55,
-     "h": 712.06,
-     "l": 706.855,
-     "c": 708.69,
-     "v": 31616757
+     "o": 997,
+     "h": 999,
+     "l": 973.5,
+     "c": 977.41,
+     "v": 26298140
     },
     {
      "date": "2026-09-11",
-     "o": 715.68,
-     "h": 717.63,
-     "l": 713.63,
-     "c": 714.88,
-     "v": 26848141
+     "o": 993.195,
+     "h": 993.99,
+     "l": 967.38,
+     "c": 975.26,
+     "v": 21802500
     },
     {
      "date": "2026-09-14",
-     "o": 703.325,
-     "h": 712.95,
-     "l": 702.74,
-     "c": 709.18,
-     "v": 35452679
+     "o": 906.03,
+     "h": 932.21,
+     "l": 902.6,
+     "c": 924.03,
+     "v": 27229663
     },
     {
      "date": "2026-09-15",
-     "o": 708.8,
-     "h": 709.5299,
-     "l": 703.635,
-     "c": 704.54,
-     "v": 26843591
+     "o": 937.5,
+     "h": 944.94,
+     "l": 920.13,
+     "c": 927.6,
+     "v": 20756547
     },
     {
      "date": "2026-09-16",
-     "o": 708,
-     "h": 711.88,
-     "l": 700,
-     "c": 704.72,
-     "v": 35886983
+     "o": 934.23,
+     "h": 941.2,
+     "l": 917.64,
+     "c": 926.55,
+     "v": 20263322
     },
     {
      "date": "2026-09-17",
-     "o": 715.95,
-     "h": 718.0401,
-     "l": 713.32,
-     "c": 716.92,
-     "v": 37425286
+     "o": 954.565,
+     "h": 986.2,
+     "l": 953.5,
+     "c": 977.5,
+     "v": 22148126
     },
     {
      "date": "2026-09-18",
-     "o": 718.83,
-     "h": 721.73,
-     "l": 715.08,
-     "c": 721.45,
-     "v": 48642104
+     "o": 984.715,
+     "h": 1016.44,
+     "l": 977.83,
+     "c": 1015.8,
+     "v": 35862812
     },
     {
      "date": "2026-09-21",
-     "o": 727.89,
-     "h": 743.22,
-     "l": 727.81,
-     "c": 741.47,
-     "v": 46930838
+     "o": 1044.99,
+     "h": 1064.49,
+     "l": 1030.68,
+     "c": 1043.96,
+     "v": 28253409
     },
     {
      "date": "2026-09-22",
-     "o": 740.98,
-     "h": 748.349,
-     "l": 740.93,
-     "c": 747.46,
-     "v": 40294322
+     "o": 1032.85,
+     "h": 1097.25,
+     "l": 1030.015,
+     "c": 1096.16,
+     "v": 29266963
     },
     {
      "date": "2026-09-23",
-     "o": 746.97,
-     "h": 747.13,
-     "l": 738.191,
-     "c": 741.21,
-     "v": 33360547
+     "o": 1100.07,
+     "h": 1105.5,
+     "l": 1064.25,
+     "c": 1071.88,
+     "v": 21634997
     },
     {
      "date": "2026-09-24",
-     "o": 735.289,
-     "h": 742.66,
-     "l": 734.62,
-     "c": 741.1,
-     "v": 29158735
+     "o": 1049.75,
+     "h": 1081.04,
+     "l": 1044,
+     "c": 1080.53,
+     "v": 22122801
     },
     {
      "date": "2026-09-25",
-     "o": 742.83,
-     "h": 745.915,
-     "l": 739.64,
-     "c": 744.5,
-     "v": 30450996
+     "o": 1095.83,
+     "h": 1108.72,
+     "l": 1073,
+     "c": 1082.28,
+     "v": 21006222
     },
     {
      "date": "2026-09-28",
-     "o": 740.455,
-     "h": 741.42,
-     "l": 731.63,
-     "c": 736.53,
-     "v": 41973456
+     "o": 1075.98,
+     "h": 1084.81,
+     "l": 1032,
+     "c": 1053.98,
+     "v": 22296681
     },
     {
      "date": "2026-09-29",
-     "o": 740.145,
-     "h": 740.5799,
-     "l": 735.34,
-     "c": 737.93,
-     "v": 27212834
+     "o": 1076.69,
+     "h": 1082.6599,
+     "l": 1057.7,
+     "c": 1065.08,
+     "v": 19778039
     },
     {
      "date": "2026-09-30",
-     "o": 740.19,
-     "h": 745.1,
-     "l": 739.46,
-     "c": 739.77,
-     "v": 29986429
+     "o": 1076.76,
+     "h": 1083.5,
+     "l": 1062.36,
+     "c": 1065.11,
+     "v": 31167274
     },
     {
      "date": "2026-10-01",
-     "o": 742.51,
-     "h": 744.67,
-     "l": 736.25,
-     "c": 742.03,
-     "v": 35902346
+     "o": 1054.08,
+     "h": 1098.9,
+     "l": 1022.9,
+     "c": 1097.39,
+     "v": 45821298
     },
     {
      "date": "2026-10-02",
-     "o": 751.31,
-     "h": 754.54,
-     "l": 747.53,
-     "c": 749.58,
-     "v": 34674097
+     "o": 1107.345,
+     "h": 1108,
+     "l": 1072.01,
+     "c": 1074.89,
+     "v": 27413112
     },
     {
      "date": "2026-10-05",
-     "o": 749.35,
-     "h": 756.92,
-     "l": 749.08,
-     "c": 756.2,
-     "v": 25804501
+     "o": 1069.68,
+     "h": 1074.88,
+     "l": 1055.56,
+     "c": 1063.96,
+     "v": 18330007
     },
     {
      "date": "2026-10-06",
-     "o": 760.515,
-     "h": 762.86,
-     "l": 759.1,
-     "c": 759.66,
-     "v": 26682723
+     "o": 1064.48,
+     "h": 1074.31,
+     "l": 1045.26,
+     "c": 1045.56,
+     "v": 21841968
     },
     {
      "date": "2026-10-07",
-     "o": 753.79,
-     "h": 758.3,
-     "l": 751.75,
-     "c": 757.73,
-     "v": 25633115
+     "o": 1017.37,
+     "h": 1089.22,
+     "l": 1011.42,
+     "c": 1088,
+     "v": 30919909
     },
     {
      "date": "2026-10-08",
-     "o": 753.97,
-     "h": 757.18,
-     "l": 743.23,
-     "c": 747.58,
-     "v": 49867936
+     "o": 1077.5,
+     "h": 1088.4999,
+     "l": 1032.1,
+     "c": 1035.84,
+     "v": 29980998
     },
     {
      "date": "2026-10-09",
-     "o": 752.55,
-     "h": 752.87,
-     "l": 748.365,
-     "c": 751.27,
-     "v": 21333931
+     "o": 1054.17,
+     "h": 1054.17,
+     "l": 1017,
+     "c": 1029,
+     "v": 19980757
     },
     {
      "date": "2026-10-12",
-     "o": 749.689,
-     "h": 749.79,
-     "l": 744.845,
-     "c": 746.04,
-     "v": 25346691
+     "o": 1002.445,
+     "h": 1002.67,
+     "l": 978.5,
+     "c": 989.04,
+     "v": 24069721
     },
     {
      "date": "2026-10-13",
-     "o": 739.515,
-     "h": 744.2,
-     "l": 738.83,
-     "c": 743.57,
-     "v": 28903720
+     "o": 934.07,
+     "h": 953.6,
+     "l": 929.03,
+     "c": 953.19,
+     "v": 29317887
     },
     {
      "date": "2026-10-14",
-     "o": 737.98,
-     "h": 740.53,
-     "l": 726.39,
-     "c": 728.95,
-     "v": 52566571
+     "o": 934.56,
+     "h": 949.42,
+     "l": 913.56,
+     "c": 914.13,
+     "v": 27922824
     },
     {
      "date": "2026-10-15",
-     "o": 718.55,
-     "h": 729.43,
-     "l": 715.435,
-     "c": 728,
-     "v": 50173816
+     "o": 871.575,
+     "h": 931.65,
+     "l": 858,
+     "c": 931.24,
+     "v": 39186765
     },
     {
      "date": "2026-10-16",
-     "o": 725.52,
-     "h": 725.96,
-     "l": 707.23,
-     "c": 709.8,
-     "v": 67136528
+     "o": 905.49,
+     "h": 907.5,
+     "l": 875,
+     "c": 878.84,
+     "v": 30597508
     },
     {
      "date": "2026-10-19",
-     "o": 719.61,
-     "h": 724.55,
-     "l": 716.57,
-     "c": 718.36,
-     "v": 37415204
+     "o": 913.545,
+     "h": 926.81,
+     "l": 900.57,
+     "c": 904.9,
+     "v": 25825147
     },
     {
      "date": "2026-10-20",
-     "o": 715.25,
-     "h": 722.7465,
-     "l": 710.39,
-     "c": 717.63,
-     "v": 30713336
+     "o": 884.125,
+     "h": 918.89,
+     "l": 881.52,
+     "c": 896.07,
+     "v": 20359385
     },
     {
      "date": "2026-10-21",
-     "o": 722.22,
-     "h": 727.95,
-     "l": 719.71,
-     "c": 725.2,
-     "v": 32671301
+     "o": 923.735,
+     "h": 928.45,
+     "l": 889.45,
+     "c": 913.67,
+     "v": 21085775
     },
     {
      "date": "2026-10-22",
-     "o": 713.61,
-     "h": 715.43,
-     "l": 701.9,
-     "c": 704.47,
-     "v": 64767430
+     "o": 879.66,
+     "h": 908.3,
+     "l": 849.25,
+     "c": 856.49,
+     "v": 32260020
     },
     {
      "date": "2026-10-23",
-     "o": 702.199,
-     "h": 709.3,
-     "l": 701.16,
-     "c": 704.4,
-     "v": 30426967
+     "o": 862.29,
+     "h": 891.89,
+     "l": 858.34,
+     "c": 877.55,
+     "v": 21304949
     },
     {
      "date": "2026-10-26",
-     "o": 707.06,
-     "h": 715.25,
-     "l": 705.58,
-     "c": 712.2,
-     "v": 33336496
+     "o": 889.875,
+     "h": 915.75,
+     "l": 882.77,
+     "c": 903.7,
+     "v": 22905622
     },
     {
      "date": "2026-10-27",
-     "o": 715.12,
-     "h": 722.87,
-     "l": 713.59,
-     "c": 721.25,
-     "v": 31133794
+     "o": 920.99,
+     "h": 935.87,
+     "l": 910.6714,
+     "c": 928.76,
+     "v": 23243047
     },
     {
      "date": "2026-10-28",
-     "o": 724.12,
-     "h": 726.14,
-     "l": 720.3,
-     "c": 725.61,
-     "v": 30698847
+     "o": 961.71,
+     "h": 990,
+     "l": 959.34,
+     "c": 983.23,
+     "v": 30771171
     },
     {
      "date": "2026-10-29",
-     "o": 716.54,
-     "h": 718.07,
-     "l": 711.62,
-     "c": 715.34,
-     "v": 38446215
+     "o": 967.935,
+     "h": 971.01,
+     "l": 927.24,
+     "c": 934.27,
+     "v": 22447993
     },
     {
      "date": "2026-10-30",
-     "o": 697.21,
-     "h": 698.63,
-     "l": 683.45,
-     "c": 690.49,
-     "v": 85886725
+     "o": 883.995,
+     "h": 906.54,
+     "l": 861.585,
+     "c": 884.74,
+     "v": 31116007
     },
     {
      "date": "2026-11-02",
-     "o": 695.315,
-     "h": 699.43,
-     "l": 680.33,
-     "c": 681.09,
-     "v": 54996730
+     "o": 890.535,
+     "h": 892.08,
+     "l": 829.2401,
+     "c": 833.59,
+     "v": 29991504
     },
     {
      "date": "2026-11-03",
-     "o": 684.39,
-     "h": 688.69,
-     "l": 683.18,
-     "c": 685.28,
-     "v": 37726975
+     "o": 859.925,
+     "h": 871.49,
+     "l": 845.25,
+     "c": 855.1,
+     "v": 21338303
     },
     {
      "date": "2026-11-04",
-     "o": 688.43,
-     "h": 701.45,
-     "l": 687.87,
-     "c": 691.95,
-     "v": 62569022
+     "o": 822.995,
+     "h": 853.3399,
+     "l": 782,
+     "c": 795.23,
+     "v": 35994205
     },
     {
      "date": "2026-11-05",
-     "o": 683.12,
-     "h": 683.65,
-     "l": 647.05,
-     "c": 647.05,
-     "v": 131630132
+     "o": 752.69,
+     "h": 761.8105,
+     "l": 650,
+     "c": 656.39,
+     "v": 78049058
     },
     {
      "date": "2026-11-06",
-     "o": 658.35,
-     "h": 664.52,
-     "l": 653.99,
-     "c": 656.1,
-     "v": 70917091
+     "o": 708.345,
+     "h": 724.8,
+     "l": 676.0006,
+     "c": 690,
+     "v": 44971131
     },
     {
      "date": "2026-11-09",
-     "o": 662.64,
-     "h": 682.48,
-     "l": 662.02,
-     "c": 679.35,
-     "v": 55140977
+     "o": 703.18,
+     "h": 744.74,
+     "l": 689.65,
+     "c": 733.15,
+     "v": 32244541
     },
     {
      "date": "2026-11-10",
-     "o": 672.54,
-     "h": 680.9499,
-     "l": 667.0501,
-     "c": 674.76,
-     "v": 39046791
+     "o": 717.445,
+     "h": 745.64,
+     "l": 699.63,
+     "c": 725.11,
+     "v": 28481261
     },
     {
      "date": "2026-11-11",
-     "o": 687.28,
-     "h": 695.57,
-     "l": 683.5617,
-     "c": 690.38,
-     "v": 45065589
+     "o": 777.14,
+     "h": 827.58,
+     "l": 763.05,
+     "c": 811.3,
+     "v": 36783913
     },
     {
      "date": "2026-11-12",
-     "o": 680.315,
-     "h": 694.5599,
-     "l": 679.83,
-     "c": 688.17,
-     "v": 37411330
+     "o": 769.31,
+     "h": 799.7,
+     "l": 764.57,
+     "c": 798.44,
+     "v": 27701200
     },
     {
      "date": "2026-11-13",
-     "o": 688.54,
-     "h": 688.75,
-     "l": 671.681,
-     "c": 679.89,
-     "v": 42304006
+     "o": 782.685,
+     "h": 796.18,
+     "l": 750.25,
+     "c": 778.31,
+     "v": 27984578
     },
     {
      "date": "2026-11-16",
-     "o": 671.04,
-     "h": 672.15,
-     "l": 660.48,
-     "c": 661.75,
-     "v": 43811344
+     "o": 734.16,
+     "h": 739.12,
+     "l": 716.38,
+     "c": 719.02,
+     "v": 27195026
     },
     {
      "date": "2026-11-17",
-     "o": 663.05,
-     "h": 663.36,
-     "l": 646.64,
-     "c": 656.95,
-     "v": 55896224
+     "o": 726.195,
+     "h": 726.99,
+     "l": 666.88,
+     "c": 712.42,
+     "v": 33568783
     },
     {
      "date": "2026-11-18",
-     "o": 661.03,
-     "h": 662.7987,
-     "l": 653.05,
-     "c": 659.51,
-     "v": 45335044
+     "o": 718.5,
+     "h": 722.96,
+     "l": 687.33,
+     "c": 705.27,
+     "v": 27569183
     },
     {
      "date": "2026-11-19",
-     "o": 671.09,
-     "h": 676.49,
-     "l": 644.34,
-     "c": 645.04,
-     "v": 71662659
+     "o": 740.33,
+     "h": 760.01,
+     "l": 689.279,
+     "c": 690.44,
+     "v": 35464876
     },
     {
      "date": "2026-11-20",
-     "o": 638.84,
-     "h": 643.28,
-     "l": 606.2293,
-     "c": 608.45,
-     "v": 134997667
+     "o": 665.46,
+     "h": 669,
+     "l": 585.2526,
+     "c": 594.51,
+     "v": 59541732
     },
     {
      "date": "2026-11-23",
-     "o": 655.98,
-     "h": 657.53,
-     "l": 641.9501,
-     "c": 651.03,
-     "v": 85567563
+     "o": 690.72,
+     "h": 720.69,
+     "l": 666.66,
+     "c": 707.7,
+     "v": 50056168
     },
     {
      "date": "2026-11-24",
-     "o": 640.04,
-     "h": 648,
-     "l": 631.15,
-     "c": 638.1,
-     "v": 57875441
+     "o": 669.39,
+     "h": 672.07,
+     "l": 622.22,
+     "c": 629.79,
+     "v": 39208437
     },
     {
      "date": "2026-11-25",
-     "o": 617.1,
-     "h": 634.89,
-     "l": 607.74,
-     "c": 633.93,
-     "v": 82215618
+     "o": 574.96,
+     "h": 604.945,
+     "l": 548.13,
+     "c": 601.25,
+     "v": 53069996
     },
     {
      "date": "2026-11-27",
-     "o": 645.72,
-     "h": 651.34,
-     "l": 636.72,
-     "c": 650.99,
-     "v": 35693531
+     "o": 630.125,
+     "h": 654.44,
+     "l": 607.2704,
+     "c": 646.95,
+     "v": 26954590
     },
     {
      "date": "2026-11-30",
-     "o": 655.79,
-     "h": 661.76,
-     "l": 653.39,
-     "c": 658.15,
-     "v": 50622288
+     "o": 674.745,
+     "h": 703.4982,
+     "l": 669.84,
+     "c": 690.46,
+     "v": 41804406
     },
     {
      "date": "2026-12-01",
-     "o": 661.38,
-     "h": 671.01,
-     "l": 659.5,
-     "c": 670.01,
-     "v": 50204432
+     "o": 707.58,
+     "h": 738.3,
+     "l": 686.64,
+     "c": 731.58,
+     "v": 37053110
     },
     {
      "date": "2026-12-02",
-     "o": 665.46,
-     "h": 669.61,
-     "l": 662.01,
-     "c": 666.26,
-     "v": 37827499
+     "o": 713.55,
+     "h": 759.72,
+     "l": 712.925,
+     "c": 719.51,
+     "v": 32982662
     },
     {
      "date": "2026-12-03",
-     "o": 663.53,
-     "h": 675.47,
-     "l": 663.42,
-     "c": 672.16,
-     "v": 39856702
+     "o": 738.47,
+     "h": 774.8,
+     "l": 736.01,
+     "c": 761.1,
+     "v": 35008948
     },
     {
      "date": "2026-12-04",
-     "o": 660.76,
-     "h": 663.93,
-     "l": 652.0605,
-     "c": 654.41,
-     "v": 53560279
+     "o": 719.5,
+     "h": 743.43,
+     "l": 705.61,
+     "c": 727.08,
+     "v": 36492771
     },
     {
      "date": "2026-12-07",
-     "o": 646.74,
-     "h": 648.66,
-     "l": 641.28,
-     "c": 644.16,
-     "v": 39415364
+     "o": 682.125,
+     "h": 682.125,
+     "l": 653.88,
+     "c": 678.12,
+     "v": 30786649
     },
     {
      "date": "2026-12-08",
-     "o": 646.23,
-     "h": 652.18,
-     "l": 643.97,
-     "c": 649.73,
-     "v": 33394613
+     "o": 682.305,
+     "h": 688.56,
+     "l": 658.35,
+     "c": 665.15,
+     "v": 25407192
     },
     {
      "date": "2026-12-09",
-     "o": 646.68,
-     "h": 655.39,
-     "l": 641.4,
-     "c": 653.69,
-     "v": 45757182
+     "o": 664.645,
+     "h": 739.76,
+     "l": 664.01,
+     "c": 739.08,
+     "v": 50799286
     },
     {
      "date": "2026-12-10",
-     "o": 646.71,
-     "h": 657.43,
-     "l": 631.66,
-     "c": 632.6,
-     "v": 58216828
+     "o": 725.605,
+     "h": 776.73,
+     "l": 705,
+     "c": 709.77,
+     "v": 46632036
     },
     {
      "date": "2026-12-11",
-     "o": 633.645,
-     "h": 645.28,
-     "l": 631.675,
-     "c": 640.57,
-     "v": 54669754
+     "o": 727.78,
+     "h": 764.42,
+     "l": 719.56,
+     "c": 756.75,
+     "v": 43196662
     },
     {
      "date": "2026-12-14",
-     "o": 641.58,
-     "h": 650.16,
-     "l": 631.74,
-     "c": 631.8,
-     "v": 39163965
+     "o": 765.255,
+     "h": 806.34,
+     "l": 738.27,
+     "c": 739.65,
+     "v": 41877692
+    }
+   ],
+   "SPY": [
+    {
+     "date": "2026-08-17",
+     "o": 776.18,
+     "h": 776.775,
+     "l": 772.51,
+     "c": 772.67,
+     "v": 34446890
+    },
+    {
+     "date": "2026-08-18",
+     "o": 768.7,
+     "h": 769.5,
+     "l": 766.92,
+     "c": 767.45,
+     "v": 43987202
+    },
+    {
+     "date": "2026-08-19",
+     "o": 770.36,
+     "h": 772.47,
+     "l": 768.1,
+     "c": 769.06,
+     "v": 40368835
+    },
+    {
+     "date": "2026-08-20",
+     "o": 765.96,
+     "h": 768.15,
+     "l": 762.04,
+     "c": 762.6,
+     "v": 45445186
+    },
+    {
+     "date": "2026-08-21",
+     "o": 766.05,
+     "h": 767.85,
+     "l": 764.17,
+     "c": 765.72,
+     "v": 39255402
+    },
+    {
+     "date": "2026-08-24",
+     "o": 764.78,
+     "h": 765.22,
+     "l": 762.08,
+     "c": 763.47,
+     "v": 32511245
+    },
+    {
+     "date": "2026-08-25",
+     "o": 766.16,
+     "h": 766.78,
+     "l": 763.0501,
+     "c": 765.91,
+     "v": 27485191
+    },
+    {
+     "date": "2026-08-26",
+     "o": 764.73,
+     "h": 767.35,
+     "l": 763.93,
+     "c": 766.08,
+     "v": 28815921
+    },
+    {
+     "date": "2026-08-27",
+     "o": 768.5,
+     "h": 772.355,
+     "l": 767.16,
+     "c": 771.1,
+     "v": 34619842
+    },
+    {
+     "date": "2026-08-28",
+     "o": 771.76,
+     "h": 775.3,
+     "l": 768.3076,
+     "c": 769.35,
+     "v": 36816686
+    },
+    {
+     "date": "2026-08-31",
+     "o": 767.33,
+     "h": 767.995,
+     "l": 764.715,
+     "c": 767.05,
+     "v": 38903113
+    },
+    {
+     "date": "2026-09-01",
+     "o": 762.01,
+     "h": 764.67,
+     "l": 759.48,
+     "c": 761.78,
+     "v": 41199728
+    },
+    {
+     "date": "2026-09-02",
+     "o": 762.45,
+     "h": 766.43,
+     "l": 761.73,
+     "c": 765.16,
+     "v": 29630086
+    },
+    {
+     "date": "2026-09-03",
+     "o": 767.9,
+     "h": 774.03,
+     "l": 767.45,
+     "c": 773.17,
+     "v": 43573653
+    },
+    {
+     "date": "2026-09-04",
+     "o": 772.01,
+     "h": 772.87,
+     "l": 769,
+     "c": 770.19,
+     "v": 34124072
+    },
+    {
+     "date": "2026-09-08",
+     "o": 769.07,
+     "h": 769.7,
+     "l": 765.14,
+     "c": 765.96,
+     "v": 44834766
+    },
+    {
+     "date": "2026-09-09",
+     "o": 764.08,
+     "h": 764.47,
+     "l": 760.94,
+     "c": 762.4,
+     "v": 32878024
+    },
+    {
+     "date": "2026-09-10",
+     "o": 758.03,
+     "h": 760.11,
+     "l": 756.64,
+     "c": 757.83,
+     "v": 42806537
+    },
+    {
+     "date": "2026-09-11",
+     "o": 764.72,
+     "h": 766.38,
+     "l": 763.6,
+     "c": 764.29,
+     "v": 45577528
+    },
+    {
+     "date": "2026-09-14",
+     "o": 759,
+     "h": 763.52,
+     "l": 757.93,
+     "c": 760.88,
+     "v": 44071147
+    },
+    {
+     "date": "2026-09-15",
+     "o": 760.117,
+     "h": 760.35,
+     "l": 756.15,
+     "c": 757.39,
+     "v": 46265454
+    },
+    {
+     "date": "2026-09-16",
+     "o": 759.5,
+     "h": 761.67,
+     "l": 749.6,
+     "c": 754.05,
+     "v": 59284357
+    },
+    {
+     "date": "2026-09-17",
+     "o": 763.15,
+     "h": 763.57,
+     "l": 759.96,
+     "c": 762.6,
+     "v": 49714086
+    },
+    {
+     "date": "2026-09-18",
+     "o": 761.31,
+     "h": 762,
+     "l": 757.971,
+     "c": 761.69,
+     "v": 65463233
+    },
+    {
+     "date": "2026-09-21",
+     "o": 766.251,
+     "h": 774.89,
+     "l": 766.03,
+     "c": 773.5,
+     "v": 50586408
+    },
+    {
+     "date": "2026-09-22",
+     "o": 774.03,
+     "h": 775.14,
+     "l": 772.57,
+     "c": 773.38,
+     "v": 34888946
+    },
+    {
+     "date": "2026-09-23",
+     "o": 772.79,
+     "h": 773.05,
+     "l": 766.5,
+     "c": 767.81,
+     "v": 55023972
+    },
+    {
+     "date": "2026-09-24",
+     "o": 764.065,
+     "h": 768.95,
+     "l": 763.245,
+     "c": 767.18,
+     "v": 44086204
+    },
+    {
+     "date": "2026-09-25",
+     "o": 768.78,
+     "h": 772.28,
+     "l": 766.29,
+     "c": 771.35,
+     "v": 36764606
+    },
+    {
+     "date": "2026-09-28",
+     "o": 768.35,
+     "h": 769.54,
+     "l": 763.715,
+     "c": 765.61,
+     "v": 42816273
+    },
+    {
+     "date": "2026-09-29",
+     "o": 766.83,
+     "h": 766.98,
+     "l": 762.35,
+     "c": 764.2,
+     "v": 37009343
+    },
+    {
+     "date": "2026-09-30",
+     "o": 766.45,
+     "h": 769.41,
+     "l": 762.18,
+     "c": 762.63,
+     "v": 62848369
+    },
+    {
+     "date": "2026-10-01",
+     "o": 764.36,
+     "h": 765.65,
+     "l": 758.7901,
+     "c": 763.99,
+     "v": 48524799
+    },
+    {
+     "date": "2026-10-02",
+     "o": 770.58,
+     "h": 772.65,
+     "l": 767.145,
+     "c": 769.64,
+     "v": 46848733
+    },
+    {
+     "date": "2026-10-05",
+     "o": 769.69,
+     "h": 776.605,
+     "l": 769.63,
+     "c": 774.83,
+     "v": 44929602
+    },
+    {
+     "date": "2026-10-06",
+     "o": 778.15,
+     "h": 781.62,
+     "l": 777.96,
+     "c": 779.09,
+     "v": 36140884
+    },
+    {
+     "date": "2026-10-07",
+     "o": 775.77,
+     "h": 779.1021,
+     "l": 773.61,
+     "c": 777.22,
+     "v": 31071421
+    },
+    {
+     "date": "2026-10-08",
+     "o": 774.86,
+     "h": 777.09,
+     "l": 770.435,
+     "c": 773.93,
+     "v": 40507321
+    },
+    {
+     "date": "2026-10-09",
+     "o": 776.24,
+     "h": 779.42,
+     "l": 775.14,
+     "c": 778.57,
+     "v": 22706632
+    },
+    {
+     "date": "2026-10-12",
+     "o": 778.78,
+     "h": 779.397,
+     "l": 777.05,
+     "c": 778.1,
+     "v": 18774728
+    },
+    {
+     "date": "2026-10-13",
+     "o": 777.34,
+     "h": 778.75,
+     "l": 775.95,
+     "c": 778.01,
+     "v": 25920577
+    },
+    {
+     "date": "2026-10-14",
+     "o": 774.92,
+     "h": 776.35,
+     "l": 766.71,
+     "c": 769.6,
+     "v": 55789045
+    },
+    {
+     "date": "2026-10-15",
+     "o": 766.25,
+     "h": 772.87,
+     "l": 764.43,
+     "c": 771.79,
+     "v": 43327603
+    },
+    {
+     "date": "2026-10-16",
+     "o": 773.24,
+     "h": 773.25,
+     "l": 760.64,
+     "c": 763.25,
+     "v": 64456707
+    },
+    {
+     "date": "2026-10-19",
+     "o": 767.23,
+     "h": 770.46,
+     "l": 765.824,
+     "c": 766.48,
+     "v": 38758918
+    },
+    {
+     "date": "2026-10-20",
+     "o": 765.86,
+     "h": 772.29,
+     "l": 764.25,
+     "c": 769.05,
+     "v": 35110782
+    },
+    {
+     "date": "2026-10-21",
+     "o": 771.17,
+     "h": 774.44,
+     "l": 768.4,
+     "c": 773.09,
+     "v": 32006759
+    },
+    {
+     "date": "2026-10-22",
+     "o": 766.37,
+     "h": 767.71,
+     "l": 761.165,
+     "c": 763.96,
+     "v": 54184869
+    },
+    {
+     "date": "2026-10-23",
+     "o": 759.896,
+     "h": 763.47,
+     "l": 758.68,
+     "c": 759.97,
+     "v": 33491058
+    },
+    {
+     "date": "2026-10-26",
+     "o": 762.25,
+     "h": 767.73,
+     "l": 761.63,
+     "c": 765.37,
+     "v": 31811570
+    },
+    {
+     "date": "2026-10-27",
+     "o": 767.34,
+     "h": 771.14,
+     "l": 765.21,
+     "c": 769.66,
+     "v": 28688329
+    },
+    {
+     "date": "2026-10-28",
+     "o": 771.43,
+     "h": 773.36,
+     "l": 769.24,
+     "c": 772.31,
+     "v": 30191094
+    },
+    {
+     "date": "2026-10-29",
+     "o": 768.79,
+     "h": 770.76,
+     "l": 766.62,
+     "c": 769.36,
+     "v": 40359980
+    },
+    {
+     "date": "2026-10-30",
+     "o": 761.38,
+     "h": 761.46,
+     "l": 750.36,
+     "c": 755.72,
+     "v": 77867645
+    },
+    {
+     "date": "2026-11-02",
+     "o": 759.45,
+     "h": 763.86,
+     "l": 751.6,
+     "c": 752.1,
+     "v": 50903131
+    },
+    {
+     "date": "2026-11-03",
+     "o": 752.73,
+     "h": 757.07,
+     "l": 752.39,
+     "c": 754.35,
+     "v": 32959754
+    },
+    {
+     "date": "2026-11-04",
+     "o": 762.99,
+     "h": 775.64,
+     "l": 762.64,
+     "c": 766.81,
+     "v": 62198570
+    },
+    {
+     "date": "2026-11-05",
+     "o": 765.47,
+     "h": 765.97,
+     "l": 732.71,
+     "c": 733,
+     "v": 125997389
+    },
+    {
+     "date": "2026-11-06",
+     "o": 734.82,
+     "h": 742.2104,
+     "l": 734.58,
+     "c": 735.29,
+     "v": 59068110
+    },
+    {
+     "date": "2026-11-09",
+     "o": 741.95,
+     "h": 755.42,
+     "l": 741.025,
+     "c": 752.69,
+     "v": 50371568
+    },
+    {
+     "date": "2026-11-10",
+     "o": 747.94,
+     "h": 752.139,
+     "l": 744.86,
+     "c": 749.92,
+     "v": 40770576
+    },
+    {
+     "date": "2026-11-11",
+     "o": 756.8,
+     "h": 762.51,
+     "l": 754.9,
+     "c": 759.81,
+     "v": 39209203
+    },
+    {
+     "date": "2026-11-12",
+     "o": 753.98,
+     "h": 763.04,
+     "l": 753.67,
+     "c": 757.12,
+     "v": 37526118
+    },
+    {
+     "date": "2026-11-13",
+     "o": 760.07,
+     "h": 760.12,
+     "l": 747.88,
+     "c": 754.37,
+     "v": 38797101
+    },
+    {
+     "date": "2026-11-16",
+     "o": 749.66,
+     "h": 749.82,
+     "l": 738.07,
+     "c": 739.95,
+     "v": 69296603
+    },
+    {
+     "date": "2026-11-17",
+     "o": 738.39,
+     "h": 739.76,
+     "l": 727,
+     "c": 732.44,
+     "v": 71710858
+    },
+    {
+     "date": "2026-11-18",
+     "o": 733.37,
+     "h": 735.06,
+     "l": 726.795,
+     "c": 730.2,
+     "v": 51872463
+    },
+    {
+     "date": "2026-11-19",
+     "o": 737.46,
+     "h": 739.8999,
+     "l": 715.65,
+     "c": 715.87,
+     "v": 76779335
+    },
+    {
+     "date": "2026-11-20",
+     "o": 713.56,
+     "h": 718.29,
+     "l": 686.75,
+     "c": 689.81,
+     "v": 151510010
+    },
+    {
+     "date": "2026-11-23",
+     "o": 724.33,
+     "h": 727.98,
+     "l": 713.53,
+     "c": 722.29,
+     "v": 88380120
+    },
+    {
+     "date": "2026-11-24",
+     "o": 715.148,
+     "h": 720.93,
+     "l": 712.14,
+     "c": 718.78,
+     "v": 64419519
+    },
+    {
+     "date": "2026-11-25",
+     "o": 703.2,
+     "h": 718.43,
+     "l": 695.45,
+     "c": 716.7,
+     "v": 73193208
+    },
+    {
+     "date": "2026-11-27",
+     "o": 725.86,
+     "h": 729.15,
+     "l": 719.61,
+     "c": 728.32,
+     "v": 40502030
+    },
+    {
+     "date": "2026-11-30",
+     "o": 731.83,
+     "h": 735.74,
+     "l": 728.83,
+     "c": 732.92,
+     "v": 60005372
+    },
+    {
+     "date": "2026-12-01",
+     "o": 735.52,
+     "h": 740.24,
+     "l": 733.44,
+     "c": 739.05,
+     "v": 42192597
+    },
+    {
+     "date": "2026-12-02",
+     "o": 737.95,
+     "h": 741.32,
+     "l": 736.7525,
+     "c": 738.86,
+     "v": 34550880
+    },
+    {
+     "date": "2026-12-03",
+     "o": 733.1,
+     "h": 740.735,
+     "l": 732.98,
+     "c": 739.18,
+     "v": 36830736
+    },
+    {
+     "date": "2026-12-04",
+     "o": 734.11,
+     "h": 736.2,
+     "l": 725.665,
+     "c": 728.08,
+     "v": 54154407
+    },
+    {
+     "date": "2026-12-07",
+     "o": 724.86,
+     "h": 725.64,
+     "l": 718.92,
+     "c": 721.14,
+     "v": 40094019
+    },
+    {
+     "date": "2026-12-08",
+     "o": 722.79,
+     "h": 725.8195,
+     "l": 719.36,
+     "c": 724.36,
+     "v": 33867541
+    },
+    {
+     "date": "2026-12-09",
+     "o": 722.22,
+     "h": 727.64,
+     "l": 714.55,
+     "c": 724.75,
+     "v": 46850652
+    },
+    {
+     "date": "2026-12-10",
+     "o": 717.96,
+     "h": 725.58,
+     "l": 702.75,
+     "c": 703.5,
+     "v": 69674969
+    },
+    {
+     "date": "2026-12-11",
+     "o": 702.84,
+     "h": 711.43,
+     "l": 701.79,
+     "c": 705.29,
+     "v": 61080082
+    },
+    {
+     "date": "2026-12-14",
+     "o": 707.55,
+     "h": 711.64,
+     "l": 697.33,
+     "c": 697.43,
+     "v": 51907330
     }
    ],
    "SQQQ": [
@@ -6425,1492 +6412,6 @@
      "v": 94250706
     }
    ],
-   "ANT": [
-    {
-     "date": "2026-11-19",
-     "o": 111.5,
-     "h": 115.1,
-     "l": 92.72,
-     "c": 97.17,
-     "v": 857426043
-    },
-    {
-     "date": "2026-11-20",
-     "o": 89.86,
-     "h": 92.56,
-     "l": 83.05,
-     "c": 88.91,
-     "v": 400567523
-    },
-    {
-     "date": "2026-11-23",
-     "o": 93.645,
-     "h": 94.24,
-     "l": 84.61,
-     "c": 87.64,
-     "v": 254169481
-    },
-    {
-     "date": "2026-11-24",
-     "o": 83.4,
-     "h": 83.49,
-     "l": 75.61,
-     "c": 81.905,
-     "v": 313102433
-    },
-    {
-     "date": "2026-11-25",
-     "o": 77.93,
-     "h": 85.92,
-     "l": 73.85,
-     "c": 82.79,
-     "v": 293787016
-    },
-    {
-     "date": "2026-11-27",
-     "o": 84.99,
-     "h": 93.39,
-     "l": 84.51,
-     "c": 91.88,
-     "v": 143780672
-    },
-    {
-     "date": "2026-11-30",
-     "o": 96.62,
-     "h": 109,
-     "l": 95.66,
-     "c": 106.45,
-     "v": 378716575
-    },
-    {
-     "date": "2026-12-01",
-     "o": 104.89,
-     "h": 113.163,
-     "l": 101.4,
-     "c": 110.76,
-     "v": 180880748
-    },
-    {
-     "date": "2026-12-02",
-     "o": 106.9,
-     "h": 114.77,
-     "l": 106.3106,
-     "c": 111.78,
-     "v": 131205849
-    },
-    {
-     "date": "2026-12-03",
-     "o": 116.835,
-     "h": 123.2,
-     "l": 115.5,
-     "c": 121.04,
-     "v": 178757620
-    },
-    {
-     "date": "2026-12-04",
-     "o": 120.52,
-     "h": 128.27,
-     "l": 111.52,
-     "c": 126,
-     "v": 189586384
-    },
-    {
-     "date": "2026-12-07",
-     "o": 118.8,
-     "h": 120.15,
-     "l": 113.73,
-     "c": 115.68,
-     "v": 110851677
-    },
-    {
-     "date": "2026-12-08",
-     "o": 114.595,
-     "h": 120.24,
-     "l": 110.48,
-     "c": 116.8,
-     "v": 98654312
-    },
-    {
-     "date": "2026-12-09",
-     "o": 115.855,
-     "h": 121.55,
-     "l": 114.36,
-     "c": 118.47,
-     "v": 74803693
-    },
-    {
-     "date": "2026-12-10",
-     "o": 120.18,
-     "h": 124.29,
-     "l": 115.05,
-     "c": 116.2,
-     "v": 83855557
-    },
-    {
-     "date": "2026-12-11",
-     "o": 117.55,
-     "h": 124,
-     "l": 114.55,
-     "c": 121.64,
-     "v": 137655154
-    },
-    {
-     "date": "2026-12-14",
-     "o": 117.55,
-     "h": 131.18,
-     "l": 117.25,
-     "c": 123.21,
-     "v": 153057044
-    }
-   ],
-   "MU": [
-    {
-     "date": "2026-08-17",
-     "o": 999.55,
-     "h": 1036.13,
-     "l": 995.26,
-     "c": 1011.75,
-     "v": 33533345
-    },
-    {
-     "date": "2026-08-18",
-     "o": 957.1,
-     "h": 978.67,
-     "l": 926.64,
-     "c": 940.76,
-     "v": 37403522
-    },
-    {
-     "date": "2026-08-19",
-     "o": 959.355,
-     "h": 960,
-     "l": 915.18,
-     "c": 937.105,
-     "v": 26972041
-    },
-    {
-     "date": "2026-08-20",
-     "o": 935.01,
-     "h": 977.28,
-     "l": 929.07,
-     "c": 974.33,
-     "v": 25272004
-    },
-    {
-     "date": "2026-08-21",
-     "o": 989.675,
-     "h": 989.96,
-     "l": 958.26,
-     "c": 966.78,
-     "v": 21884778
-    },
-    {
-     "date": "2026-08-24",
-     "o": 934.78,
-     "h": 936.45,
-     "l": 887.605,
-     "c": 910.43,
-     "v": 30117217
-    },
-    {
-     "date": "2026-08-25",
-     "o": 928.975,
-     "h": 946.67,
-     "l": 916.3,
-     "c": 932.97,
-     "v": 19215438
-    },
-    {
-     "date": "2026-08-26",
-     "o": 925.74,
-     "h": 945.7499,
-     "l": 924.6,
-     "c": 938.4,
-     "v": 18771574
-    },
-    {
-     "date": "2026-08-27",
-     "o": 967.01,
-     "h": 968.71,
-     "l": 906.89,
-     "c": 935.39,
-     "v": 28915515
-    },
-    {
-     "date": "2026-08-28",
-     "o": 919.29,
-     "h": 946.7999,
-     "l": 909.09,
-     "c": 932.86,
-     "v": 22947248
-    },
-    {
-     "date": "2026-08-31",
-     "o": 931.39,
-     "h": 959.9699,
-     "l": 930.79,
-     "c": 958.73,
-     "v": 22628740
-    },
-    {
-     "date": "2026-09-01",
-     "o": 941.125,
-     "h": 969.44,
-     "l": 922.39,
-     "c": 933.44,
-     "v": 27826266
-    },
-    {
-     "date": "2026-09-02",
-     "o": 930.825,
-     "h": 958,
-     "l": 927.1569,
-     "c": 956.08,
-     "v": 21491810
-    },
-    {
-     "date": "2026-09-03",
-     "o": 956.91,
-     "h": 959.76,
-     "l": 918.8801,
-     "c": 958.16,
-     "v": 24228729
-    },
-    {
-     "date": "2026-09-04",
-     "o": 971.335,
-     "h": 1017.77,
-     "l": 969,
-     "c": 1016.59,
-     "v": 35329103
-    },
-    {
-     "date": "2026-09-08",
-     "o": 1036.4,
-     "h": 1041.07,
-     "l": 997.62,
-     "c": 1000.26,
-     "v": 26695758
-    },
-    {
-     "date": "2026-09-09",
-     "o": 998.805,
-     "h": 1042.4,
-     "l": 992.29,
-     "c": 1027.77,
-     "v": 23870536
-    },
-    {
-     "date": "2026-09-10",
-     "o": 997,
-     "h": 999,
-     "l": 973.5,
-     "c": 977.41,
-     "v": 26298140
-    },
-    {
-     "date": "2026-09-11",
-     "o": 993.195,
-     "h": 993.99,
-     "l": 967.38,
-     "c": 975.26,
-     "v": 21802500
-    },
-    {
-     "date": "2026-09-14",
-     "o": 906.03,
-     "h": 932.21,
-     "l": 902.6,
-     "c": 924.03,
-     "v": 27229663
-    },
-    {
-     "date": "2026-09-15",
-     "o": 937.5,
-     "h": 944.94,
-     "l": 920.13,
-     "c": 927.6,
-     "v": 20756547
-    },
-    {
-     "date": "2026-09-16",
-     "o": 934.23,
-     "h": 941.2,
-     "l": 917.64,
-     "c": 926.55,
-     "v": 20263322
-    },
-    {
-     "date": "2026-09-17",
-     "o": 954.565,
-     "h": 986.2,
-     "l": 953.5,
-     "c": 977.5,
-     "v": 22148126
-    },
-    {
-     "date": "2026-09-18",
-     "o": 984.715,
-     "h": 1016.44,
-     "l": 977.83,
-     "c": 1015.8,
-     "v": 35862812
-    },
-    {
-     "date": "2026-09-21",
-     "o": 1044.99,
-     "h": 1064.49,
-     "l": 1030.68,
-     "c": 1043.96,
-     "v": 28253409
-    },
-    {
-     "date": "2026-09-22",
-     "o": 1032.85,
-     "h": 1097.25,
-     "l": 1030.015,
-     "c": 1096.16,
-     "v": 29266963
-    },
-    {
-     "date": "2026-09-23",
-     "o": 1100.07,
-     "h": 1105.5,
-     "l": 1064.25,
-     "c": 1071.88,
-     "v": 21634997
-    },
-    {
-     "date": "2026-09-24",
-     "o": 1049.75,
-     "h": 1081.04,
-     "l": 1044,
-     "c": 1080.53,
-     "v": 22122801
-    },
-    {
-     "date": "2026-09-25",
-     "o": 1095.83,
-     "h": 1108.72,
-     "l": 1073,
-     "c": 1082.28,
-     "v": 21006222
-    },
-    {
-     "date": "2026-09-28",
-     "o": 1075.98,
-     "h": 1084.81,
-     "l": 1032,
-     "c": 1053.98,
-     "v": 22296681
-    },
-    {
-     "date": "2026-09-29",
-     "o": 1076.69,
-     "h": 1082.6599,
-     "l": 1057.7,
-     "c": 1065.08,
-     "v": 19778039
-    },
-    {
-     "date": "2026-09-30",
-     "o": 1076.76,
-     "h": 1083.5,
-     "l": 1062.36,
-     "c": 1065.11,
-     "v": 31167274
-    },
-    {
-     "date": "2026-10-01",
-     "o": 1054.08,
-     "h": 1098.9,
-     "l": 1022.9,
-     "c": 1097.39,
-     "v": 45821298
-    },
-    {
-     "date": "2026-10-02",
-     "o": 1107.345,
-     "h": 1108,
-     "l": 1072.01,
-     "c": 1074.89,
-     "v": 27413112
-    },
-    {
-     "date": "2026-10-05",
-     "o": 1069.68,
-     "h": 1074.88,
-     "l": 1055.56,
-     "c": 1063.96,
-     "v": 18330007
-    },
-    {
-     "date": "2026-10-06",
-     "o": 1064.48,
-     "h": 1074.31,
-     "l": 1045.26,
-     "c": 1045.56,
-     "v": 21841968
-    },
-    {
-     "date": "2026-10-07",
-     "o": 1017.37,
-     "h": 1089.22,
-     "l": 1011.42,
-     "c": 1088,
-     "v": 30919909
-    },
-    {
-     "date": "2026-10-08",
-     "o": 1077.5,
-     "h": 1088.4999,
-     "l": 1032.1,
-     "c": 1035.84,
-     "v": 29980998
-    },
-    {
-     "date": "2026-10-09",
-     "o": 1054.17,
-     "h": 1054.17,
-     "l": 1017,
-     "c": 1029,
-     "v": 19980757
-    },
-    {
-     "date": "2026-10-12",
-     "o": 1002.445,
-     "h": 1002.67,
-     "l": 978.5,
-     "c": 989.04,
-     "v": 24069721
-    },
-    {
-     "date": "2026-10-13",
-     "o": 934.07,
-     "h": 953.6,
-     "l": 929.03,
-     "c": 953.19,
-     "v": 29317887
-    },
-    {
-     "date": "2026-10-14",
-     "o": 934.56,
-     "h": 949.42,
-     "l": 913.56,
-     "c": 914.13,
-     "v": 27922824
-    },
-    {
-     "date": "2026-10-15",
-     "o": 871.575,
-     "h": 931.65,
-     "l": 858,
-     "c": 931.24,
-     "v": 39186765
-    },
-    {
-     "date": "2026-10-16",
-     "o": 905.49,
-     "h": 907.5,
-     "l": 875,
-     "c": 878.84,
-     "v": 30597508
-    },
-    {
-     "date": "2026-10-19",
-     "o": 913.545,
-     "h": 926.81,
-     "l": 900.57,
-     "c": 904.9,
-     "v": 25825147
-    },
-    {
-     "date": "2026-10-20",
-     "o": 884.125,
-     "h": 918.89,
-     "l": 881.52,
-     "c": 896.07,
-     "v": 20359385
-    },
-    {
-     "date": "2026-10-21",
-     "o": 923.735,
-     "h": 928.45,
-     "l": 889.45,
-     "c": 913.67,
-     "v": 21085775
-    },
-    {
-     "date": "2026-10-22",
-     "o": 879.66,
-     "h": 908.3,
-     "l": 849.25,
-     "c": 856.49,
-     "v": 32260020
-    },
-    {
-     "date": "2026-10-23",
-     "o": 862.29,
-     "h": 891.89,
-     "l": 858.34,
-     "c": 877.55,
-     "v": 21304949
-    },
-    {
-     "date": "2026-10-26",
-     "o": 889.875,
-     "h": 915.75,
-     "l": 882.77,
-     "c": 903.7,
-     "v": 22905622
-    },
-    {
-     "date": "2026-10-27",
-     "o": 920.99,
-     "h": 935.87,
-     "l": 910.6714,
-     "c": 928.76,
-     "v": 23243047
-    },
-    {
-     "date": "2026-10-28",
-     "o": 961.71,
-     "h": 990,
-     "l": 959.34,
-     "c": 983.23,
-     "v": 30771171
-    },
-    {
-     "date": "2026-10-29",
-     "o": 967.935,
-     "h": 971.01,
-     "l": 927.24,
-     "c": 934.27,
-     "v": 22447993
-    },
-    {
-     "date": "2026-10-30",
-     "o": 883.995,
-     "h": 906.54,
-     "l": 861.585,
-     "c": 884.74,
-     "v": 31116007
-    },
-    {
-     "date": "2026-11-02",
-     "o": 890.535,
-     "h": 892.08,
-     "l": 829.2401,
-     "c": 833.59,
-     "v": 29991504
-    },
-    {
-     "date": "2026-11-03",
-     "o": 859.925,
-     "h": 871.49,
-     "l": 845.25,
-     "c": 855.1,
-     "v": 21338303
-    },
-    {
-     "date": "2026-11-04",
-     "o": 822.995,
-     "h": 853.3399,
-     "l": 782,
-     "c": 795.23,
-     "v": 35994205
-    },
-    {
-     "date": "2026-11-05",
-     "o": 752.69,
-     "h": 761.8105,
-     "l": 650,
-     "c": 656.39,
-     "v": 78049058
-    },
-    {
-     "date": "2026-11-06",
-     "o": 708.345,
-     "h": 724.8,
-     "l": 676.0006,
-     "c": 690,
-     "v": 44971131
-    },
-    {
-     "date": "2026-11-09",
-     "o": 703.18,
-     "h": 744.74,
-     "l": 689.65,
-     "c": 733.15,
-     "v": 32244541
-    },
-    {
-     "date": "2026-11-10",
-     "o": 717.445,
-     "h": 745.64,
-     "l": 699.63,
-     "c": 725.11,
-     "v": 28481261
-    },
-    {
-     "date": "2026-11-11",
-     "o": 777.14,
-     "h": 827.58,
-     "l": 763.05,
-     "c": 811.3,
-     "v": 36783913
-    },
-    {
-     "date": "2026-11-12",
-     "o": 769.31,
-     "h": 799.7,
-     "l": 764.57,
-     "c": 798.44,
-     "v": 27701200
-    },
-    {
-     "date": "2026-11-13",
-     "o": 782.685,
-     "h": 796.18,
-     "l": 750.25,
-     "c": 778.31,
-     "v": 27984578
-    },
-    {
-     "date": "2026-11-16",
-     "o": 734.16,
-     "h": 739.12,
-     "l": 716.38,
-     "c": 719.02,
-     "v": 27195026
-    },
-    {
-     "date": "2026-11-17",
-     "o": 726.195,
-     "h": 726.99,
-     "l": 666.88,
-     "c": 712.42,
-     "v": 33568783
-    },
-    {
-     "date": "2026-11-18",
-     "o": 718.5,
-     "h": 722.96,
-     "l": 687.33,
-     "c": 705.27,
-     "v": 27569183
-    },
-    {
-     "date": "2026-11-19",
-     "o": 740.33,
-     "h": 760.01,
-     "l": 689.279,
-     "c": 690.44,
-     "v": 35464876
-    },
-    {
-     "date": "2026-11-20",
-     "o": 665.46,
-     "h": 669,
-     "l": 585.2526,
-     "c": 594.51,
-     "v": 59541732
-    },
-    {
-     "date": "2026-11-23",
-     "o": 690.72,
-     "h": 720.69,
-     "l": 666.66,
-     "c": 707.7,
-     "v": 50056168
-    },
-    {
-     "date": "2026-11-24",
-     "o": 669.39,
-     "h": 672.07,
-     "l": 622.22,
-     "c": 629.79,
-     "v": 39208437
-    },
-    {
-     "date": "2026-11-25",
-     "o": 574.96,
-     "h": 604.945,
-     "l": 548.13,
-     "c": 601.25,
-     "v": 53069996
-    },
-    {
-     "date": "2026-11-27",
-     "o": 630.125,
-     "h": 654.44,
-     "l": 607.2704,
-     "c": 646.95,
-     "v": 26954590
-    },
-    {
-     "date": "2026-11-30",
-     "o": 674.745,
-     "h": 703.4982,
-     "l": 669.84,
-     "c": 690.46,
-     "v": 41804406
-    },
-    {
-     "date": "2026-12-01",
-     "o": 707.58,
-     "h": 738.3,
-     "l": 686.64,
-     "c": 731.58,
-     "v": 37053110
-    },
-    {
-     "date": "2026-12-02",
-     "o": 713.55,
-     "h": 759.72,
-     "l": 712.925,
-     "c": 719.51,
-     "v": 32982662
-    },
-    {
-     "date": "2026-12-03",
-     "o": 738.47,
-     "h": 774.8,
-     "l": 736.01,
-     "c": 761.1,
-     "v": 35008948
-    },
-    {
-     "date": "2026-12-04",
-     "o": 719.5,
-     "h": 743.43,
-     "l": 705.61,
-     "c": 727.08,
-     "v": 36492771
-    },
-    {
-     "date": "2026-12-07",
-     "o": 682.125,
-     "h": 682.125,
-     "l": 653.88,
-     "c": 678.12,
-     "v": 30786649
-    },
-    {
-     "date": "2026-12-08",
-     "o": 682.305,
-     "h": 688.56,
-     "l": 658.35,
-     "c": 665.15,
-     "v": 25407192
-    },
-    {
-     "date": "2026-12-09",
-     "o": 664.645,
-     "h": 739.76,
-     "l": 664.01,
-     "c": 739.08,
-     "v": 50799286
-    },
-    {
-     "date": "2026-12-10",
-     "o": 725.605,
-     "h": 776.73,
-     "l": 705,
-     "c": 709.77,
-     "v": 46632036
-    },
-    {
-     "date": "2026-12-11",
-     "o": 727.78,
-     "h": 764.42,
-     "l": 719.56,
-     "c": 756.75,
-     "v": 43196662
-    },
-    {
-     "date": "2026-12-14",
-     "o": 765.255,
-     "h": 806.34,
-     "l": 738.27,
-     "c": 739.65,
-     "v": 41877692
-    }
-   ],
-   "NBIS": [
-    {
-     "date": "2026-08-17",
-     "o": 276.78,
-     "h": 280.83,
-     "l": 263.82,
-     "c": 268.85,
-     "v": 19738352
-    },
-    {
-     "date": "2026-08-18",
-     "o": 268.7,
-     "h": 274.8,
-     "l": 244.78,
-     "c": 248.43,
-     "v": 22844796
-    },
-    {
-     "date": "2026-08-19",
-     "o": 232.32,
-     "h": 236.2,
-     "l": 213.75,
-     "c": 223.9,
-     "v": 50458988
-    },
-    {
-     "date": "2026-08-20",
-     "o": 223,
-     "h": 223,
-     "l": 212.04,
-     "c": 220.11,
-     "v": 28487677
-    },
-    {
-     "date": "2026-08-21",
-     "o": 226.36,
-     "h": 230.81,
-     "l": 217.85,
-     "c": 219.13,
-     "v": 20249382
-    },
-    {
-     "date": "2026-08-24",
-     "o": 211.202,
-     "h": 213.75,
-     "l": 201.8906,
-     "c": 210.91,
-     "v": 16895942
-    },
-    {
-     "date": "2026-08-25",
-     "o": 217.96,
-     "h": 223.44,
-     "l": 213.55,
-     "c": 221.97,
-     "v": 13554968
-    },
-    {
-     "date": "2026-08-26",
-     "o": 215.5,
-     "h": 221.47,
-     "l": 213.6001,
-     "c": 213.93,
-     "v": 10569508
-    },
-    {
-     "date": "2026-08-27",
-     "o": 223.37,
-     "h": 228.5,
-     "l": 215.41,
-     "c": 218.48,
-     "v": 16075971
-    },
-    {
-     "date": "2026-08-28",
-     "o": 211.96,
-     "h": 214.28,
-     "l": 205.48,
-     "c": 209.18,
-     "v": 13131975
-    },
-    {
-     "date": "2026-08-31",
-     "o": 205.735,
-     "h": 208.88,
-     "l": 201.5,
-     "c": 206.32,
-     "v": 10564426
-    },
-    {
-     "date": "2026-09-01",
-     "o": 199.91,
-     "h": 202.8075,
-     "l": 194.8,
-     "c": 199.54,
-     "v": 10872376
-    },
-    {
-     "date": "2026-09-02",
-     "o": 195.655,
-     "h": 205.21,
-     "l": 195.15,
-     "c": 204.09,
-     "v": 10826360
-    },
-    {
-     "date": "2026-09-03",
-     "o": 202.88,
-     "h": 211.67,
-     "l": 196.63,
-     "c": 210.63,
-     "v": 10682380
-    },
-    {
-     "date": "2026-09-04",
-     "o": 210.19,
-     "h": 226.58,
-     "l": 209.405,
-     "c": 226.39,
-     "v": 14978076
-    },
-    {
-     "date": "2026-09-08",
-     "o": 234.845,
-     "h": 254.74,
-     "l": 234.325,
-     "c": 243.88,
-     "v": 26713921
-    },
-    {
-     "date": "2026-09-09",
-     "o": 247.905,
-     "h": 250.272,
-     "l": 240.2,
-     "c": 240.35,
-     "v": 11446605
-    },
-    {
-     "date": "2026-09-10",
-     "o": 232,
-     "h": 238.33,
-     "l": 226.03,
-     "c": 228.11,
-     "v": 13066994
-    },
-    {
-     "date": "2026-09-11",
-     "o": 234.8,
-     "h": 234.95,
-     "l": 223.64,
-     "c": 224.55,
-     "v": 11235654
-    },
-    {
-     "date": "2026-09-14",
-     "o": 204.98,
-     "h": 219.32,
-     "l": 203.87,
-     "c": 212.19,
-     "v": 13735807
-    },
-    {
-     "date": "2026-09-15",
-     "o": 211.03,
-     "h": 216.5595,
-     "l": 206.8473,
-     "c": 207.37,
-     "v": 10495573
-    },
-    {
-     "date": "2026-09-16",
-     "o": 212.49,
-     "h": 220.4,
-     "l": 208.4614,
-     "c": 209.37,
-     "v": 13924148
-    },
-    {
-     "date": "2026-09-17",
-     "o": 230.02,
-     "h": 232.85,
-     "l": 209.65,
-     "c": 217.99,
-     "v": 30781232
-    },
-    {
-     "date": "2026-09-18",
-     "o": 217.895,
-     "h": 224.6499,
-     "l": 210.3,
-     "c": 223.54,
-     "v": 21358964
-    },
-    {
-     "date": "2026-09-21",
-     "o": 225.96,
-     "h": 237.96,
-     "l": 221.3,
-     "c": 232.8,
-     "v": 17541680
-    },
-    {
-     "date": "2026-09-22",
-     "o": 233.24,
-     "h": 246.61,
-     "l": 231.66,
-     "c": 236.12,
-     "v": 15397358
-    },
-    {
-     "date": "2026-09-23",
-     "o": 235.16,
-     "h": 236.5686,
-     "l": 226.39,
-     "c": 226.61,
-     "v": 11019658
-    },
-    {
-     "date": "2026-09-24",
-     "o": 231.835,
-     "h": 249.19,
-     "l": 229.5,
-     "c": 243.48,
-     "v": 24345833
-    },
-    {
-     "date": "2026-09-25",
-     "o": 245.6,
-     "h": 246.92,
-     "l": 235.4113,
-     "c": 237.33,
-     "v": 11057230
-    },
-    {
-     "date": "2026-09-28",
-     "o": 235.195,
-     "h": 245.35,
-     "l": 228.38,
-     "c": 231.88,
-     "v": 12770889
-    },
-    {
-     "date": "2026-09-29",
-     "o": 235.18,
-     "h": 246.975,
-     "l": 233.61,
-     "c": 237.355,
-     "v": 13108629
-    },
-    {
-     "date": "2026-09-30",
-     "o": 243.655,
-     "h": 250.48,
-     "l": 235.06,
-     "c": 235.88,
-     "v": 14723887
-    },
-    {
-     "date": "2026-10-01",
-     "o": 236.18,
-     "h": 239.63,
-     "l": 228.4701,
-     "c": 232.28,
-     "v": 12336626
-    },
-    {
-     "date": "2026-10-02",
-     "o": 235.76,
-     "h": 248.34,
-     "l": 235.3417,
-     "c": 242.81,
-     "v": 12282697
-    },
-    {
-     "date": "2026-10-05",
-     "o": 244.1,
-     "h": 244.49,
-     "l": 230.51,
-     "c": 232.57,
-     "v": 15080169
-    },
-    {
-     "date": "2026-10-06",
-     "o": 237.22,
-     "h": 255.1,
-     "l": 237,
-     "c": 249.87,
-     "v": 21431280
-    },
-    {
-     "date": "2026-10-07",
-     "o": 242.33,
-     "h": 243.62,
-     "l": 234.03,
-     "c": 237.15,
-     "v": 18061967
-    },
-    {
-     "date": "2026-10-08",
-     "o": 233.13,
-     "h": 234.155,
-     "l": 217.7301,
-     "c": 219.71,
-     "v": 21986980
-    },
-    {
-     "date": "2026-10-09",
-     "o": 222.3,
-     "h": 225.3,
-     "l": 218.5,
-     "c": 221.07,
-     "v": 9569596
-    },
-    {
-     "date": "2026-10-12",
-     "o": 217.195,
-     "h": 217.195,
-     "l": 206.9,
-     "c": 210.06,
-     "v": 14075080
-    },
-    {
-     "date": "2026-10-13",
-     "o": 200.5,
-     "h": 207.9198,
-     "l": 197.6,
-     "c": 206.86,
-     "v": 17654142
-    },
-    {
-     "date": "2026-10-14",
-     "o": 195,
-     "h": 198.6,
-     "l": 183.11,
-     "c": 186.01,
-     "v": 34064986
-    },
-    {
-     "date": "2026-10-15",
-     "o": 175.48,
-     "h": 189.33,
-     "l": 163.36,
-     "c": 188.41,
-     "v": 47739606
-    },
-    {
-     "date": "2026-10-16",
-     "o": 181.17,
-     "h": 182.7,
-     "l": 163.27,
-     "c": 165.47,
-     "v": 35234854
-    },
-    {
-     "date": "2026-10-19",
-     "o": 176.51,
-     "h": 176.69,
-     "l": 166.585,
-     "c": 170.24,
-     "v": 26894358
-    },
-    {
-     "date": "2026-10-20",
-     "o": 163.995,
-     "h": 174.74,
-     "l": 160.25,
-     "c": 171.45,
-     "v": 22625907
-    },
-    {
-     "date": "2026-10-21",
-     "o": 176.46,
-     "h": 178.85,
-     "l": 164,
-     "c": 171.57,
-     "v": 19702499
-    },
-    {
-     "date": "2026-10-22",
-     "o": 164.75,
-     "h": 167.5,
-     "l": 155.73,
-     "c": 159.17,
-     "v": 26238097
-    },
-    {
-     "date": "2026-10-23",
-     "o": 158.9,
-     "h": 162.99,
-     "l": 155.8578,
-     "c": 158.74,
-     "v": 13505938
-    },
-    {
-     "date": "2026-10-26",
-     "o": 153.96,
-     "h": 165.86,
-     "l": 149.48,
-     "c": 153.27,
-     "v": 30710735
-    },
-    {
-     "date": "2026-10-27",
-     "o": 159,
-     "h": 171.53,
-     "l": 158.3,
-     "c": 170.47,
-     "v": 20605608
-    },
-    {
-     "date": "2026-10-28",
-     "o": 173.49,
-     "h": 182.74,
-     "l": 168.92,
-     "c": 182.34,
-     "v": 25065748
-    },
-    {
-     "date": "2026-10-29",
-     "o": 173.185,
-     "h": 178.33,
-     "l": 168.76,
-     "c": 171.99,
-     "v": 17708901
-    },
-    {
-     "date": "2026-10-30",
-     "o": 157.05,
-     "h": 161.42,
-     "l": 149.96,
-     "c": 154.14,
-     "v": 21681693
-    },
-    {
-     "date": "2026-11-02",
-     "o": 154.56,
-     "h": 155.355,
-     "l": 140.6,
-     "c": 141.39,
-     "v": 20448405
-    },
-    {
-     "date": "2026-11-03",
-     "o": 145.345,
-     "h": 152.6664,
-     "l": 143.71,
-     "c": 151.64,
-     "v": 16203072
-    },
-    {
-     "date": "2026-11-04",
-     "o": 145.81,
-     "h": 152.88,
-     "l": 140.02,
-     "c": 141.52,
-     "v": 23056110
-    },
-    {
-     "date": "2026-11-05",
-     "o": 134.16,
-     "h": 134.8,
-     "l": 113.3,
-     "c": 120.37,
-     "v": 48274452
-    },
-    {
-     "date": "2026-11-06",
-     "o": 130.64,
-     "h": 136.87,
-     "l": 122.62,
-     "c": 129.49,
-     "v": 24626179
-    },
-    {
-     "date": "2026-11-09",
-     "o": 131.37,
-     "h": 143.39,
-     "l": 128.51,
-     "c": 141.45,
-     "v": 19063710
-    },
-    {
-     "date": "2026-11-10",
-     "o": 137.5,
-     "h": 146.26,
-     "l": 130.9,
-     "c": 134,
-     "v": 20769542
-    },
-    {
-     "date": "2026-11-11",
-     "o": 149.72,
-     "h": 160.21,
-     "l": 147.36,
-     "c": 154.69,
-     "v": 41299542
-    },
-    {
-     "date": "2026-11-12",
-     "o": 119.935,
-     "h": 132.69,
-     "l": 118.81,
-     "c": 128.64,
-     "v": 69561334
-    },
-    {
-     "date": "2026-11-13",
-     "o": 123.55,
-     "h": 123.97,
-     "l": 109,
-     "c": 115.88,
-     "v": 48831587
-    },
-    {
-     "date": "2026-11-16",
-     "o": 106.8,
-     "h": 111.55,
-     "l": 104.75,
-     "c": 107.13,
-     "v": 30212358
-    },
-    {
-     "date": "2026-11-17",
-     "o": 108.87,
-     "h": 111.9,
-     "l": 102.25,
-     "c": 106.035,
-     "v": 31839743
-    },
-    {
-     "date": "2026-11-18",
-     "o": 109.83,
-     "h": 110.22,
-     "l": 100.8,
-     "c": 106.96,
-     "v": 26596211
-    },
-    {
-     "date": "2026-11-19",
-     "o": 111.59,
-     "h": 115.18,
-     "l": 96.54,
-     "c": 96.92,
-     "v": 38229808
-    },
-    {
-     "date": "2026-11-20",
-     "o": 93.689,
-     "h": 94.04,
-     "l": 80.67,
-     "c": 81.31,
-     "v": 49831117
-    },
-    {
-     "date": "2026-11-23",
-     "o": 110,
-     "h": 110.05,
-     "l": 95.73,
-     "c": 97.8,
-     "v": 52133803
-    },
-    {
-     "date": "2026-11-24",
-     "o": 94.62,
-     "h": 95.28,
-     "l": 84.3001,
-     "c": 87.31,
-     "v": 28702968
-    },
-    {
-     "date": "2026-11-25",
-     "o": 80.46,
-     "h": 87.2613,
-     "l": 75.6001,
-     "c": 84.99,
-     "v": 40778966
-    },
-    {
-     "date": "2026-11-27",
-     "o": 90.01,
-     "h": 90.01,
-     "l": 83.88,
-     "c": 89.46,
-     "v": 20248976
-    },
-    {
-     "date": "2026-11-30",
-     "o": 89.53,
-     "h": 99.34,
-     "l": 89.08,
-     "c": 95.33,
-     "v": 29809480
-    },
-    {
-     "date": "2026-12-01",
-     "o": 97.97,
-     "h": 107.86,
-     "l": 97.7,
-     "c": 103.64,
-     "v": 29468689
-    },
-    {
-     "date": "2026-12-02",
-     "o": 99.22,
-     "h": 105.3,
-     "l": 98.4303,
-     "c": 102.32,
-     "v": 20754786
-    },
-    {
-     "date": "2026-12-03",
-     "o": 102.875,
-     "h": 116.9299,
-     "l": 102.6,
-     "c": 114.85,
-     "v": 30539709
-    },
-    {
-     "date": "2026-12-04",
-     "o": 106.63,
-     "h": 107.3,
-     "l": 99.5,
-     "c": 101.65,
-     "v": 28467111
-    },
-    {
-     "date": "2026-12-07",
-     "o": 96.3,
-     "h": 98.98,
-     "l": 92.79,
-     "c": 93.71,
-     "v": 20838005
-    },
-    {
-     "date": "2026-12-08",
-     "o": 94.03,
-     "h": 94.0516,
-     "l": 89.42,
-     "c": 92.535,
-     "v": 16860209
-    },
-    {
-     "date": "2026-12-09",
-     "o": 91.94,
-     "h": 100.17,
-     "l": 91.895,
-     "c": 100.11,
-     "v": 22055376
-    },
-    {
-     "date": "2026-12-10",
-     "o": 96.45,
-     "h": 100.21,
-     "l": 89.39,
-     "c": 90.23,
-     "v": 24166814
-    },
-    {
-     "date": "2026-12-11",
-     "o": 91.01,
-     "h": 91.5,
-     "l": 82.78,
-     "c": 84.29,
-     "v": 24968778
-    },
-    {
-     "date": "2026-12-14",
-     "o": 83.68,
-     "h": 89.92,
-     "l": 83.4,
-     "c": 84.4,
-     "v": 20907482
-    }
-   ],
    "ORCL": [
     {
      "date": "2026-08-17",
@@ -8583,6 +7084,680 @@
      "l": 97.44,
      "c": 98.6,
      "v": 69203517
+    }
+   ],
+   "QQQ": [
+    {
+     "date": "2026-08-17",
+     "o": 732.95,
+     "h": 734.58,
+     "l": 729.27,
+     "c": 729.87,
+     "v": 26655637
+    },
+    {
+     "date": "2026-08-18",
+     "o": 720.21,
+     "h": 722.13,
+     "l": 715.92,
+     "c": 717.51,
+     "v": 49176081
+    },
+    {
+     "date": "2026-08-19",
+     "o": 720.39,
+     "h": 721.4999,
+     "l": 712.61,
+     "c": 716.08,
+     "v": 35972592
+    },
+    {
+     "date": "2026-08-20",
+     "o": 712.09,
+     "h": 714.94,
+     "l": 708.52,
+     "c": 710.93,
+     "v": 32806388
+    },
+    {
+     "date": "2026-08-21",
+     "o": 715.23,
+     "h": 715.6738,
+     "l": 709.2,
+     "c": 713.44,
+     "v": 33574292
+    },
+    {
+     "date": "2026-08-24",
+     "o": 709.66,
+     "h": 709.79,
+     "l": 702.7,
+     "c": 706.32,
+     "v": 37735302
+    },
+    {
+     "date": "2026-08-25",
+     "o": 711.22,
+     "h": 714.04,
+     "l": 707.45,
+     "c": 710.72,
+     "v": 24036578
+    },
+    {
+     "date": "2026-08-26",
+     "o": 708.41,
+     "h": 713.02,
+     "l": 707.97,
+     "c": 711.37,
+     "v": 20561804
+    },
+    {
+     "date": "2026-08-27",
+     "o": 716.93,
+     "h": 721.35,
+     "l": 714.525,
+     "c": 721.11,
+     "v": 28886954
+    },
+    {
+     "date": "2026-08-28",
+     "o": 719.74,
+     "h": 724.125,
+     "l": 715.085,
+     "c": 716.43,
+     "v": 34278222
+    },
+    {
+     "date": "2026-08-31",
+     "o": 715.17,
+     "h": 717.58,
+     "l": 713.16,
+     "c": 716.76,
+     "v": 32457615
+    },
+    {
+     "date": "2026-09-01",
+     "o": 707.39,
+     "h": 712.3,
+     "l": 704.66,
+     "c": 707.64,
+     "v": 35420378
+    },
+    {
+     "date": "2026-09-02",
+     "o": 707.1,
+     "h": 709.7988,
+     "l": 705.1,
+     "c": 709.24,
+     "v": 23654570
+    },
+    {
+     "date": "2026-09-03",
+     "o": 710.85,
+     "h": 718.915,
+     "l": 709.69,
+     "c": 717.67,
+     "v": 29605900
+    },
+    {
+     "date": "2026-09-04",
+     "o": 719.345,
+     "h": 721.86,
+     "l": 716.56,
+     "c": 718.96,
+     "v": 33038882
+    },
+    {
+     "date": "2026-09-08",
+     "o": 720.909,
+     "h": 721.886,
+     "l": 715.57,
+     "c": 718.36,
+     "v": 28583472
+    },
+    {
+     "date": "2026-09-09",
+     "o": 716.4,
+     "h": 719.7,
+     "l": 714.02,
+     "c": 716.31,
+     "v": 26965420
+    },
+    {
+     "date": "2026-09-10",
+     "o": 707.55,
+     "h": 712.06,
+     "l": 706.855,
+     "c": 708.69,
+     "v": 31616757
+    },
+    {
+     "date": "2026-09-11",
+     "o": 715.68,
+     "h": 717.63,
+     "l": 713.63,
+     "c": 714.88,
+     "v": 26848141
+    },
+    {
+     "date": "2026-09-14",
+     "o": 703.325,
+     "h": 712.95,
+     "l": 702.74,
+     "c": 709.18,
+     "v": 35452679
+    },
+    {
+     "date": "2026-09-15",
+     "o": 708.8,
+     "h": 709.5299,
+     "l": 703.635,
+     "c": 704.54,
+     "v": 26843591
+    },
+    {
+     "date": "2026-09-16",
+     "o": 708,
+     "h": 711.88,
+     "l": 700,
+     "c": 704.72,
+     "v": 35886983
+    },
+    {
+     "date": "2026-09-17",
+     "o": 715.95,
+     "h": 718.0401,
+     "l": 713.32,
+     "c": 716.92,
+     "v": 37425286
+    },
+    {
+     "date": "2026-09-18",
+     "o": 718.83,
+     "h": 721.73,
+     "l": 715.08,
+     "c": 721.45,
+     "v": 48642104
+    },
+    {
+     "date": "2026-09-21",
+     "o": 727.89,
+     "h": 743.22,
+     "l": 727.81,
+     "c": 741.47,
+     "v": 46930838
+    },
+    {
+     "date": "2026-09-22",
+     "o": 740.98,
+     "h": 748.349,
+     "l": 740.93,
+     "c": 747.46,
+     "v": 40294322
+    },
+    {
+     "date": "2026-09-23",
+     "o": 746.97,
+     "h": 747.13,
+     "l": 738.191,
+     "c": 741.21,
+     "v": 33360547
+    },
+    {
+     "date": "2026-09-24",
+     "o": 735.289,
+     "h": 742.66,
+     "l": 734.62,
+     "c": 741.1,
+     "v": 29158735
+    },
+    {
+     "date": "2026-09-25",
+     "o": 742.83,
+     "h": 745.915,
+     "l": 739.64,
+     "c": 744.5,
+     "v": 30450996
+    },
+    {
+     "date": "2026-09-28",
+     "o": 740.455,
+     "h": 741.42,
+     "l": 731.63,
+     "c": 736.53,
+     "v": 41973456
+    },
+    {
+     "date": "2026-09-29",
+     "o": 740.145,
+     "h": 740.5799,
+     "l": 735.34,
+     "c": 737.93,
+     "v": 27212834
+    },
+    {
+     "date": "2026-09-30",
+     "o": 740.19,
+     "h": 745.1,
+     "l": 739.46,
+     "c": 739.77,
+     "v": 29986429
+    },
+    {
+     "date": "2026-10-01",
+     "o": 742.51,
+     "h": 744.67,
+     "l": 736.25,
+     "c": 742.03,
+     "v": 35902346
+    },
+    {
+     "date": "2026-10-02",
+     "o": 751.31,
+     "h": 754.54,
+     "l": 747.53,
+     "c": 749.58,
+     "v": 34674097
+    },
+    {
+     "date": "2026-10-05",
+     "o": 749.35,
+     "h": 756.92,
+     "l": 749.08,
+     "c": 756.2,
+     "v": 25804501
+    },
+    {
+     "date": "2026-10-06",
+     "o": 760.515,
+     "h": 762.86,
+     "l": 759.1,
+     "c": 759.66,
+     "v": 26682723
+    },
+    {
+     "date": "2026-10-07",
+     "o": 753.79,
+     "h": 758.3,
+     "l": 751.75,
+     "c": 757.73,
+     "v": 25633115
+    },
+    {
+     "date": "2026-10-08",
+     "o": 753.97,
+     "h": 757.18,
+     "l": 743.23,
+     "c": 747.58,
+     "v": 49867936
+    },
+    {
+     "date": "2026-10-09",
+     "o": 752.55,
+     "h": 752.87,
+     "l": 748.365,
+     "c": 751.27,
+     "v": 21333931
+    },
+    {
+     "date": "2026-10-12",
+     "o": 749.689,
+     "h": 749.79,
+     "l": 744.845,
+     "c": 746.04,
+     "v": 25346691
+    },
+    {
+     "date": "2026-10-13",
+     "o": 739.515,
+     "h": 744.2,
+     "l": 738.83,
+     "c": 743.57,
+     "v": 28903720
+    },
+    {
+     "date": "2026-10-14",
+     "o": 737.98,
+     "h": 740.53,
+     "l": 726.39,
+     "c": 728.95,
+     "v": 52566571
+    },
+    {
+     "date": "2026-10-15",
+     "o": 718.55,
+     "h": 729.43,
+     "l": 715.435,
+     "c": 728,
+     "v": 50173816
+    },
+    {
+     "date": "2026-10-16",
+     "o": 725.52,
+     "h": 725.96,
+     "l": 707.23,
+     "c": 709.8,
+     "v": 67136528
+    },
+    {
+     "date": "2026-10-19",
+     "o": 719.61,
+     "h": 724.55,
+     "l": 716.57,
+     "c": 718.36,
+     "v": 37415204
+    },
+    {
+     "date": "2026-10-20",
+     "o": 715.25,
+     "h": 722.7465,
+     "l": 710.39,
+     "c": 717.63,
+     "v": 30713336
+    },
+    {
+     "date": "2026-10-21",
+     "o": 722.22,
+     "h": 727.95,
+     "l": 719.71,
+     "c": 725.2,
+     "v": 32671301
+    },
+    {
+     "date": "2026-10-22",
+     "o": 713.61,
+     "h": 715.43,
+     "l": 701.9,
+     "c": 704.47,
+     "v": 64767430
+    },
+    {
+     "date": "2026-10-23",
+     "o": 702.199,
+     "h": 709.3,
+     "l": 701.16,
+     "c": 704.4,
+     "v": 30426967
+    },
+    {
+     "date": "2026-10-26",
+     "o": 707.06,
+     "h": 715.25,
+     "l": 705.58,
+     "c": 712.2,
+     "v": 33336496
+    },
+    {
+     "date": "2026-10-27",
+     "o": 715.12,
+     "h": 722.87,
+     "l": 713.59,
+     "c": 721.25,
+     "v": 31133794
+    },
+    {
+     "date": "2026-10-28",
+     "o": 724.12,
+     "h": 726.14,
+     "l": 720.3,
+     "c": 725.61,
+     "v": 30698847
+    },
+    {
+     "date": "2026-10-29",
+     "o": 716.54,
+     "h": 718.07,
+     "l": 711.62,
+     "c": 715.34,
+     "v": 38446215
+    },
+    {
+     "date": "2026-10-30",
+     "o": 697.21,
+     "h": 698.63,
+     "l": 683.45,
+     "c": 690.49,
+     "v": 85886725
+    },
+    {
+     "date": "2026-11-02",
+     "o": 695.315,
+     "h": 699.43,
+     "l": 680.33,
+     "c": 681.09,
+     "v": 54996730
+    },
+    {
+     "date": "2026-11-03",
+     "o": 684.39,
+     "h": 688.69,
+     "l": 683.18,
+     "c": 685.28,
+     "v": 37726975
+    },
+    {
+     "date": "2026-11-04",
+     "o": 688.43,
+     "h": 701.45,
+     "l": 687.87,
+     "c": 691.95,
+     "v": 62569022
+    },
+    {
+     "date": "2026-11-05",
+     "o": 683.12,
+     "h": 683.65,
+     "l": 647.05,
+     "c": 647.05,
+     "v": 131630132
+    },
+    {
+     "date": "2026-11-06",
+     "o": 658.35,
+     "h": 664.52,
+     "l": 653.99,
+     "c": 656.1,
+     "v": 70917091
+    },
+    {
+     "date": "2026-11-09",
+     "o": 662.64,
+     "h": 682.48,
+     "l": 662.02,
+     "c": 679.35,
+     "v": 55140977
+    },
+    {
+     "date": "2026-11-10",
+     "o": 672.54,
+     "h": 680.9499,
+     "l": 667.0501,
+     "c": 674.76,
+     "v": 39046791
+    },
+    {
+     "date": "2026-11-11",
+     "o": 687.28,
+     "h": 695.57,
+     "l": 683.5617,
+     "c": 690.38,
+     "v": 45065589
+    },
+    {
+     "date": "2026-11-12",
+     "o": 680.315,
+     "h": 694.5599,
+     "l": 679.83,
+     "c": 688.17,
+     "v": 37411330
+    },
+    {
+     "date": "2026-11-13",
+     "o": 688.54,
+     "h": 688.75,
+     "l": 671.681,
+     "c": 679.89,
+     "v": 42304006
+    },
+    {
+     "date": "2026-11-16",
+     "o": 671.04,
+     "h": 672.15,
+     "l": 660.48,
+     "c": 661.75,
+     "v": 43811344
+    },
+    {
+     "date": "2026-11-17",
+     "o": 663.05,
+     "h": 663.36,
+     "l": 646.64,
+     "c": 656.95,
+     "v": 55896224
+    },
+    {
+     "date": "2026-11-18",
+     "o": 661.03,
+     "h": 662.7987,
+     "l": 653.05,
+     "c": 659.51,
+     "v": 45335044
+    },
+    {
+     "date": "2026-11-19",
+     "o": 671.09,
+     "h": 676.49,
+     "l": 644.34,
+     "c": 645.04,
+     "v": 71662659
+    },
+    {
+     "date": "2026-11-20",
+     "o": 638.84,
+     "h": 643.28,
+     "l": 606.2293,
+     "c": 608.45,
+     "v": 134997667
+    },
+    {
+     "date": "2026-11-23",
+     "o": 655.98,
+     "h": 657.53,
+     "l": 641.9501,
+     "c": 651.03,
+     "v": 85567563
+    },
+    {
+     "date": "2026-11-24",
+     "o": 640.04,
+     "h": 648,
+     "l": 631.15,
+     "c": 638.1,
+     "v": 57875441
+    },
+    {
+     "date": "2026-11-25",
+     "o": 617.1,
+     "h": 634.89,
+     "l": 607.74,
+     "c": 633.93,
+     "v": 82215618
+    },
+    {
+     "date": "2026-11-27",
+     "o": 645.72,
+     "h": 651.34,
+     "l": 636.72,
+     "c": 650.99,
+     "v": 35693531
+    },
+    {
+     "date": "2026-11-30",
+     "o": 655.79,
+     "h": 661.76,
+     "l": 653.39,
+     "c": 658.15,
+     "v": 50622288
+    },
+    {
+     "date": "2026-12-01",
+     "o": 661.38,
+     "h": 671.01,
+     "l": 659.5,
+     "c": 670.01,
+     "v": 50204432
+    },
+    {
+     "date": "2026-12-02",
+     "o": 665.46,
+     "h": 669.61,
+     "l": 662.01,
+     "c": 666.26,
+     "v": 37827499
+    },
+    {
+     "date": "2026-12-03",
+     "o": 663.53,
+     "h": 675.47,
+     "l": 663.42,
+     "c": 672.16,
+     "v": 39856702
+    },
+    {
+     "date": "2026-12-04",
+     "o": 660.76,
+     "h": 663.93,
+     "l": 652.0605,
+     "c": 654.41,
+     "v": 53560279
+    },
+    {
+     "date": "2026-12-07",
+     "o": 646.74,
+     "h": 648.66,
+     "l": 641.28,
+     "c": 644.16,
+     "v": 39415364
+    },
+    {
+     "date": "2026-12-08",
+     "o": 646.23,
+     "h": 652.18,
+     "l": 643.97,
+     "c": 649.73,
+     "v": 33394613
+    },
+    {
+     "date": "2026-12-09",
+     "o": 646.68,
+     "h": 655.39,
+     "l": 641.4,
+     "c": 653.69,
+     "v": 45757182
+    },
+    {
+     "date": "2026-12-10",
+     "o": 646.71,
+     "h": 657.43,
+     "l": 631.66,
+     "c": 632.6,
+     "v": 58216828
+    },
+    {
+     "date": "2026-12-11",
+     "o": 633.645,
+     "h": 645.28,
+     "l": 631.675,
+     "c": 640.57,
+     "v": 54669754
+    },
+    {
+     "date": "2026-12-14",
+     "o": 641.58,
+     "h": 650.16,
+     "l": 631.74,
+     "c": 631.8,
+     "v": 39163965
     }
    ],
    "SNDK": [
@@ -9258,33 +8433,159 @@
      "c": 86.2,
      "v": 101566130
     }
+   ],
+   "ANT": [
+    {
+     "date": "2026-11-19",
+     "o": 111.5,
+     "h": 115.1,
+     "l": 92.72,
+     "c": 97.17,
+     "v": 857426043
+    },
+    {
+     "date": "2026-11-20",
+     "o": 89.86,
+     "h": 92.56,
+     "l": 83.05,
+     "c": 88.91,
+     "v": 400567523
+    },
+    {
+     "date": "2026-11-23",
+     "o": 93.645,
+     "h": 94.24,
+     "l": 84.61,
+     "c": 87.64,
+     "v": 254169481
+    },
+    {
+     "date": "2026-11-24",
+     "o": 83.4,
+     "h": 83.49,
+     "l": 75.61,
+     "c": 81.905,
+     "v": 313102433
+    },
+    {
+     "date": "2026-11-25",
+     "o": 77.93,
+     "h": 85.92,
+     "l": 73.85,
+     "c": 82.79,
+     "v": 293787016
+    },
+    {
+     "date": "2026-11-27",
+     "o": 84.99,
+     "h": 93.39,
+     "l": 84.51,
+     "c": 91.88,
+     "v": 143780672
+    },
+    {
+     "date": "2026-11-30",
+     "o": 96.62,
+     "h": 109,
+     "l": 95.66,
+     "c": 106.45,
+     "v": 378716575
+    },
+    {
+     "date": "2026-12-01",
+     "o": 104.89,
+     "h": 113.163,
+     "l": 101.4,
+     "c": 110.76,
+     "v": 180880748
+    },
+    {
+     "date": "2026-12-02",
+     "o": 106.9,
+     "h": 114.77,
+     "l": 106.3106,
+     "c": 111.78,
+     "v": 131205849
+    },
+    {
+     "date": "2026-12-03",
+     "o": 116.835,
+     "h": 123.2,
+     "l": 115.5,
+     "c": 121.04,
+     "v": 178757620
+    },
+    {
+     "date": "2026-12-04",
+     "o": 120.52,
+     "h": 128.27,
+     "l": 111.52,
+     "c": 126,
+     "v": 189586384
+    },
+    {
+     "date": "2026-12-07",
+     "o": 118.8,
+     "h": 120.15,
+     "l": 113.73,
+     "c": 115.68,
+     "v": 110851677
+    },
+    {
+     "date": "2026-12-08",
+     "o": 114.595,
+     "h": 120.24,
+     "l": 110.48,
+     "c": 116.8,
+     "v": 98654312
+    },
+    {
+     "date": "2026-12-09",
+     "o": 115.855,
+     "h": 121.55,
+     "l": 114.36,
+     "c": 118.47,
+     "v": 74803693
+    },
+    {
+     "date": "2026-12-10",
+     "o": 120.18,
+     "h": 124.29,
+     "l": 115.05,
+     "c": 116.2,
+     "v": 83855557
+    },
+    {
+     "date": "2026-12-11",
+     "o": 117.55,
+     "h": 124,
+     "l": 114.55,
+     "c": 121.64,
+     "v": 137655154
+    },
+    {
+     "date": "2026-12-14",
+     "o": 117.55,
+     "h": 131.18,
+     "l": 117.25,
+     "c": 123.21,
+     "v": 153057044
+    }
    ]
   },
   "errors": {},
   "stats": {
-   "SPY": {
+   "CRCL": {
     "last_date": "2026-12-14",
-    "prior_h": 711.64,
-    "prior_l": 697.33,
-    "prior_c": 697.43,
-    "atr14_wilder": 13.0508,
-    "sma20": 722.446,
-    "sma50": 747.4748,
-    "high20": 749.82,
-    "low20": 686.75,
-    "avg_vol20": 60943637
-   },
-   "CRWV": {
-    "last_date": "2026-12-14",
-    "prior_h": 44.71,
-    "prior_l": 39.52,
-    "prior_c": 39.55,
-    "atr14_wilder": 5.2747,
-    "sma20": 46.2302,
-    "sma50": 56.2108,
-    "high20": 56.93,
-    "low20": 37.4,
-    "avg_vol20": 58478028
+    "prior_h": 45.75,
+    "prior_l": 43.1,
+    "prior_c": 43.35,
+    "atr14_wilder": 4.009,
+    "sma20": 48.7125,
+    "sma50": 66.327,
+    "high20": 59.8,
+    "low20": 43.1,
+    "avg_vol20": 10949124
    },
    "MSTR": {
     "last_date": "2026-12-14",
@@ -9298,17 +8599,29 @@
     "low20": 59,
     "avg_vol20": 34730737
    },
-   "QQQ": {
+   "MU": {
     "last_date": "2026-12-14",
-    "prior_h": 650.16,
-    "prior_l": 631.74,
-    "prior_c": 631.8,
-    "atr14_wilder": 17.6701,
-    "sma20": 648.9645,
-    "sma50": 686.3412,
-    "high20": 676.49,
-    "low20": 606.2293,
-    "avg_vol20": 55787200
+    "prior_h": 806.34,
+    "prior_l": 738.27,
+    "prior_c": 739.65,
+    "atr14_wilder": 62.9073,
+    "sma20": 696.28,
+    "sma50": 812.288,
+    "high20": 806.34,
+    "low20": 548.13,
+    "avg_vol20": 38733510
+   },
+   "SPY": {
+    "last_date": "2026-12-14",
+    "prior_h": 711.64,
+    "prior_l": 697.33,
+    "prior_c": 697.43,
+    "atr14_wilder": 13.0508,
+    "sma20": 722.446,
+    "sma50": 747.4748,
+    "high20": 749.82,
+    "low20": 686.75,
+    "avg_vol20": 60943637
    },
    "SQQQ": {
     "last_date": "2026-12-14",
@@ -9334,30 +8647,6 @@
     "low20": 39.59,
     "avg_vol20": 118505545
    },
-   "MU": {
-    "last_date": "2026-12-14",
-    "prior_h": 806.34,
-    "prior_l": 738.27,
-    "prior_c": 739.65,
-    "atr14_wilder": 62.9073,
-    "sma20": 696.28,
-    "sma50": 812.288,
-    "high20": 806.34,
-    "low20": 548.13,
-    "avg_vol20": 38733510
-   },
-   "NBIS": {
-    "last_date": "2026-12-14",
-    "prior_h": 89.92,
-    "prior_l": 83.4,
-    "prior_c": 84.4,
-    "atr14_wilder": 12.4292,
-    "sma20": 96.049,
-    "sma50": 141.2122,
-    "high20": 116.9299,
-    "low20": 75.6001,
-    "avg_vol20": 29370519
-   },
    "ORCL": {
     "last_date": "2026-12-14",
     "prior_h": 103.5,
@@ -9369,6 +8658,18 @@
     "high20": 123.14,
     "low20": 92.27,
     "avg_vol20": 32894775
+   },
+   "QQQ": {
+    "last_date": "2026-12-14",
+    "prior_h": 650.16,
+    "prior_l": 631.74,
+    "prior_c": 631.8,
+    "atr14_wilder": 17.6701,
+    "sma20": 648.9645,
+    "sma50": 686.3412,
+    "high20": 676.49,
+    "low20": 606.2293,
+    "avg_vol20": 55787200
    },
    "SNDK": {
     "last_date": "2026-12-14",
