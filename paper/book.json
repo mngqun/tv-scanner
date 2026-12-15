@@ -618,11 +618,11 @@
     "id": "3c64e4be-5d3b-4008-8025-e99e0dee4e52",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 11.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 11.0,
+    "avg": 425.325455,
+    "filled_at": "2026-12-15T17:00:43.985161977Z",
     "stop_price": null,
     "limit_price": "425.34",
     "tif": "day"
@@ -631,7 +631,7 @@
     "id": "cb261599-14a7-48c4-bd49-5b6eda3cfc13",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -642,8 +642,10 @@
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 11.0
+  "exit_filled": 11.0,
+  "remaining": 0.0,
+  "t1_reached": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-15-AMD",
