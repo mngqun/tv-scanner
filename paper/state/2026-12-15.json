@@ -15,7 +15,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -29,7 +30,11 @@
   "[B] placed orb_short short MSFT x11 stop_limit stop 434.07 tgt 425.34 -> 200 ",
   "[B] placed orb_short short AMD x12 stop_limit stop 414.84 tgt 391.36 -> 200 ",
   "[B] placed orb_short short SNDK x37 stop_limit stop 87.26 tgt 79.35 -> 200 ",
-  "[B] placed orb_short short AMZN x19 stop_limit stop 257.59 tgt 251.68 -> 200 "
+  "[B] placed orb_short short AMZN x19 stop_limit stop 257.59 tgt 251.68 -> 200 ",
+  "[B] cancel unfilled entry orb-B-2026-12-15-CVX (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-15-PM (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-15-CEG (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-15-SPCX (filled 0.0)"
  ],
  "rulec": {
   "at": "09:37",
