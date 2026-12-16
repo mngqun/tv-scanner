@@ -36,7 +36,8 @@
   "15:09",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -62,7 +63,9 @@
   "[B] cancel unfilled entry orb-B-2026-12-16-GEV (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-16-DELL (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-16-CRWV (filled 0.0)",
-  "[B] cancel unfilled entry scan-B-2026-12-16-ORCL (filled 0.0)"
+  "[B] cancel unfilled entry scan-B-2026-12-16-ORCL (filled 0.0)",
+  "[B] close rulec-B-2026-12-16-FLEX 9 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] close rulec-B-2026-12-16-STX 1 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "placed": [
   {
@@ -990,5 +993,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2
 }

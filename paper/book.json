@@ -48,7 +48,7 @@
     "id": "2436bee9-7abd-4e4a-9c3f-9ca144473cbd",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 9.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -58,9 +58,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "fbe2cd13-e407-4669-95ee-089530605bb8",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 9.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 9.0
+  "remaining": 9.0,
+  "exit_order_ids": [
+   "fbe2cd13-e407-4669-95ee-089530605bb8"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-16 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 9,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "rulec-B-2026-12-16-STX",
@@ -111,7 +138,7 @@
     "id": "1f764cf4-50bd-4263-b44d-f8f10013bef7",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 1.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -121,9 +148,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "747c236c-7166-481e-9070-d612106d16c9",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 1.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 1.0
+  "remaining": 1.0,
+  "exit_order_ids": [
+   "747c236c-7166-481e-9070-d612106d16c9"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-16 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 1,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-16-AAPL",
