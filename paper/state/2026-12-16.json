@@ -16,7 +16,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -36,7 +37,13 @@
   "[B] placed orb_short short TSLA x13 stop_limit stop 367.35 tgt 352.48 -> 200 ",
   "[B] placed orb_short short AVGO x13 stop_limit stop 362.54 tgt 348.63 -> 200 ",
   "[B] placed orb_short short MSFT x11 stop_limit stop 423.0 tgt 413.37 -> 200 ",
-  "orbs-B-2026-12-16-ORCL: opposite side already open in ORCL on B; not placed"
+  "orbs-B-2026-12-16-ORCL: opposite side already open in ORCL on B; not placed",
+  "[B] cancel unfilled entry orb-B-2026-12-16-PANW (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-16-PLTR (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-16-GEV (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-16-DELL (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-16-CRWV (filled 0.0)",
+  "[B] cancel unfilled entry scan-B-2026-12-16-ORCL (filled 0.0)"
  ],
  "placed": [
   {
