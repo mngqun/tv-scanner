@@ -764,7 +764,7 @@
     "id": "4f866919-b99b-440a-aa56-b39d2fe9d92f",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -777,19 +777,20 @@
     "id": "a7e40089-1f06-4a74-bff9-f300ac7bd375",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "filled",
     "qty": 12.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 12.0,
+    "avg": 186.1075,
+    "filled_at": "2026-12-16T16:09:13.382568919Z",
     "stop_price": "186.17",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 12.0
+  "exit_filled": 12.0,
+  "remaining": 0.0,
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-16-ORCL",
@@ -921,11 +922,11 @@
     "id": "d796d668-2a24-4915-8633-9cc8ea846f9c",
     "type": "limit",
     "side": "buy",
-    "status": "partially_filled",
+    "status": "filled",
     "qty": 41.0,
-    "filled_qty": 39.0,
-    "avg": 118.579231,
-    "filled_at": "2026-12-16T16:06:15.4064941Z",
+    "filled_qty": 41.0,
+    "avg": 118.578781,
+    "filled_at": "2026-12-16T16:10:37.178834819Z",
     "stop_price": null,
     "limit_price": "118.59",
     "tif": "day"
@@ -945,9 +946,10 @@
    }
   ],
   "exits": [],
-  "exit_filled": 39.0,
-  "remaining": 2.0,
-  "t1_reached": true
+  "exit_filled": 41.0,
+  "remaining": 0.0,
+  "t1_reached": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-16-SPCX",
