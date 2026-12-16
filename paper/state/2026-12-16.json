@@ -10,7 +10,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -203,6 +204,74 @@
   "placed": [
    "FLEX",
    "STX"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 622,
+   "fetched": 622,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 621,
+   "hits": 130
+  },
+  "hits": 130,
+  "picks": [
+   {
+    "symbol": "NVDA",
+    "setups": [
+     "oversold"
+    ],
+    "level": 123.57,
+    "prev_close": 119.22000122070312,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SPCX",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 150.38,
+    "prev_close": 149.25,
+    "sector": "Communications"
+   },
+   {
+    "symbol": "MSFT",
+    "setups": [
+     "oversold"
+    ],
+    "level": 436.3,
+    "prev_close": 422.2799987792969,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "ORCL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 110.29,
+    "prev_close": 108.31999969482422,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 121.05,
+    "prev_close": 118.44000244140625,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SHOP",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 172.05,
+    "prev_close": 168.52000427246094,
+    "sector": "Commercial Services"
+   }
   ]
  }
 }
