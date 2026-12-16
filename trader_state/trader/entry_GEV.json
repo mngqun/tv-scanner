@@ -3,20 +3,20 @@
   "symbol": "GEV",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-03",
+  "date": "2026-12-16",
   "status": "triggered",
   "time": "10:10 AM",
   "bar_start": "10:05",
   "bar_index": 7,
-  "price": 849.0,
-  "level": 848.67,
+  "price": 758.49,
+  "level": 756.23,
   "interval": "5m",
   "opening_range": {
-    "high": 848.67,
-    "low": 830.03,
+    "high": 756.23,
+    "low": 737.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T15:23:54Z",
+  "checked_at": "2026-12-16T15:23:47Z",
   "reason": "the 10:05 bar closed above the range high"
 }

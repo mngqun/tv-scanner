@@ -3,20 +3,20 @@
   "symbol": "SPCX",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-15",
-  "status": "triggered",
-  "time": "9:45 AM",
-  "bar_start": "09:40",
-  "bar_index": 2,
-  "price": 149.4,
-  "level": 148.83,
+  "date": "2026-12-16",
+  "status": "waiting",
+  "time": null,
+  "bar_start": null,
+  "bar_index": null,
+  "price": null,
+  "level": 150.38,
   "interval": "5m",
   "opening_range": {
-    "high": 149.44,
-    "low": 145.81,
+    "high": 151.0,
+    "low": 148.77,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T15:22:51Z",
-  "reason": "the 9:40 bar closed above the level"
+  "checked_at": "2026-12-16T15:23:51Z",
+  "reason": "last close $149.49 (10:15 bar), $0.89 under the level $150.38 (-0.60%)"
 }

@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-02T15:24:10Z",
+  "created_at": "2026-12-16T15:23:51Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (BE orb 2026-12-02)",
+  "source": "trader/plan.json (BE orb 2026-12-16)",
   "orders": [
     {
       "symbol": "BE",
       "side": "buy",
-      "qty": "20",
+      "qty": "12",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "222.97",
+      "limit_price": "190.30",
       "order_class": "bracket",
-      "take_profit_limit_price": "232.73",
-      "stop_loss_stop_price": "218.09",
-      "why": "opening-range breakout on BE: 20 shares, bound by your $100 max loss per trade (20 x 4.88 = $97.60 at the stop)",
+      "take_profit_limit_price": "198.56",
+      "stop_loss_stop_price": "186.17",
+      "why": "opening-range breakout on BE: 12 shares, bound by your $50 max loss per trade (12 x 4.13 = $49.56 at the stop)",
       "plan": {
-        "entry": 222.97,
-        "stop": 218.09,
-        "target": 232.73,
-        "risk_per_share": 4.88,
-        "max_loss": 97.6,
+        "entry": 190.3,
+        "stop": 186.17,
+        "target": 198.56,
+        "risk_per_share": 4.13,
+        "max_loss": 49.56,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "10:10 AM",
         "flat_by": "15:40"
       }
     }
