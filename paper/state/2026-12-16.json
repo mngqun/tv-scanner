@@ -8,8 +8,200 @@
   "04:19",
   "04:28",
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short FLEX x9 market stop 91.7 tgt None -> 200 ",
+  "[B] placed rulec short STX x1 market stop 633.04 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-16-FLEX",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "FLEX",
+   "side": "short",
+   "qty": 9,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  },
+  {
+   "id": "rulec-B-2026-12-16-STX",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "STX",
+   "side": "short",
+   "qty": 1,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "STM",
+    "open": 43.27,
+    "prev_close": 39.959999084472656,
+    "atr": 1.8957,
+    "gap_pct": 8.28,
+    "gap_atr": 1.746,
+    "sector": "Electronic Technology",
+    "skip": "not shortable"
+   },
+   {
+    "symbol": "FLEX",
+    "open": 81.69,
+    "prev_close": 74.68000030517578,
+    "atr": 5.0057,
+    "gap_pct": 9.39,
+    "gap_atr": 1.4,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "STX",
+    "open": 554.505,
+    "prev_close": 510.69000244140625,
+    "atr": 39.2693,
+    "gap_pct": 8.58,
+    "gap_atr": 1.116,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "ARM",
+    "open": 168.98,
+    "prev_close": 156.44000244140625,
+    "atr": 11.5609,
+    "gap_pct": 8.02,
+    "gap_atr": 1.085,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "KLAC",
+    "open": 141.25,
+    "prev_close": 132.7100067138672,
+    "atr": 8.2836,
+    "gap_pct": 6.44,
+    "gap_atr": 1.031,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SMTC",
+    "open": 115.34,
+    "prev_close": 107.16000366210938,
+    "atr": 8.0964,
+    "gap_pct": 7.63,
+    "gap_atr": 1.01,
+    "sector": "Electronic Technology"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "JBL",
+    "why": "earnings (Nasdaq calendar)"
+   },
+   {
+    "symbol": "ALKS",
+    "why": "gap 14.25% / 3.75 ATR"
+   },
+   {
+    "symbol": "ALAB",
+    "why": "gap 8.47% / 0.87 ATR"
+   },
+   {
+    "symbol": "CBRS",
+    "why": "gap 8.47% / 0.81 ATR"
+   },
+   {
+    "symbol": "CLS",
+    "why": "gap 7.66% / 0.97 ATR"
+   },
+   {
+    "symbol": "TSEM",
+    "why": "gap 7.40% / 0.92 ATR"
+   },
+   {
+    "symbol": "AMD",
+    "why": "gap 6.95% / 0.97 ATR"
+   },
+   {
+    "symbol": "SITM",
+    "why": "gap 6.97% / 0.87 ATR"
+   },
+   {
+    "symbol": "CRDO",
+    "why": "gap 6.60% / 0.62 ATR"
+   },
+   {
+    "symbol": "TER",
+    "why": "gap 6.61% / 0.91 ATR"
+   },
+   {
+    "symbol": "CRWV",
+    "why": "gap 5.94% / 0.56 ATR"
+   },
+   {
+    "symbol": "MU",
+    "why": "gap 7.00% / 0.90 ATR"
+   },
+   {
+    "symbol": "ASX",
+    "why": "gap 6.44% / 0.95 ATR"
+   },
+   {
+    "symbol": "WDC",
+    "why": "gap 5.70% / 0.80 ATR"
+   },
+   {
+    "symbol": "SKHY",
+    "why": "gap 5.81% / 0.81 ATR"
+   },
+   {
+    "symbol": "MRVL",
+    "why": "gap 5.67% / 0.81 ATR"
+   },
+   {
+    "symbol": "SNDK",
+    "why": "gap 5.68% / 0.49 ATR"
+   },
+   {
+    "symbol": "MTSI",
+    "why": "gap 5.83% / 0.85 ATR"
+   },
+   {
+    "symbol": "LRCX",
+    "why": "gap 5.65% / 0.78 ATR"
+   },
+   {
+    "symbol": "BE",
+    "why": "gap 4.96% / 0.51 ATR"
+   },
+   {
+    "symbol": "INTC",
+    "why": "gap 5.90% / 0.85 ATR"
+   },
+   {
+    "symbol": "AMAT",
+    "why": "gap 5.47% / 0.82 ATR"
+   },
+   {
+    "symbol": "ENTG",
+    "why": "gap 6.06% / 0.75 ATR"
+   },
+   {
+    "symbol": "LITE",
+    "why": "gap 5.24% / 0.73 ATR"
+   }
+  ],
+  "placed": [
+   "FLEX",
+   "STX"
+  ]
+ }
 }
