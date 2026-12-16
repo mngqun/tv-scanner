@@ -1230,7 +1230,7 @@
     "id": "13963c49-4636-4fca-8a9c-fa783b087fc9",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -1243,18 +1243,19 @@
     "id": "bbdc6e46-e5a6-4511-870a-273e5a74b7a5",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "filled",
     "qty": 11.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 11.0,
+    "avg": 423.094545,
+    "filled_at": "2026-12-16T16:40:06.692656913Z",
     "stop_price": "423",
     "limit_price": null,
     "tif": "day"
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 11.0
+  "exit_filled": 11.0,
+  "remaining": 0.0,
+  "closed": true
  }
 ]
