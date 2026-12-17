@@ -5,7 +5,8 @@
   "09:07",
   "09:22",
   "09:37",
-  "09:52"
+  "09:52",
+  "10:07"
  ],
  "queue_done": [],
  "log": [
@@ -187,6 +188,75 @@
   "placed": [
    "SSNC",
    "NVDA"
+  ]
+ },
+ "scan": {
+  "at": "10:07",
+  "counts": {
+   "requested": 634,
+   "fetched": 634,
+   "illiquid": 0,
+   "short": 1,
+   "scanned": 633,
+   "hits": 208
+  },
+  "hits": 208,
+  "picks": [
+   {
+    "symbol": "NVDA",
+    "setups": [
+     "oversold_bounce"
+    ],
+    "level": 124.44,
+    "prev_close": 123.27999877929688,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "AVGO",
+    "setups": [
+     "breakout_20d"
+    ],
+    "level": 368.52,
+    "prev_close": 360.67999267578125,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "AMD",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 460.44,
+    "prev_close": 454.45001220703125,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "MSFT",
+    "setups": [
+     "oversold",
+     "oversold_bounce"
+    ],
+    "level": 426.3,
+    "prev_close": 422.2900085449219,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "SNDK",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "level": 92.57,
+    "prev_close": 92.01000213623047,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "CSCO",
+    "setups": [
+     "bull_flag"
+    ],
+    "level": 121.9,
+    "prev_close": 120.1500015258789,
+    "sector": "Electronic Technology"
+   }
   ]
  }
 }
