@@ -3,20 +3,20 @@
   "symbol": "CSCO",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-16",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 121.05,
+  "date": "2026-12-17",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 122.22,
+  "level": 121.9,
   "interval": "5m",
   "opening_range": {
-    "high": 121.89,
+    "high": 122.48,
     "low": 120.25,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T15:23:52Z",
-  "reason": "last close $119.44 (10:15 bar), $1.61 under the level $121.05 (-1.33%)"
+  "checked_at": "2026-12-17T15:23:55Z",
+  "reason": "the 9:40 bar closed above the level"
 }

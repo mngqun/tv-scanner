@@ -3,20 +3,20 @@
   "symbol": "SPCX",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-11",
+  "date": "2026-12-17",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 139.73,
-  "level": 139.59,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 150.66,
+  "level": 150.4,
   "interval": "5m",
   "opening_range": {
-    "high": 139.59,
-    "low": 136.6,
+    "high": 150.4,
+    "low": 145.71,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:24:06Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-17T15:23:44Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

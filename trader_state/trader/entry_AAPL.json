@@ -3,20 +3,20 @@
   "symbol": "AAPL",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 326.68,
-  "level": 326.65,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 327.38,
+  "level": 327.33,
   "interval": "5m",
   "opening_range": {
-    "high": 326.65,
-    "low": 323.2,
+    "high": 327.33,
+    "low": 324.96,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T15:23:42Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-17T15:23:47Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

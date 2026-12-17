@@ -3,20 +3,20 @@
   "symbol": "NVDA",
   "setup": "level",
   "side": "buy",
-  "date": "2026-12-16",
-  "status": "waiting",
-  "time": null,
-  "bar_start": null,
-  "bar_index": null,
-  "price": null,
-  "level": 123.57,
+  "date": "2026-12-17",
+  "status": "triggered",
+  "time": "9:45 AM",
+  "bar_start": "09:40",
+  "bar_index": 2,
+  "price": 134.11,
+  "level": 124.44,
   "interval": "5m",
   "opening_range": {
-    "high": 123.83,
-    "low": 121.51,
+    "high": 134.2,
+    "low": 131.57,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T15:23:51Z",
-  "reason": "last close $121.41 (10:15 bar), $2.16 under the level $123.57 (-1.75%)"
+  "checked_at": "2026-12-17T15:23:50Z",
+  "reason": "the 9:40 bar closed above the level"
 }
