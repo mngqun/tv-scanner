@@ -3,8 +3,189 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[B] placed rulec short SSNC x28 market stop 81.83 tgt None -> 200 ",
+  "[B] placed rulec short NVDA x6 market stop 146.39 tgt None -> 200 "
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-17-SSNC",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "SSNC",
+   "side": "short",
+   "qty": 28,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  },
+  {
+   "id": "rulec-B-2026-12-17-NVDA",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "NVDA",
+   "side": "short",
+   "qty": 6,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:37"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "SSNC",
+    "open": 78.27,
+    "prev_close": 74.72000122070312,
+    "atr": 1.78,
+    "gap_pct": 4.75,
+    "gap_atr": 1.994,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "NVDA",
+    "open": 132.09,
+    "prev_close": 123.27999877929688,
+    "atr": 7.1507,
+    "gap_pct": 7.15,
+    "gap_atr": 1.232,
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "TEM",
+    "open": 63.08,
+    "prev_close": 58.369998931884766,
+    "atr": 3.9509,
+    "gap_pct": 8.07,
+    "gap_atr": 1.192,
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "MTSI",
+    "open": 265.008,
+    "prev_close": 247.8000030517578,
+    "atr": 15.9714,
+    "gap_pct": 6.94,
+    "gap_atr": 1.077,
+    "sector": "Electronic Technology"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "MRNA",
+    "why": "gap 18.63% / 2.54 ATR"
+   },
+   {
+    "symbol": "STX",
+    "why": "gap 6.68% / 0.95 ATR"
+   },
+   {
+    "symbol": "NBIS",
+    "why": "gap 6.49% / 0.65 ATR"
+   },
+   {
+    "symbol": "ARM",
+    "why": "gap 6.60% / 0.99 ATR"
+   },
+   {
+    "symbol": "BE",
+    "why": "gap 5.88% / 0.66 ATR"
+   },
+   {
+    "symbol": "CRWV",
+    "why": "gap 5.95% / 0.63 ATR"
+   },
+   {
+    "symbol": "ALAB",
+    "why": "gap 6.41% / 0.73 ATR"
+   },
+   {
+    "symbol": "TER",
+    "why": "gap 6.09% / 0.91 ATR"
+   },
+   {
+    "symbol": "SMTC",
+    "why": "gap 5.33% / 0.80 ATR"
+   },
+   {
+    "symbol": "MSTR",
+    "why": "gap 5.67% / 0.52 ATR"
+   },
+   {
+    "symbol": "LRCX",
+    "why": "gap 5.43% / 0.85 ATR"
+   },
+   {
+    "symbol": "ASX",
+    "why": "gap 5.91% / 0.95 ATR"
+   },
+   {
+    "symbol": "SITM",
+    "why": "gap 5.71% / 0.79 ATR"
+   },
+   {
+    "symbol": "MAIR",
+    "why": "gap 1.29% / 0.34 ATR"
+   },
+   {
+    "symbol": "TSEM",
+    "why": "gap 5.68% / 0.77 ATR"
+   },
+   {
+    "symbol": "WDC",
+    "why": "gap 5.37% / 0.82 ATR"
+   },
+   {
+    "symbol": "CLS",
+    "why": "gap 4.73% / 0.68 ATR"
+   },
+   {
+    "symbol": "VRT",
+    "why": "gap 5.23% / 0.82 ATR"
+   },
+   {
+    "symbol": "ENTG",
+    "why": "gap 5.31% / 0.71 ATR"
+   },
+   {
+    "symbol": "CRDO",
+    "why": "gap 5.44% / 0.58 ATR"
+   },
+   {
+    "symbol": "P",
+    "why": "gap 5.10% / 0.88 ATR"
+   },
+   {
+    "symbol": "ILMN",
+    "why": "gap 4.40% / 0.96 ATR"
+   },
+   {
+    "symbol": "AMAT",
+    "why": "gap 4.96% / 0.83 ATR"
+   },
+   {
+    "symbol": "RMBS",
+    "why": "gap 5.12% / 0.85 ATR"
+   },
+   {
+    "symbol": "FCX",
+    "why": "gap 3.72% / 0.98 ATR"
+   },
+   {
+    "symbol": "CIEN",
+    "why": "gap 4.51% / 0.63 ATR"
+   }
+  ],
+  "placed": [
+   "SSNC",
+   "NVDA"
+  ]
+ }
 }
