@@ -63,18 +63,18 @@
     "id": "23a82c65-9539-4934-a790-0ea281dd57c4",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 28.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 28.0,
+    "avg": 78.040714,
+    "filled_at": "2026-12-17T20:47:24.283533777Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 28.0,
+  "exit_filled": 28.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "23a82c65-9539-4934-a790-0ea281dd57c4"
   ],
@@ -87,7 +87,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "rulec-B-2026-12-17-NVDA",
@@ -153,18 +154,18 @@
     "id": "6d3ec627-27f4-4227-a805-284e159b0c18",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 6.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 6.0,
+    "avg": 137.76,
+    "filled_at": "2026-12-17T20:47:22.846994254Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 6.0,
+  "exit_filled": 6.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "6d3ec627-27f4-4227-a805-284e159b0c18"
   ],
@@ -177,7 +178,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-17-MU",
