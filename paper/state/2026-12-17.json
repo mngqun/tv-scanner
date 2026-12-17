@@ -33,7 +33,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -57,7 +58,9 @@
   "[B] cancel unfilled entry orbs-B-2026-12-17-ACN (filled 0.0)",
   "[B] close orb-B-2026-12-17-MU 4 (flat-by, day) -> 200",
   "[B] close scan-B-2026-12-17-MSFT 6 (flat-by, day) -> 200",
-  "[B] close scan-B-2026-12-17-SNDK 10 (flat-by, day) -> 200"
+  "[B] close scan-B-2026-12-17-SNDK 10 (flat-by, day) -> 200",
+  "[B] close rulec-B-2026-12-17-SSNC 28 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] close rulec-B-2026-12-17-NVDA 6 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "placed": [
   {
@@ -915,5 +918,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2
 }
