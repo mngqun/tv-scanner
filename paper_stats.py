@@ -164,6 +164,8 @@ def main() -> dict:
     arms = defaultdict(list)
     for t in ts:
         arms[f"{t['account']}:{t['arm']}"].append(t)
+        if (t["features"] or {}).get("v") == "2.0":
+            arms[f"{t['account']}:{t['arm']}:v2"].append(t)     # strategy v2.0 (from 21 Dec 2026) on its own
         if t["arm"] == "scan":
             arms[f"{t['account']}:scan:{t['setup']}"].append(t)
         if t["arm"] == "orb" and t["account"] == "B":

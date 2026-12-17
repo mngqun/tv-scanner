@@ -53,7 +53,15 @@ ARM_MAX_OPEN = 2
 ARM_DAY_STOP = -200.0
 ARM_WEEK_STOP = -400.0
 ACCOUNT_A_DAY_STOP = -600.0
-B_CAPS = {"orb": 8, "rulec": 2, "scan": 6, "orb_short": 8}     # entries per day per arm on the control account
+# v2.0 (strategy review 18 Dec 2026): scan arm and the A-account ORB arm retired; B ORB arms gated and capped at 4
+STRATEGY_VERSION = "2.0"
+B_CAPS = {"orb": 4, "rulec": 2, "orb_short": 4}     # entries per day per arm on the control account
+SCAN_ENABLED = False          # level-breakout scan arm: 24 trades, -0.07R, no split with an edge -> retired
+A_ORB_ENABLED = False         # filtered ORB on A never qualified in 7 weeks -> retired
+US_ONLY = True                # B arms trade US-domiciled names only (TradingView country)
+MIN_ATR_PCT = 0.8             # skip pinned names (pending takeovers): 14-day ATR below 0.8% of price
+M4_NOTIONAL = 2500.0          # M4 weekly TQQQ arm: 25% of the $10k sleeve
+M4_DISASTER = 0.85            # M4 has no rule stop; a broker-side disaster stop at -15% only
 ORB_N = int(os.environ.get("ORB_N") or 8)
 SCAN_N = int(os.environ.get("SCAN_N") or 6)
 NEWS_BLOCK_TAGS = {"deal", "halt"}
@@ -276,7 +284,7 @@ def atr14(bars: list) -> float | None:
     return sum(trs[-14:]) / 14.0
 
 
-TV_COLS = ["name", "sector", "close", "change", "premarket_change", "ATR", "market_cap_basic",
+TV_COLS = ["name", "sector", "country", "close", "change", "premarket_change", "ATR", "market_cap_basic",
            "average_volume_10d_calc", "earnings_release_next_date", "earnings_release_date", "update_mode"]
 
 
@@ -303,7 +311,7 @@ def tv_map(day: str, refresh: bool = False) -> dict:
     for r in rows:
         def dt(v):
             return datetime.fromtimestamp(v, NY).date().isoformat() if v else None
-        out[r["name"]] = {"sector": r.get("sector"), "earn_next": dt(r.get("earnings_release_next_date")),
+        out[r["name"]] = {"sector": r.get("sector"), "country": r.get("country"), "earn_next": dt(r.get("earnings_release_next_date")),
                           "earn_last": dt(r.get("earnings_release_date")),
                           "premarket_change": r.get("premarket_change"), "change": r.get("change"),
                           "atr": r.get("ATR"), "close": r.get("close"), "mode": r.get("update_mode"),
@@ -319,6 +327,25 @@ SHARE_CLASS = {"GOOG": "GOOGL", "BRK.A": "BRK.B", "FOX": "FOXA", "NWS": "NWSA", 
 
 def family(sym: str) -> str:
     return SHARE_CLASS.get(sym, sym)
+
+
+def exclusions() -> dict:
+    """paper/exclude.json {"symbols": {SYM: reason}}: names no arm may trade (pending takeovers etc.)."""
+    return (load_json(ROOT / "paper" / "exclude.json", {}) or {}).get("symbols") or {}
+
+
+def name_filter(sym: str, info: dict | None) -> str | None:
+    """v2.0 universe filter for the B arms: None = allowed."""
+    ex = exclusions()
+    if sym in ex or family(sym) in ex:
+        return f"excluded ({ex.get(sym) or ex.get(family(sym))})"
+    info = info or {}
+    if US_ONLY and info.get("country") != "United States":
+        return f"non-US ({info.get('country') or 'country unknown'})"
+    atr, close = info.get("atr"), info.get("close")
+    if atr and close and 100 * atr / close < MIN_ATR_PCT:
+        return f"pinned (ATR {100 * atr / close:.2f}% of price)"
+    return None
 
 
 def load_book() -> list:
@@ -350,9 +377,10 @@ def refresh(rec: dict):
     rec["legs"] = [summarize_order(x) for x in (o.get("legs") or [])]
     exits = []
     for xid in rec.get("exit_order_ids", []):
-        s2, x = acct.get(f"/v2/orders/{xid}")
+        s2, x = acct.get(f"/v2/orders/{xid}", nested="true")
         if s2 == 200 and isinstance(x, dict):
             exits.append(summarize_order(x))
+            exits.extend(summarize_order(lg) for lg in (x.get("legs") or []))     # OCO exit (M4)
     rec["exits"] = exits
     rec["exit_filled"] = sum(x["filled_qty"] for x in rec["legs"] + exits)
     rec["remaining"] = rec["entry_filled"] - rec["exit_filled"]
@@ -466,7 +494,9 @@ def place(o: dict, day: str, st: dict, book: list) -> list:
                "hold_days": int(leg.get("hold_days") or 0), "time_stop_days": int(leg.get("time_stop_days") or 2),
                "exit_mode": leg.get("exit_mode") or "flat", "sector": leg.get("sector"),
                "planned_risk": round(int(leg["qty"]) * abs(plan_entry - leg["stop_loss"]), 2),
-               "features": leg.get("features") or {}, "last_at_placement": leg.get("last_px"),
+               "features": dict(leg.get("features") or {}, v=STRATEGY_VERSION), "last_at_placement": leg.get("last_px"),
+               "oco": leg.get("oco"), "m4": bool(leg.get("m4")), "week_end": bool(leg.get("week_end")),
+               "event_exempt": bool(leg.get("event_exempt")),
                "http": s, "status": "placed" if ok else "rejected", "broker_id": (d or {}).get("id"),
                "message": None if ok else (d or {}).get("message"), "sessions": [day]}
         if leg["id"].endswith("-t1"):
@@ -522,14 +552,24 @@ def guard(account: str, arm: str, day: str, book: list, sym: str, sector: str | 
     today = [r for r in book if r["account"] == account and r["arm"] == arm and r["placed_day"] == day
              and not r.get("cancelled_unfilled")]
     bases_today = {r["base"] for r in today}
+    ex = exclusions()
+    if sym in ex or family(sym) in ex:
+        return f"excluded ({ex.get(sym) or ex.get(family(sym))})"
     if account == "B":
         cap = B_CAPS.get(arm, 4)
-        return f"{arm} cap {cap}/day reached" if len(bases_today) >= cap else None
+        if len(bases_today) >= cap:
+            return f"{arm} cap {cap}/day reached"
+        other = next((r for r in book if r["account"] == "B" and r["arm"] != arm and is_open(r)
+                      and family(r["symbol"]) == family(sym)), None)
+        if other:
+            return f"same company already open on {other['arm']} ({other['symbol']})"
+        return None
+    bases_today = {r.get("oco") or r["base"] for r in today}       # an OCO pair is one entry
     if len(bases_today) >= ARM_MAX_ENTRIES:
         return f"{arm}: {len(bases_today)} entries today"
     open_recs = [r for r in book if r["account"] == "A" and r["arm"] == arm and is_open(r)]
-    if len({r["base"] for r in open_recs}) >= ARM_MAX_OPEN:
-        return f"{arm}: {len({r['base'] for r in open_recs})} open"
+    if len({r.get("oco") or r["base"] for r in open_recs}) >= ARM_MAX_OPEN:
+        return f"{arm}: {len({r.get('oco') or r['base'] for r in open_recs})} open"
     if sector and any(r.get("sector") == sector and r["symbol"] != sym for r in open_recs):
         return f"{arm}: already holds a {sector} position"
     prices = {r["symbol"]: acct.last_price(r["symbol"]) for r in book if r["account"] == "A" and is_open(r)}
@@ -575,6 +615,23 @@ def run_queue(day: str, st: dict, t: datetime, book: list):
             except Exception as e:  # noqa: BLE001
                 log("sector lookup failed", str(e)[:100])
         item["sector"] = sector
+        need = item.get("require_regime")          # v2.0: long | short | not_short | not_long
+        if need:
+            try:
+                reg = st.get("regime") or regime()
+                st["regime"] = reg
+            except Exception as e:  # noqa: BLE001
+                reg = None
+                log("regime failed", str(e)[:100])
+            ok = {"long": reg == "long", "short": reg == "short", "not_short": reg in ("long", "mixed"),
+                  "not_long": reg in ("short", "mixed")}.get(need, True)
+            if not ok:
+                skip(f"regime gate: needs {need}, regime is {reg}")
+                continue
+        if item.get("oco") and any(r.get("oco") == item["oco"] and r["placed_day"] == day and r.get("entry_filled")
+                                   for r in book):
+            skip(f"OCO group {item['oco']}: the other side already filled")
+            continue
         why = guard(item["account"], item["arm"], day, book, sym, sector)
         if why:
             skip(f"skipped ({why})")
@@ -593,6 +650,14 @@ def run_queue(day: str, st: dict, t: datetime, book: list):
             skip(f"void: last {px} outside [{vb}, {va}]")
             continue
         pe, sl = item.get("plan_entry") or item.get("limit_price"), item.get("stop_loss")
+        lp = item.get("limit_price")
+        if lp and item.get("entry_type") == "limit":
+            s_ = 1 if item["side"] == "long" else -1
+            if s_ * (lp - px) >= 0:
+                # v2.0: a limit that is already marketable means price ran through the level before we were
+                # there; both market-through fills (4 Nov, 12 Nov) lost. Not taken.
+                skip(f"limit {lp} already marketable (last {px}); not taken")
+                continue
         if pe and sl and item.get("entry_type") == "limit":
             s = 1 if item["side"] == "long" else -1
             R = abs(pe - sl)
@@ -661,6 +726,10 @@ def run_rulec(day: str, st: dict, t: datetime, book: list):
     found, rejected = [], []
     for _, sym in cands:
         info = tv[sym]
+        nf = name_filter(sym, info)
+        if nf:
+            rejected.append({"symbol": sym, "why": nf})
+            continue
         if info.get("earn_next") == day or info.get("earn_last") in ({day} | {p.isoformat() for p in prev_days}) \
                 or sym in nq_earn:
             rejected.append({"symbol": sym, "why": "earnings" if sym not in nq_earn else "earnings (Nasdaq calendar)"})
@@ -839,6 +908,11 @@ def run_orb_short(day: str, st: dict, t: datetime, book: list, tv: dict, reg: st
     liquid names scanned). Risk $100 in a short regime, else $50. Logged with regime and SPY's range state."""
     if not B.ok:
         return
+    if spy.get("state") != "below":
+        # v2.0 gate: breakdown shorts only when SPY itself is below its opening range
+        # (7 weeks: SPY below 21 trades +0.56R; inside/above 52 trades -0.30R)
+        st["orb_short"] = {"at": t.strftime("%H:%M"), "skipped": f"gate: SPY opening-range state {spy.get('state')}"}
+        return
     risk = 100.0 if reg == "short" else 50.0
     ev = load_json(ROOT / "paper" / "events.json", {}).get(day, {})
     if ev.get("risk_usd"):
@@ -871,9 +945,9 @@ def run_orb_short(day: str, st: dict, t: datetime, book: list, tv: dict, reg: st
             seen.add(family(h["symbol"]))
             uniq.append(h)
     hits = uniq
-    for h in hits[:B_CAPS["orb_short"]]:
+    for h in hits[:B_CAPS["orb_short"] + 6]:
         sym = h["symbol"]
-        why = guard("B", "orb_short", day, book, sym, None) or B.shortable(sym)
+        why = name_filter(sym, tv.get(sym)) or guard("B", "orb_short", day, book, sym, None) or B.shortable(sym)
         if why:
             h["skip"] = why
             continue
@@ -930,7 +1004,7 @@ def run_orb(day: str, st: dict, t: datetime, book: list):
         tv = {}
 
     # scanner level breakouts (B only): same exit tools, ATR stop because a level entry has no opening-range stop
-    if "scan" not in st:
+    if SCAN_ENABLED and "scan" not in st:
         try:
             prepare_scan(day, st, t)
         except Exception as e:  # noqa: BLE001
@@ -980,7 +1054,16 @@ def run_orb(day: str, st: dict, t: datetime, book: list):
         feats = {"regime": reg, "spy_or": spy.get("state"), "tm_verdict": tm.get("verdict"),
                  "tm_hist": row["hist"], "risk": rk.get("verdict"), "news": row["news"],
                  "trigger": row["trigger"], "setups": (p.get("pick") or {}).get("setups")}
-        accts = ("A", "B") if arm == "orb" else ("B",)
+        accts = ("A", "B") if (arm == "orb" and A_ORB_ENABLED) else ("B",)
+        nf = name_filter(sym, info)
+        if nf:
+            row["B_skip"] = nf
+            return
+        if arm == "orb" and not (reg == "long" and spy.get("state") in ("above", "inside")):
+            # v2.0 gate: ORB longs only in a long regime with SPY not below its opening range
+            # (7 weeks: that cell 8 trades +0.75R; everything else 74 trades -0.22R)
+            row["B_skip"] = f"gate: regime {reg}, SPY {spy.get('state')}"
+            return
         for an in accts:
             acct = ACCTS[an]
             if not acct.ok:
@@ -1027,7 +1110,7 @@ def run_orb(day: str, st: dict, t: datetime, book: list):
 
     for p in res.get("plans", []):
         handle(p, "orb", "orb")
-    for p in scan_plans:
+    for p in scan_plans if SCAN_ENABLED else []:
         handle(p, "scan", "level:" + "+".join((p.get("pick") or {}).get("setups") or []))
     try:
         run_orb_short(day, st, t, book, tv, reg, flat_by, spy)
@@ -1039,12 +1122,141 @@ def run_orb(day: str, st: dict, t: datetime, book: list):
                  "news_status": news.get("_status", news.get("_error"))}
 
 
+# ---------------------------------------------------------------- M4 weekly TQQQ (account A)
+_CAL = {}
+
+
+def trading_days(start: str, end: str) -> list:
+    key = (start, end)
+    if key not in _CAL:
+        acct = A if A.ok else B
+        s_, cal = acct.get("/v2/calendar", start=start, end=end)
+        _CAL[key] = [c["date"] for c in (cal or [])] if s_ == 200 else []
+    return _CAL[key]
+
+
+def last_session_of_week(day: str) -> bool:
+    d = datetime.strptime(day, "%Y-%m-%d").date()
+    nxt = [x for x in trading_days(day, (d + timedelta(days=8)).isoformat()) if x > day]
+    return bool(nxt) and iso_week(nxt[0]) != iso_week(day)
+
+
+def first_session_of_week(day: str) -> bool:
+    d = datetime.strptime(day, "%Y-%m-%d").date()
+    prv = [x for x in trading_days((d - timedelta(days=8)).isoformat(), day) if x < day]
+    return bool(prv) and iso_week(prv[-1]) != iso_week(day)
+
+
+def run_m4(day: str, st: dict, t: datetime, book: list):
+    """M4 (research report 28 Nov, TASC "1% a week"; the only TQQQ rule that passed design, validation and
+    holdout): first session of the week, buy limit at that session's open x 0.99; +1% target from the next
+    session; the target drops to breakeven once price trades 0.5% below entry (from the next session); out at
+    the week's last close. Fixed $2,500 notional. Disaster stop -15% (broker-side only; not part of the rule)."""
+    if not A.ok:
+        st["m4"] = {"skipped": "account A keys missing"}
+        return
+    if not first_session_of_week(day):
+        st["m4"] = {"skipped": "not the first session of the week"}
+        return
+    bars = [b for b in yahoo_5m("TQQQ") if b[0].date() == t.date()]
+    if not bars or minutes(bars[0][0]) != hm("09:30"):
+        log("M4: no 09:30 bar yet")
+        return                      # try again next tick
+    op = bars[0][1]
+    lim = r2(op * 0.99)
+    qty = math.floor(M4_NOTIONAL / lim)
+    o = {"id": f"m4-A-{day}", "account": "A", "arm": "m4", "setup": "m4_weekly", "symbol": "TQQQ", "side": "long",
+         "qty": qty, "entry_type": "limit", "limit_price": lim, "plan_entry": lim, "stop_loss": r2(lim * M4_DISASTER),
+         "take_profit": None, "hold_days": 5, "time_stop_days": 99, "cancel_at": "15:52", "m4": True,
+         "week_end": True, "event_exempt": True, "features": {"open": op}}
+    why = guard("A", "m4", day, book, "TQQQ", None)
+    if why:
+        st["m4"] = {"skipped": why, "open": op, "limit": lim}
+        return
+    px = A.last_price("TQQQ")
+    o["last_px"] = px
+    place(o, day, st, book)
+    st["m4"] = {"at": t.strftime("%H:%M"), "open": op, "limit": lim, "qty": qty, "last": px}
+
+
+def m4_manage(rec: dict, day: str, t: datetime):
+    acct = ACCTS[rec["account"]]
+    plan = float(rec["plan_entry"])
+    if not rec.get("m4_be"):
+        lows = [b[3] for b in daily_before(rec["symbol"], t.date()) if b[0].date().isoformat() > rec["placed_day"]]
+        lows += [b[3] for b in yahoo_5m(rec["symbol"]) if b[0].date() == t.date()]
+        if lows and min(lows) <= plan * 0.995:
+            rec["m4_be"] = True
+            rec.setdefault("events", []).append({"at": t.strftime("%Y-%m-%d %H:%M"), "what": "M4 target -> breakeven"})
+    want = r2(plan) if rec.get("m4_be") else r2(plan * 1.01)
+    if rec.get("m4_tick_target"):
+        px = acct.last_price(rec["symbol"])
+        if px is not None and px >= want:
+            close_record(rec, f"M4 target {want} (tick fallback)")
+        return
+    tp = next((x for x in rec.get("exits", []) if x["type"] == "limit" and x["status"] in OPEN_ST), None)
+    if tp is None:
+        for x in [x for x in rec.get("legs", []) if x["status"] in OPEN_ST]:
+            acct.delete(f"/v2/orders/{x['id']}")             # the entry-day disaster stop; re-sent inside the OCO
+        for _ in range(8):
+            refresh(rec)
+            if not any(x["status"] in OPEN_ST for x in rec.get("legs", [])):
+                break
+            time.sleep(1)
+        qty = int(round(rec.get("remaining") or 0))
+        if qty < 1:
+            return
+        n = len(rec.get("exit_order_ids", [])) + 1
+        body = {"symbol": rec["symbol"], "qty": str(qty), "side": "sell", "type": "limit", "time_in_force": "gtc",
+                "order_class": "oco", "take_profit": {"limit_price": f"{want:.2f}"},
+                "stop_loss": {"stop_price": f"{r2(rec['stop']):.2f}"}, "client_order_id": f"{rec['id'][:40]}-o{n}"}
+        s_, d = acct.post("/v2/orders", body)
+        if s_ in (200, 201):
+            rec.setdefault("exit_order_ids", []).append(d["id"])
+            rec["target"] = want
+        rec.setdefault("events", []).append({"at": t.strftime("%Y-%m-%d %H:%M"), "what": f"M4 OCO exit tgt {want}",
+                                             "http": s_, "msg": None if s_ in (200, 201) else (d or {}).get("message")})
+        log(f"[A] M4 {rec['id']}: OCO exit target {want} stop {rec['stop']} -> {s_}")
+        if s_ not in (200, 201):
+            # fallback: protect with a plain disaster stop and run the target on the 15-minute ticks
+            rec["m4_tick_target"] = True
+            body = {"symbol": rec["symbol"], "qty": str(qty), "side": "sell", "type": "stop", "time_in_force": "gtc",
+                    "stop_price": f"{r2(rec['stop']):.2f}", "client_order_id": f"{rec['id'][:40]}-s{n}"}
+            s2, d2 = acct.post("/v2/orders", body)
+            if s2 in (200, 201):
+                rec.setdefault("exit_order_ids", []).append(d2["id"])
+            log(f"[A] M4 {rec['id']}: fallback disaster stop -> {s2}")
+    elif abs(float(tp.get("limit_price") or 0) - want) >= 0.005:
+        s_, d = acct.patch(f"/v2/orders/{tp['id']}", {"limit_price": f"{want:.2f}"})
+        rec["target"] = want if s_ in (200, 201) else rec.get("target")
+        log(f"[A] M4 {rec['id']}: target {tp.get('limit_price')} -> {want} ({s_})")
+
+
 # ---------------------------------------------------------------- managing the book
 def manage(day: str, st: dict, t: datetime, book: list):
     m = minutes(t)
     cut = hm(flat_cutoff())
     ev = load_json(ROOT / "paper" / "events.json", {}).get(day, {})
     by_id = {r["id"]: r for r in book}
+    # v2.0 OCO groups (queue): once one side has a fill, cancel the other side's unfilled entry
+    for rec in book:
+        if rec.get("closed") or not rec.get("oco"):
+            continue
+        try:
+            refresh(rec)
+        except Exception:  # noqa: BLE001
+            continue
+        if rec.get("entry_filled"):
+            for sib in book:
+                if sib is rec or sib.get("closed") or sib.get("oco") != rec["oco"] or sib.get("entry_filled"):
+                    continue
+                if sib.get("entry_status") in OPEN_ST or "entry_status" not in sib:
+                    ACCTS[sib["account"]].delete(f"/v2/orders/{sib['broker_id']}")
+                    refresh(sib)
+                    if not sib.get("entry_filled"):
+                        sib["cancelled_unfilled"] = True
+                        sib["closed"] = True
+                        log(f"[{sib['account']}] OCO {rec['oco']}: {rec['id']} filled, cancelled {sib['id']}")
     for rec in book:
         if rec.get("closed"):
             continue
@@ -1089,6 +1301,10 @@ def manage(day: str, st: dict, t: datetime, book: list):
                             rec["be_done"] = True
                     else:
                         rec["be_done"] = True
+            # 2b. M4 weekly TQQQ: +1% target (breakeven after a 0.5% dip) from the session after entry
+            if rec.get("m4") and (rec.get("remaining") or 0) > 0 and rec["placed_day"] < day \
+                    and hm("09:30") <= m < cut:
+                m4_manage(rec, day, t)
             # 3. time exits
             if (rec.get("remaining") or 0) > 0 and m < CLOSE_MIN and rec["hold_days"] <= 0 \
                     and rec["placed_day"] < day and m >= hm("09:30"):
@@ -1111,6 +1327,10 @@ def manage(day: str, st: dict, t: datetime, book: list):
                     pending = any(x["type"] == "market" and x["status"] in OPEN_ST for x in rec["exits"])
                     if m >= hm(eff_flat(rec["flat_by"])) and not pending:
                         close_record(rec, "flat-by")
+                elif m >= cut and rec.get("week_end"):
+                    pending = any(x["type"] == "market" and x["status"] in OPEN_ST for x in rec["exits"])
+                    if last_session_of_week(day) and not pending:
+                        close_record(rec, "week end (Friday close)")
                 elif m >= cut:
                     n = len(rec["sessions"])      # trading sessions held, entry day = 1
                     why = ("hold limit" if n >= rec["hold_days"] else
@@ -1334,7 +1554,9 @@ def tick():
             st.setdefault("rulec", {"skipped": "failed; see errors"})
         if m < cut:
             phase("queue", run_queue, day, st, t, book)
-        if hm("10:00") <= m < hm("10:15") and "scan" not in st:
+        if hm("09:35") <= m < hm("15:30") and "m4" not in st:
+            phase("m4", run_m4, day, st, t, book)
+        if SCAN_ENABLED and hm("10:00") <= m < hm("10:15") and "scan" not in st:
             phase("scan", prepare_scan, day, st, t)
         if hm("10:15") <= m < hm("11:30") and not st.get("orb"):
             phase("orb", run_orb, day, st, t, book)

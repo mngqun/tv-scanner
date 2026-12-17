@@ -1,0 +1,8 @@
+{
+ "symbols": {
+  "INSM": "pinned near a pending deal price (flagged 7 weeks of paper test)",
+  "MOD": "pinned near a pending deal price (flagged in paper test)",
+  "ZS": "pinned near a pending deal price (flagged in paper test)"
+ },
+ "_doc": "Strategy v2.0 (18 Dec 2026): no paper arm trades these symbols. Add a name when a takeover is announced; remove it when the deal closes or breaks. The broker also skips any B-arm name whose 14-day ATR is below 0.8% of price."
+}
