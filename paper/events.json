@@ -61,6 +61,15 @@
         "risk_usd": 50,
         "note": "CPI 08:30 ET (HIGH): $50 risk (eve = 9 Dec, already flat_swing for FOMC)"
     },
+    "2026-12-22": {
+        "flat_swing": true,
+        "note": "eve of the 23 Dec 08:30 cluster (core PCE, GDP final, durables): no swing holds overnight"
+    },
+    "2026-12-23": {
+        "risk_usd": 50,
+        "flat_swing": true,
+        "note": "core PCE + GDP final + durables 08:30 ET: $50 risk; no holds into the 24 Dec half day"
+    },
     "2026-12-24": {
         "flat_by": "12:40",
         "flat_swing": true,
