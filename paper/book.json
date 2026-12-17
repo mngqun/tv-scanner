@@ -258,7 +258,7 @@
   "sessions": [
    "2026-12-17"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -267,7 +267,7 @@
     "id": "79ca3c66-d297-400e-97e1-a09b1d30a062",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 19.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -280,7 +280,7 @@
     "id": "167b8970-0ac0-4b20-97b9-7d1fb8c274d8",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 19.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -292,7 +292,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-17-TSLA",
@@ -425,7 +427,7 @@
   "sessions": [
    "2026-12-17"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -434,7 +436,7 @@
     "id": "ac0a0806-656f-4da6-8339-37ffe352d6de",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -447,7 +449,7 @@
     "id": "4fb1819e-4367-4f31-8adb-6688fc565fb6",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 3.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -459,7 +461,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "scan-B-2026-12-17-MSFT",
@@ -669,7 +673,7 @@
   "sessions": [
    "2026-12-17"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -678,7 +682,7 @@
     "id": "d7560acd-7c08-4b5b-ac3c-c86f72cc4de0",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 18.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -691,7 +695,7 @@
     "id": "b4b582c7-224c-425b-b74d-9844e0648295",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 18.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -703,7 +707,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-17-JNJ",
@@ -815,7 +821,7 @@
   "sessions": [
    "2026-12-17"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -824,7 +830,7 @@
     "id": "8fcabed6-7be8-4b8a-92fa-c06722febe2a",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 36.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -837,7 +843,7 @@
     "id": "7bcec14a-fa3f-42e3-a989-8782cf43c34a",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 36.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -849,7 +855,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-17-ACN",
@@ -888,7 +896,7 @@
   "sessions": [
    "2026-12-17"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -897,7 +905,7 @@
     "id": "2c346a47-c461-4ec0-84f8-2dd4819aa60e",
     "type": "limit",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -910,7 +918,7 @@
     "id": "acf23841-7a5a-4e2e-ad06-87f11bf77e89",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -922,6 +930,8 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  }
 ]
