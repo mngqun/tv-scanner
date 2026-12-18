@@ -214,7 +214,7 @@
     "id": "64a4c1b1-0e50-4ceb-8570-fbbff880234a",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 9.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -227,7 +227,7 @@
     "id": "55aa652b-ea67-4534-bb62-a5d51e8da2f8",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 9.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -237,8 +237,35 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "e28321c3-e2ad-4b5f-95f7-cab5a732aa8a",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 9.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 9.0
+  "remaining": 9.0,
+  "exit_order_ids": [
+   "e28321c3-e2ad-4b5f-95f7-cab5a732aa8a"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-18 15:41",
+    "what": "close (flat-by) day",
+    "qty": 9,
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]

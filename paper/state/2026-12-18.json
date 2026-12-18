@@ -32,7 +32,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [
   "tqqq-2026-12-18-pullback"
@@ -42,7 +43,8 @@
   "[A] placed tqqq long TQQQ x24 limit stop 47.18 tgt 53.39 -> 200 ",
   "[B] placed orb long TSLA x9 stop_limit stop 380.81 tgt 412.25 -> 200 ",
   "[A] cancel unfilled entry tqqq-2026-12-18-pullback-t1 (filled 0.0)",
-  "[A] cancel unfilled entry tqqq-2026-12-18-pullback-t2 (filled 0.0)"
+  "[A] cancel unfilled entry tqqq-2026-12-18-pullback-t2 (filled 0.0)",
+  "[B] close orb-B-2026-12-18-TSLA 9 (flat-by, day) -> 200"
  ],
  "warnings": [
   {
@@ -425,5 +427,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }
