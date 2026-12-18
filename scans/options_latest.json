@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-17T23:52:32+00:00",
- "generated_new_york": "2026-12-17T18:52:32-05:00",
+ "generated_utc": "2026-12-18T00:59:59+00:00",
+ "generated_new_york": "2026-12-17T19:59:59-05:00",
  "source": "Cboe delayed quotes (cdn.cboe.com), ~15 min delayed",
  "criteria": {
   "min_dte": 2,
@@ -52,13 +52,13 @@
   "BAC": "HTTPError: HTTP Error 403: Forbidden",
   "TXN": "HTTPError: HTTP Error 403: Forbidden",
   "CRWD": "HTTPError: HTTP Error 403: Forbidden",
-  "QCOM": "HTTPError: HTTP Error 403: Forbidden",
   "DELL": "HTTPError: HTTP Error 403: Forbidden",
-  "GE": "HTTPError: HTTP Error 403: Forbidden",
+  "QCOM": "HTTPError: HTTP Error 403: Forbidden",
   "MSTR": "HTTPError: HTTP Error 403: Forbidden",
+  "GE": "HTTPError: HTTP Error 403: Forbidden",
   "CBRS": "HTTPError: HTTP Error 403: Forbidden",
-  "CAT": "HTTPError: HTTP Error 403: Forbidden",
   "COHR": "HTTPError: HTTP Error 403: Forbidden",
+  "CAT": "HTTPError: HTTP Error 403: Forbidden",
   "MA": "HTTPError: HTTP Error 403: Forbidden",
   "MRK": "HTTPError: HTTP Error 403: Forbidden",
   "COST": "HTTPError: HTTP Error 403: Forbidden",
@@ -121,15 +121,15 @@
   "ISRG": "HTTPError: HTTP Error 403: Forbidden",
   "ADBE": "HTTPError: HTTP Error 403: Forbidden",
   "SNPS": "HTTPError: HTTP Error 403: Forbidden",
-  "VZ": "HTTPError: HTTP Error 403: Forbidden",
   "GLW": "HTTPError: HTTP Error 403: Forbidden",
+  "VZ": "HTTPError: HTTP Error 403: Forbidden",
   "TER": "HTTPError: HTTP Error 403: Forbidden",
   "JBL": "HTTPError: HTTP Error 403: Forbidden",
   "SYK": "HTTPError: HTTP Error 403: Forbidden",
   "MCD": "HTTPError: HTTP Error 403: Forbidden",
   "RTX": "HTTPError: HTTP Error 403: Forbidden",
-  "TRV": "HTTPError: HTTP Error 403: Forbidden",
   "IONQ": "HTTPError: HTTP Error 403: Forbidden",
-  "CVS": "HTTPError: HTTP Error 403: Forbidden"
+  "TRV": "HTTPError: HTTP Error 403: Forbidden",
+  "SMCI": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
