@@ -3,8 +3,178 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
- "queue_done": [],
- "log": []
+ "queue_done": [
+  "tqqq-2026-12-18-pullback"
+ ],
+ "log": [
+  "[A] placed tqqq long TQQQ x24 limit stop 47.18 tgt 51.32 -> 200 ",
+  "[A] placed tqqq long TQQQ x24 limit stop 47.18 tgt 53.39 -> 200 "
+ ],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-18: The read operation timed out; 2026-12-17: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "DRI",
+    "why": "earnings"
+   },
+   {
+    "symbol": "NTSK",
+    "why": "gap 3.26% / 0.40 ATR"
+   },
+   {
+    "symbol": "PANW",
+    "why": "gap 3.20% / 0.54 ATR"
+   },
+   {
+    "symbol": "ACN",
+    "why": "non-US (Ireland)"
+   },
+   {
+    "symbol": "CCL",
+    "why": "earnings"
+   },
+   {
+    "symbol": "FTNT",
+    "why": "gap 2.36% / 0.39 ATR"
+   },
+   {
+    "symbol": "CRWD",
+    "why": "gap 2.49% / 0.37 ATR"
+   },
+   {
+    "symbol": "CHKP",
+    "why": "non-US (Israel)"
+   },
+   {
+    "symbol": "OKTA",
+    "why": "gap 1.99% / 0.24 ATR"
+   },
+   {
+    "symbol": "ZS",
+    "why": "excluded (pinned near a pending deal price (flagged in paper test))"
+   },
+   {
+    "symbol": "KR",
+    "why": "gap 1.16% / 0.37 ATR"
+   },
+   {
+    "symbol": "S",
+    "why": "gap 2.35% / 0.40 ATR"
+   },
+   {
+    "symbol": "YPF",
+    "why": "non-US (Argentina)"
+   },
+   {
+    "symbol": "DINO",
+    "why": "gap 0.83% / 0.21 ATR"
+   },
+   {
+    "symbol": "W",
+    "why": "gap 1.94% / 0.39 ATR"
+   },
+   {
+    "symbol": "SSNC",
+    "why": "gap 1.17% / 0.45 ATR"
+   },
+   {
+    "symbol": "COR",
+    "why": "gap 1.21% / 0.53 ATR"
+   },
+   {
+    "symbol": "SYY",
+    "why": "gap 0.59% / 0.20 ATR"
+   },
+   {
+    "symbol": "DOCU",
+    "why": "gap 0.22% / 0.04 ATR"
+   },
+   {
+    "symbol": "VIK",
+    "why": "non-US (Bermuda)"
+   },
+   {
+    "symbol": "RBRK",
+    "why": "gap 2.41% / 0.28 ATR"
+   },
+   {
+    "symbol": "SN",
+    "why": "gap 0.55% / 0.15 ATR"
+   },
+   {
+    "symbol": "ATI",
+    "why": "gap -0.01% / -0.00 ATR"
+   },
+   {
+    "symbol": "MRSH",
+    "why": "gap 0.31% / 0.14 ATR"
+   },
+   {
+    "symbol": "AXON",
+    "why": "gap 1.39% / 0.29 ATR"
+   },
+   {
+    "symbol": "TRGP",
+    "why": "gap 1.34% / 0.43 ATR"
+   },
+   {
+    "symbol": "CI",
+    "why": "gap 0.35% / 0.14 ATR"
+   },
+   {
+    "symbol": "TMUS",
+    "why": "gap 1.70% / 0.57 ATR"
+   },
+   {
+    "symbol": "PNW",
+    "why": "gap 0.90% / 0.43 ATR"
+   },
+   {
+    "symbol": "DLTR",
+    "why": "gap 1.46% / 0.41 ATR"
+   }
+  ],
+  "placed": []
+ },
+ "regime": "long",
+ "placed": [
+  {
+   "id": "tqqq-2026-12-18-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 24,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-18-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 24,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  }
+ ],
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }
