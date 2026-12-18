@@ -147,5 +147,94 @@
   "exits": [],
   "exit_filled": 0.0,
   "remaining": 0.0
+ },
+ {
+  "id": "orb-B-2026-12-18-TSLA",
+  "base": "orb-B-2026-12-18-TSLA",
+  "account": "B",
+  "arm": "orb",
+  "setup": "orb",
+  "symbol": "TSLA",
+  "side": "long",
+  "qty": 9,
+  "entry_type": "stop_limit",
+  "plan_entry": 391.29,
+  "limit_price": 392.338,
+  "stop": 380.81,
+  "target": 412.25,
+  "placed_day": "2026-12-18",
+  "placed_at": "10:25",
+  "cancel_at": "11:30",
+  "flat_by": "15:40",
+  "hold_days": 0,
+  "time_stop_days": 2,
+  "exit_mode": "flat",
+  "sector": "Consumer Durables",
+  "planned_risk": 94.32,
+  "features": {
+   "regime": "long",
+   "spy_or": "above",
+   "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 3 % (target first 0.3 % vs stop first 12.5 %).",
+   "tm_hist": {
+    "triggered": 32,
+    "target": 3,
+    "stop": 13,
+    "avg_R": 0.035
+   },
+   "risk": "PASS",
+   "news": [
+    "halt: Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
+   ],
+   "trigger": "9:50 AM",
+   "setups": null,
+   "v": "2.0"
+  },
+  "last_at_placement": 388.695,
+  "oco": null,
+  "m4": false,
+  "week_end": false,
+  "event_exempt": false,
+  "http": 200,
+  "status": "placed",
+  "broker_id": "bf00ff4a-8cfd-494d-953a-46eb3e3ab83d",
+  "message": null,
+  "sessions": [
+   "2026-12-18"
+  ],
+  "entry_status": "new",
+  "entry_filled": 0.0,
+  "entry_avg": null,
+  "filled_at": null,
+  "legs": [
+   {
+    "id": "64a4c1b1-0e50-4ceb-8570-fbbff880234a",
+    "type": "limit",
+    "side": "sell",
+    "status": "held",
+    "qty": 9.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": "412.25",
+    "tif": "day"
+   },
+   {
+    "id": "55aa652b-ea67-4534-bb62-a5d51e8da2f8",
+    "type": "stop",
+    "side": "sell",
+    "status": "held",
+    "qty": 9.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": "380.81",
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exits": [],
+  "exit_filled": 0.0,
+  "remaining": 0.0
  }
 ]
