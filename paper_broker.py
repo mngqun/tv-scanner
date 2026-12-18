@@ -1248,7 +1248,8 @@ def manage(day: str, st: dict, t: datetime, book: list):
             continue
         if rec.get("entry_filled"):
             for sib in book:
-                if sib is rec or sib.get("closed") or sib.get("oco") != rec["oco"] or sib.get("entry_filled"):
+                if sib is rec or sib.get("closed") or sib.get("oco") != rec["oco"] or sib.get("entry_filled") \
+                        or sib.get("base") == rec.get("base"):          # T1/T2 halves of the same item are not siblings
                     continue
                 if sib.get("entry_status") in OPEN_ST or "entry_status" not in sib:
                     ACCTS[sib["account"]].delete(f"/v2/orders/{sib['broker_id']}")
