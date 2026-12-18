@@ -10156,5 +10156,55 @@
   "mfe_R": 0.18,
   "mae_R": 1.15,
   "entry_through": true
+ },
+ {
+  "date": "2026-12-18",
+  "closed_day": "2026-12-18",
+  "account": "B",
+  "arm": "orb",
+  "setup": "orb",
+  "id": "orb-B-2026-12-18-TSLA",
+  "base": "orb-B-2026-12-18-TSLA",
+  "symbol": "TSLA",
+  "side": "long",
+  "qty": 9.0,
+  "entry_type": "stop_limit",
+  "plan_entry": 391.29,
+  "stop": 380.81,
+  "target": 412.25,
+  "avg_entry": 391.45,
+  "avg_exit": 388.5689,
+  "exit": "flat-by",
+  "pnl": -25.93,
+  "planned_risk": 94.32,
+  "R": -0.275,
+  "slippage_R": 0.015,
+  "filled_at": "2026-12-18T16:09:42.743064122Z",
+  "exited_at": "2026-12-18T20:41:22.234146495Z",
+  "hold_days": 0,
+  "sessions": 1,
+  "be_done": null,
+  "sector": "Consumer Durables",
+  "features": {
+   "regime": "long",
+   "spy_or": "above",
+   "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 3 % (target first 0.3 % vs stop first 12.5 %).",
+   "tm_hist": {
+    "triggered": 32,
+    "target": 3,
+    "stop": 13,
+    "avg_R": 0.035
+   },
+   "risk": "PASS",
+   "news": [
+    "halt: Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
+   ],
+   "trigger": "9:50 AM",
+   "setups": null,
+   "v": "2.0"
+  },
+  "mfe_R": 0.2,
+  "mae_R": 0.32,
+  "entry_through": true
  }
 ]
