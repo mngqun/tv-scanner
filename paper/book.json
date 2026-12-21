@@ -44,16 +44,16 @@
   "sessions": [
    "2026-12-21"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 22.0,
+  "entry_avg": 34.68,
+  "filled_at": "2026-12-21T14:38:39.687990628Z",
   "legs": [
    {
     "id": "3b0b6a8f-91b5-4955-a474-19649927752c",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 22.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -65,7 +65,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 22.0
  },
  {
   "id": "rulec-B-2026-12-21-GOOG",
@@ -112,16 +112,16 @@
   "sessions": [
    "2026-12-21"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 6.0,
+  "entry_avg": 290.3,
+  "filled_at": "2026-12-21T14:38:39.911491364Z",
   "legs": [
    {
     "id": "2acc0cd2-0c77-499c-825a-8a15380c0c83",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 6.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -133,7 +133,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 6.0
  },
  {
   "id": "m4-A-2026-12-21",
@@ -174,16 +174,16 @@
   "sessions": [
    "2026-12-21"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 46.0,
+  "entry_avg": 54.07,
+  "filled_at": "2026-12-21T14:39:03.988716332Z",
   "legs": [
    {
     "id": "a16fb0dd-f789-4ce5-a339-211efe9e4195",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 46.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -195,6 +195,6 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 46.0
  }
 ]
