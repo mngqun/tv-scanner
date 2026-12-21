@@ -559,9 +559,9 @@ def guard(account: str, arm: str, day: str, book: list, sym: str, sector: str | 
         cap = B_CAPS.get(arm, 4)
         if len(bases_today) >= cap:
             return f"{arm} cap {cap}/day reached"
-        other = next((r for r in book if r["account"] == "B" and r["arm"] != arm and is_open(r)
+        other = next((r for r in book if r["account"] == "B" and is_open(r)
                       and family(r["symbol"]) == family(sym)), None)
-        if other:
+        if other:       # any B arm, including the same one (e.g. Rule C shorting both GOOG and GOOGL)
             return f"same company already open on {other['arm']} ({other['symbol']})"
         return None
     bases_today = {r.get("oco") or r["base"] for r in today}       # an OCO pair is one entry
