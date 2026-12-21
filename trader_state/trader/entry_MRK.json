@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "MRK",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-21",
+  "status": "triggered",
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 135.73,
+  "level": 135.54,
+  "interval": "5m",
+  "opening_range": {
+    "high": 135.54,
+    "low": 134.77,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-21T15:23:52Z",
+  "reason": "the 9:55 bar closed above the range high"
+}
