@@ -31,7 +31,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -46,7 +47,9 @@
   "[B] cancel unfilled entry orb-B-2026-12-21-MSTR (filled 0.0)",
   "[B] close orb-B-2026-12-21-NET 12 (flat-by, day) -> 200",
   "[B] close orb-B-2026-12-21-NFLX 79 (flat-by, day) -> 200",
-  "[B] close orb-B-2026-12-21-GE 14 (flat-by, day) -> 200"
+  "[B] close orb-B-2026-12-21-GE 14 (flat-by, day) -> 200",
+  "[B] close rulec-B-2026-12-21-ASTS 22 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] close rulec-B-2026-12-21-GOOG 6 (close (market near the close; paper MOC unsupported), day) -> 200"
  ],
  "warnings": [
   {
@@ -499,5 +502,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2
 }
