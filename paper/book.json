@@ -159,7 +159,7 @@
     "id": "8188f541-1d54-4bc5-9d5c-4c143c3345ae",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 37.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -169,9 +169,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "3962bcd4-75b3-40bb-9060-a3aa9a98f5bb",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 37.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 37.0
+  "remaining": 37.0,
+  "exit_order_ids": [
+   "3962bcd4-75b3-40bb-9060-a3aa9a98f5bb"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-22 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 37,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "rulec-B-2026-12-22-GILD",
@@ -227,7 +254,7 @@
     "id": "4f500c6b-db1f-4d93-afa7-19b4bc1cdea2",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -237,9 +264,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "cab14316-3e4d-4a39-9352-f4f114dae8d7",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 12.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 12.0
+  "remaining": 12.0,
+  "exit_order_ids": [
+   "cab14316-3e4d-4a39-9352-f4f114dae8d7"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-22 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 12,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "tqqq-2026-12-22-pullback-t1",
