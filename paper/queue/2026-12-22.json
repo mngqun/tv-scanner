@@ -1,0 +1,8 @@
+[
+ {"id": "tqqq-2026-12-22-pullback", "oco": "tqqq-2026-12-22", "require_regime": "not_short",
+  "account": "A", "source": "tqqq", "setup": "pullback_long", "symbol": "TQQQ", "side": "long",
+  "qty": null, "risk_usd": 100, "entry_type": "limit", "limit_price": 50.10, "stop_price": null,
+  "plan_entry": 50.10, "stop_loss": 48.15, "take_profit": 52.05, "take_profit_2": 54.00,
+  "hold_days": 0, "time_stop_days": 2, "not_before": "09:35", "cancel_at": "11:30", "flat_by": "15:40",
+  "void_below": 49.13, "void_above": null}
+]
