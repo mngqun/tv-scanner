@@ -150,16 +150,16 @@
   "sessions": [
    "2026-12-22"
   ],
-  "entry_status": "partially_filled",
-  "entry_filled": 25.0,
+  "entry_status": "filled",
+  "entry_filled": 37.0,
   "entry_avg": 45.09,
-  "filled_at": "2026-12-22T14:38:08.859801451Z",
+  "filled_at": "2026-12-22T14:38:11.646157331Z",
   "legs": [
    {
     "id": "8188f541-1d54-4bc5-9d5c-4c143c3345ae",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 37.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -171,7 +171,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 25.0
+  "remaining": 37.0
  },
  {
   "id": "rulec-B-2026-12-22-GILD",
@@ -218,16 +218,16 @@
   "sessions": [
    "2026-12-22"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 12.0,
+  "entry_avg": 162.06,
+  "filled_at": "2026-12-22T14:38:12.194770911Z",
   "legs": [
    {
     "id": "4f500c6b-db1f-4d93-afa7-19b4bc1cdea2",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "new",
     "qty": 12.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -239,7 +239,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 12.0
  },
  {
   "id": "tqqq-2026-12-22-pullback-t1",
