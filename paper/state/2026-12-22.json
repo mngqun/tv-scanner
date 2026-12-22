@@ -3,8 +3,219 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
- "queue_done": [],
- "log": []
+ "queue_done": [
+  "tqqq-2026-12-22-pullback"
+ ],
+ "log": [
+  "[B] placed rulec short AMRZ x37 market stop 48.11 tgt None -> 200 ",
+  "[B] placed rulec short GILD x12 market stop 168.54 tgt None -> 200 ",
+  "[A] placed tqqq long TQQQ x25 limit stop 48.15 tgt 52.05 -> 200 ",
+  "[A] placed tqqq long TQQQ x26 limit stop 48.15 tgt 54.0 -> 200 ",
+  "[A] M4 m4-A-2026-12-21: OCO exit target 54.13 stop 46.01 -> 200"
+ ],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-22: The read operation timed out; 2026-12-21: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-22-AMRZ",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "AMRZ",
+   "side": "short",
+   "qty": 37,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "rulec-B-2026-12-22-GILD",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "GILD",
+   "side": "short",
+   "qty": 12,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-22-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 25,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-22-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 26,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "AMRZ",
+    "open": 45.42,
+    "prev_close": 43.34000015258789,
+    "atr": 1.3432,
+    "gap_pct": 4.8,
+    "gap_atr": 1.549,
+    "sector": "Non-Energy Minerals"
+   },
+   {
+    "symbol": "GILD",
+    "open": 160.605,
+    "prev_close": 155.66000366210938,
+    "atr": 3.9686,
+    "gap_pct": 3.18,
+    "gap_atr": 1.246,
+    "sector": "Health Technology"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "CSGP",
+    "why": "gap 1.33% / 0.29 ATR"
+   },
+   {
+    "symbol": "PAYX",
+    "why": "earnings"
+   },
+   {
+    "symbol": "TRI",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "PR",
+    "why": "atr/price"
+   },
+   {
+    "symbol": "OVV",
+    "why": "gap 1.94% / 0.58 ATR"
+   },
+   {
+    "symbol": "FANG",
+    "why": "gap 1.90% / 0.66 ATR"
+   },
+   {
+    "symbol": "KR",
+    "why": "gap 1.93% / 0.64 ATR"
+   },
+   {
+    "symbol": "DVN",
+    "why": "gap 1.76% / 0.67 ATR"
+   },
+   {
+    "symbol": "CF",
+    "why": "gap 2.06% / 0.63 ATR"
+   },
+   {
+    "symbol": "APA",
+    "why": "gap 1.92% / 0.48 ATR"
+   },
+   {
+    "symbol": "FLUT",
+    "why": "gap 1.74% / 0.40 ATR"
+   },
+   {
+    "symbol": "SHEL",
+    "why": "non-US (United Kingdom)"
+   },
+   {
+    "symbol": "ZTO",
+    "why": "non-US (China)"
+   },
+   {
+    "symbol": "DLTR",
+    "why": "gap 1.54% / 0.42 ATR"
+   },
+   {
+    "symbol": "YPF",
+    "why": "non-US (Argentina)"
+   },
+   {
+    "symbol": "CMCSA",
+    "why": "gap 1.63% / 0.44 ATR"
+   },
+   {
+    "symbol": "HIG",
+    "why": "gap 1.53% / 0.77 ATR"
+   },
+   {
+    "symbol": "BJ",
+    "why": "gap 2.63% / 0.96 ATR"
+   },
+   {
+    "symbol": "AR",
+    "why": "gap 1.60% / 0.47 ATR"
+   },
+   {
+    "symbol": "TOL",
+    "why": "gap 0.22% / 0.06 ATR"
+   },
+   {
+    "symbol": "MO",
+    "why": "gap 1.57% / 0.70 ATR"
+   },
+   {
+    "symbol": "ORLY",
+    "why": "gap 1.85% / 0.72 ATR"
+   },
+   {
+    "symbol": "PSX",
+    "why": "gap 1.21% / 0.43 ATR"
+   },
+   {
+    "symbol": "EXE",
+    "why": "gap 1.67% / 0.71 ATR"
+   },
+   {
+    "symbol": "MNST",
+    "why": "gap 1.47% / 0.54 ATR"
+   },
+   {
+    "symbol": "EXEL",
+    "why": "gap 0.72% / 0.29 ATR"
+   },
+   {
+    "symbol": "XOM",
+    "why": "gap 1.71% / 0.79 ATR"
+   },
+   {
+    "symbol": "NVS",
+    "why": "non-US (Switzerland)"
+   }
+  ],
+  "placed": [
+   "AMRZ",
+   "GILD"
+  ]
+ },
+ "regime": "long",
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }
