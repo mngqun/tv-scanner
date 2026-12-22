@@ -3,20 +3,20 @@
   "symbol": "V",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-07",
+  "date": "2026-12-22",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 437.61,
-  "level": 437.25,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 439.11,
+  "level": 438.88,
   "interval": "5m",
   "opening_range": {
-    "high": 437.25,
-    "low": 434.52,
+    "high": 438.88,
+    "low": 435.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T15:24:07Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-22T15:24:04Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

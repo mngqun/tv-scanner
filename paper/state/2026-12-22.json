@@ -6,7 +6,8 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [
   "tqqq-2026-12-22-pullback"
@@ -16,7 +17,10 @@
   "[B] placed rulec short GILD x12 market stop 168.54 tgt None -> 200 ",
   "[A] placed tqqq long TQQQ x25 limit stop 48.15 tgt 52.05 -> 200 ",
   "[A] placed tqqq long TQQQ x26 limit stop 48.15 tgt 54.0 -> 200 ",
-  "[A] M4 m4-A-2026-12-21: OCO exit target 54.13 stop 46.01 -> 200"
+  "[A] M4 m4-A-2026-12-21: OCO exit target 54.13 stop 46.01 -> 200",
+  "[B] placed orb long NVDA x36 stop_limit stop 135.05 tgt 138.95 -> 200 ",
+  "[B] placed orb long SNDK x57 limit stop 84.78 tgt 88.86 -> 200 ",
+  "[B] placed orb long V x11 limit stop 437.19 tgt 442.95 -> 200 "
  ],
  "warnings": [
   {
@@ -73,6 +77,42 @@
    "http": 200,
    "message": null,
    "placed_at": "09:38"
+  },
+  {
+   "id": "orb-B-2026-12-22-NVDA",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "NVDA",
+   "side": "long",
+   "qty": 36,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-22-SNDK",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNDK",
+   "side": "long",
+   "qty": 57,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-22-V",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "V",
+   "side": "long",
+   "qty": 11,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "rulec": {
@@ -219,5 +259,204 @@
  "regime": "long",
  "m4": {
   "skipped": "not the first session of the week"
+ },
+ "orb_short": {
+  "at": "10:22",
+  "skipped": "gate: SPY opening-range state inside"
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 100.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 728.9500122070312,
+   "or_low": 727.030029296875,
+   "last": 728.1599731445312,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 672,
+   "fetched": 672,
+   "unusable": 43,
+   "illiquid": 0,
+   "scanned": 629,
+   "candidates": 311,
+   "confirmed": 200,
+   "unconfirmed": 111,
+   "hits": 92
+  },
+  "plans": [
+   {
+    "symbol": "NVDA",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 136.35,
+    "stop": 135.05,
+    "target": 138.95,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 21.8 % vs stop first 70.8 %).",
+    "hist": {
+     "triggered": 26,
+     "target": 0,
+     "stop": 10,
+     "avg_R": -0.2
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "MSFT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 460.97,
+    "stop": 458.75,
+    "target": 465.41,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 23.2 % vs stop first 71.2 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 2,
+     "stop": 12,
+     "avg_R": -0.2
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?"
+    ],
+    "sector": "Technology Services",
+    "B_skip": "last 462.105 outside entry window (458.75..461.41)"
+   },
+   {
+    "symbol": "SNDK",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 86.14,
+    "stop": 84.78,
+    "target": 88.86,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 21.4 % vs stop first 73.6 %).",
+    "hist": {
+     "triggered": 25,
+     "target": 2,
+     "stop": 11,
+     "avg_R": -0.17
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "GOOG",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 284.45,
+    "stop": 283.46,
+    "target": 286.43,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 28.3 % vs stop first 71.6 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 4,
+     "stop": 16,
+     "avg_R": -0.069
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Char"
+    ],
+    "sector": "Technology Services",
+    "B_skip": "last 285.75 outside entry window (283.46..284.65)"
+   },
+   {
+    "symbol": "SHOP",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 174.93,
+    "stop": 172.77,
+    "target": 179.25,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 24.2 % vs stop first 59.7 %).",
+    "hist": {
+     "triggered": 38,
+     "target": 4,
+     "stop": 18,
+     "avg_R": -0.166
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Commercial Services",
+    "B_skip": "non-US (Canada)"
+   },
+   {
+    "symbol": "V",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 439.11,
+    "stop": 437.19,
+    "target": 442.95,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 25.7 % vs stop first 50.0 %).",
+    "hist": {
+     "triggered": 36,
+     "target": 4,
+     "stop": 6,
+     "avg_R": 0.325
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Finance"
+   },
+   {
+    "symbol": "XOM",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 158.94,
+    "stop": 158.32,
+    "target": 160.18,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 24.6 % vs stop first 69.5 %).",
+    "hist": {
+     "triggered": 37,
+     "target": 5,
+     "stop": 17,
+     "avg_R": -0.067
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Energy Minerals",
+    "B_skip": "last 159.17 outside entry window (158.32..159.06)"
+   },
+   {
+    "symbol": "IBM",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 282.17,
+    "stop": 280.5,
+    "target": 285.51,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 31.1 % vs stop first 62.2 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 8,
+     "stop": 15,
+     "avg_R": 0.141
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "last 283.16 outside entry window (280.5..282.50)"
+   }
+  ],
+  "news_status": 0
  }
 }

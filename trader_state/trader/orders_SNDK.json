@@ -1,30 +1,30 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-16T15:23:45Z",
+  "created_at": "2026-12-22T15:24:00Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (SNDK orb 2026-12-16)",
+  "source": "trader/plan.json (SNDK orb 2026-12-22)",
   "orders": [
     {
       "symbol": "SNDK",
       "side": "buy",
-      "qty": "25",
+      "qty": "58",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "90.18",
+      "limit_price": "86.14",
       "order_class": "bracket",
-      "take_profit_limit_price": "94.10",
-      "stop_loss_stop_price": "88.22",
-      "why": "opening-range breakout on SNDK: 25 shares, bound by your $50 max loss per trade (25 x 1.96 = $49 at the stop)",
+      "take_profit_limit_price": "88.86",
+      "stop_loss_stop_price": "84.78",
+      "why": "opening-range breakout on SNDK: 58 shares, bound by your position cap (58 x 1.36 = $78.88 at the stop)",
       "plan": {
-        "entry": 90.18,
-        "stop": 88.22,
-        "target": 94.1,
-        "risk_per_share": 1.96,
-        "max_loss": 49.0,
+        "entry": 86.14,
+        "stop": 84.78,
+        "target": 88.86,
+        "risk_per_share": 1.36,
+        "max_loss": 78.88,
         "setup": "orb",
-        "entry_time": "10:05 AM",
+        "entry_time": "10:00 AM",
         "flat_by": "15:40"
       }
     }

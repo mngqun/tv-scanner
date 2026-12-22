@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "IBM",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-22",
+  "status": "triggered",
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 282.17,
+  "level": 281.99,
+  "interval": "5m",
+  "opening_range": {
+    "high": 281.99,
+    "low": 279.01,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-22T15:24:07Z",
+  "reason": "the 10:10 bar closed above the range high"
+}
