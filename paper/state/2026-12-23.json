@@ -3,8 +3,228 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
- "queue_done": [],
- "log": []
+ "queue_done": [
+  "tqqq-2026-12-23-pullback"
+ ],
+ "log": [
+  "[B] placed rulec short AMRZ x37 market stop 48.51 tgt None -> 200 ",
+  "[B] placed rulec short BJ x19 market stop 102.31 tgt None -> 200 ",
+  "[A] placed tqqq long TQQQ x12 limit stop 48.05 tgt 51.95 -> 200 ",
+  "[A] placed tqqq long TQQQ x13 limit stop 48.05 tgt 53.9 -> 200 "
+ ],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-23: The read operation timed out; 2026-12-21: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-23-AMRZ",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "AMRZ",
+   "side": "short",
+   "qty": 37,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "rulec-B-2026-12-23-BJ",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "BJ",
+   "side": "short",
+   "qty": 19,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-23-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 12,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-23-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 13,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "AMRZ",
+    "open": 45.82,
+    "prev_close": 43.34000015258789,
+    "atr": 1.3432,
+    "gap_pct": 5.72,
+    "gap_atr": 1.846,
+    "sector": "Non-Energy Minerals"
+   },
+   {
+    "symbol": "BJ",
+    "open": 97.19,
+    "prev_close": 93.54000091552734,
+    "atr": 2.562,
+    "gap_pct": 3.9,
+    "gap_atr": 1.425,
+    "sector": "Retail Trade"
+   },
+   {
+    "symbol": "HCA",
+    "open": 507.55,
+    "prev_close": 492.42999267578125,
+    "atr": 12.8986,
+    "gap_pct": 3.07,
+    "gap_atr": 1.172,
+    "sector": "Health Services"
+   },
+   {
+    "symbol": "RRC",
+    "open": 47.1,
+    "prev_close": 45.5,
+    "atr": 1.4,
+    "gap_pct": 3.52,
+    "gap_atr": 1.143,
+    "sector": "Energy Minerals"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "PCOR",
+    "why": "gap 0.91% / 0.27 ATR"
+   },
+   {
+    "symbol": "TECK",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap -2.17% / -0.48 ATR"
+   },
+   {
+    "symbol": "SPCX",
+    "why": "gap 1.46% / 0.34 ATR"
+   },
+   {
+    "symbol": "UAL",
+    "why": "gap 0.33% / 0.08 ATR"
+   },
+   {
+    "symbol": "ANT",
+    "why": "gap -5.38% / -0.68 ATR"
+   },
+   {
+    "symbol": "DAL",
+    "why": "gap 1.61% / 0.47 ATR"
+   },
+   {
+    "symbol": "ZBH",
+    "why": "gap 1.92% / 0.76 ATR"
+   },
+   {
+    "symbol": "SMMT",
+    "why": "gap 2.47% / 0.28 ATR"
+   },
+   {
+    "symbol": "MLM",
+    "why": "gap 1.16% / 0.40 ATR"
+   },
+   {
+    "symbol": "LUV",
+    "why": "gap -0.50% / -0.12 ATR"
+   },
+   {
+    "symbol": "VIK",
+    "why": "non-US (Bermuda)"
+   },
+   {
+    "symbol": "AHR",
+    "why": "gap 2.06% / 0.93 ATR"
+   },
+   {
+    "symbol": "STLD",
+    "why": "gap 1.50% / 0.41 ATR"
+   },
+   {
+    "symbol": "PAYX",
+    "why": "gap 2.39% / 0.86 ATR"
+   },
+   {
+    "symbol": "BWXT",
+    "why": "gap 1.29% / 0.39 ATR"
+   },
+   {
+    "symbol": "LDOS",
+    "why": "gap 1.46% / 0.42 ATR"
+   },
+   {
+    "symbol": "BIP",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "PUK",
+    "why": "non-US (Hong Kong)"
+   },
+   {
+    "symbol": "RCL",
+    "why": "gap -2.23% / -0.65 ATR"
+   },
+   {
+    "symbol": "DB",
+    "why": "non-US (Germany)"
+   },
+   {
+    "symbol": "FMS",
+    "why": "non-US (Germany)"
+   },
+   {
+    "symbol": "HSBC",
+    "why": "non-US (United Kingdom)"
+   },
+   {
+    "symbol": "STZ",
+    "why": "gap 1.05% / 0.41 ATR"
+   },
+   {
+    "symbol": "MKC",
+    "why": "gap 2.92% / 0.89 ATR"
+   },
+   {
+    "symbol": "INCY",
+    "why": "gap -1.08% / -0.32 ATR"
+   }
+  ],
+  "placed": [
+   "AMRZ",
+   "BJ"
+  ]
+ },
+ "regime": "long",
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }
