@@ -35,7 +35,8 @@
   "15:37",
   "15:41",
   "15:47",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [
   "tqqq-2026-12-23-pullback"
@@ -60,7 +61,8 @@
   "[B] close rulec-B-2026-12-23-AMRZ 37 (close (market near the close; paper MOC unsupported), day) -> 200",
   "[B] close rulec-B-2026-12-23-BJ 19 (close (market near the close; paper MOC unsupported), day) -> 200",
   "[B] reconcile AMRZ: close-out in progress, skipped",
-  "[B] reconcile BJ: close-out in progress, skipped"
+  "[B] reconcile BJ: close-out in progress, skipped",
+  "ledger 2026-12-23: 3 legs closed, 5 unfilled, 1 still open"
  ],
  "warnings": [
   {
@@ -526,5 +528,178 @@
   ],
   "news_status": 0
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-23",
+   "closed_day": "2026-12-23",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-23-AMRZ",
+   "base": "rulec-B-2026-12-23-AMRZ",
+   "symbol": "AMRZ",
+   "side": "short",
+   "qty": 37.0,
+   "entry_type": "market",
+   "plan_entry": 45.82,
+   "stop": 48.51,
+   "target": null,
+   "avg_entry": 45.52,
+   "avg_exit": 45.73,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": -7.77,
+   "planned_risk": 99.53,
+   "R": -0.078,
+   "slippage_R": 0.112,
+   "filled_at": "2026-12-23T14:38:10.080617797Z",
+   "exited_at": "2026-12-23T20:47:17.982104864Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Non-Energy Minerals",
+   "features": {
+    "symbol": "AMRZ",
+    "open": 45.82,
+    "prev_close": 43.34000015258789,
+    "atr": 1.3432,
+    "gap_pct": 5.72,
+    "gap_atr": 1.846,
+    "sector": "Non-Energy Minerals",
+    "v": "2.0"
+   },
+   "rule_R": 0.034,
+   "mfe_R": 0.04,
+   "mae_R": 0.16,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-23",
+   "closed_day": "2026-12-23",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-23-BJ",
+   "base": "rulec-B-2026-12-23-BJ",
+   "symbol": "BJ",
+   "side": "short",
+   "qty": 19.0,
+   "entry_type": "market",
+   "plan_entry": 97.19,
+   "stop": 102.31,
+   "target": null,
+   "avg_entry": 97.12,
+   "avg_exit": 96.05,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": 20.33,
+   "planned_risk": 97.28,
+   "R": 0.209,
+   "slippage_R": 0.014,
+   "filled_at": "2026-12-23T14:38:09.615485135Z",
+   "exited_at": "2026-12-23T20:47:17.849972956Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Retail Trade",
+   "features": {
+    "symbol": "BJ",
+    "open": 97.19,
+    "prev_close": 93.54000091552734,
+    "atr": 2.562,
+    "gap_pct": 3.9,
+    "gap_atr": 1.425,
+    "sector": "Retail Trade",
+    "v": "2.0"
+   },
+   "rule_R": 0.222,
+   "mfe_R": 0.25,
+   "mae_R": 0.04,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-23",
+   "closed_day": "2026-12-23",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-23-AVGO",
+   "base": "orb-B-2026-12-23-AVGO",
+   "symbol": "AVGO",
+   "side": "long",
+   "qty": 7.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 396.62,
+   "stop": 389.99,
+   "target": 409.88,
+   "avg_entry": 396.65,
+   "avg_exit": 398.92,
+   "exit": "flat-by",
+   "pnl": 15.89,
+   "planned_risk": 46.41,
+   "R": 0.342,
+   "slippage_R": 0.005,
+   "filled_at": "2026-12-23T15:28:39.840255336Z",
+   "exited_at": "2026-12-23T20:41:44.089517156Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Electronic Technology",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 15 % (target first 8.5 % vs stop first 46.7 %).",
+    "tm_hist": {
+     "triggered": 32,
+     "target": 6,
+     "stop": 12,
+     "avg_R": 0.043
+    },
+    "risk": "PASS",
+    "news": [],
+    "trigger": "10:00 AM",
+    "setups": null,
+    "v": "2.0"
+   },
+   "mfe_R": 0.49,
+   "mae_R": 0.45,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "tqqq-2026-12-23-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "status": "canceled"
+  },
+  {
+   "id": "tqqq-2026-12-23-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-23-MU",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "MU",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-23-AMD",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "AMD",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-23-SNDK",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNDK",
+   "status": "canceled"
+  }
+ ]
 }
