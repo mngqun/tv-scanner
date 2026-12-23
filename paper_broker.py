@@ -1362,6 +1362,18 @@ def reconcile(day: str, st: dict, t: datetime, book: list):
             sym = p["symbol"]
             q = abs(float(p["qty"]))
             actual = q if p.get("side", "long") == "long" else -q
+            mine = [r for r in book if r["account"] == an and r["symbol"] == sym and not r.get("closed")]
+            for r in mine:
+                try:
+                    refresh(r)
+                except Exception:  # noqa: BLE001
+                    pass
+            if any(x["status"] in OPEN_ST and x["type"] == "market" for r in mine for x in r.get("exits", [])):
+                # a close-out is still working (e.g. the Rule C market cover part-filled): never trade against it.
+                # 22 Dec AMRZ: cover 34/37 filled at 15:47, reconcile counted the record as still short 37 and
+                # sold 34 more; the 15:52 pass bought them back.
+                log(f"[{an}] reconcile {sym}: close-out in progress, skipped")
+                continue
             expect = sum(sgn(r["side"]) * (r.get("remaining") or 0) for r in book
                          if r["account"] == an and r["symbol"] == sym and not r.get("closed")
                          and (r["hold_days"] > 0 or r["exit_mode"] == "moc"))
