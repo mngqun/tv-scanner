@@ -175,18 +175,18 @@
     "id": "f3c92979-489c-4f2b-885b-eeb14e155a53",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 37.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 37.0,
+    "avg": 45.73,
+    "filled_at": "2026-12-23T20:47:17.982104864Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 37.0,
+  "exit_filled": 37.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "f3c92979-489c-4f2b-885b-eeb14e155a53"
   ],
@@ -199,7 +199,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "rulec-B-2026-12-23-BJ",
@@ -270,18 +271,18 @@
     "id": "9a4487e1-ebd9-4399-85db-adb3da5a838d",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 19.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 19.0,
+    "avg": 96.05,
+    "filled_at": "2026-12-23T20:47:17.849972956Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 19.0,
+  "exit_filled": 19.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "9a4487e1-ebd9-4399-85db-adb3da5a838d"
   ],
@@ -294,7 +295,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "tqqq-2026-12-23-pullback-t1",
