@@ -546,7 +546,7 @@
     "id": "7b4eb2c7-8154-4de9-94dd-4ce3359e1c5a",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 7.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -559,7 +559,7 @@
     "id": "1fe147a7-e221-436a-8424-f86ab6ce7473",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 7.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -569,9 +569,37 @@
     "tif": "day"
    }
   ],
-  "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 7.0
+  "exits": [
+   {
+    "id": "3fc14bdd-e9fd-4e84-b244-e80fdf53322d",
+    "type": "market",
+    "side": "sell",
+    "status": "filled",
+    "qty": 7.0,
+    "filled_qty": 7.0,
+    "avg": 398.92,
+    "filled_at": "2026-12-23T20:41:44.089517156Z",
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exit_filled": 7.0,
+  "remaining": 0.0,
+  "exit_order_ids": [
+   "3fc14bdd-e9fd-4e84-b244-e80fdf53322d"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-23 15:41",
+    "what": "close (flat-by) day",
+    "qty": 7,
+    "http": 200,
+    "msg": null
+   }
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-23-AMD",
