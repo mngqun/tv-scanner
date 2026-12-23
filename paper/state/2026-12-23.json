@@ -6,7 +6,8 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [
   "tqqq-2026-12-23-pullback"
@@ -15,7 +16,13 @@
   "[B] placed rulec short AMRZ x37 market stop 48.51 tgt None -> 200 ",
   "[B] placed rulec short BJ x19 market stop 102.31 tgt None -> 200 ",
   "[A] placed tqqq long TQQQ x12 limit stop 48.05 tgt 51.95 -> 200 ",
-  "[A] placed tqqq long TQQQ x13 limit stop 48.05 tgt 53.9 -> 200 "
+  "[A] placed tqqq long TQQQ x13 limit stop 48.05 tgt 53.9 -> 200 ",
+  "[B] placed orb long MU x4 stop_limit stop 764.49 tgt 800.19 -> 200 ",
+  "[B] placed orb long AVGO x7 stop_limit stop 389.99 tgt 409.88 -> 200 ",
+  "[B] placed orb long AMD x8 stop_limit stop 473.26 tgt 490.96 -> 200 ",
+  "[B] placed orb long SNDK x55 stop_limit stop 85.02 tgt 87.72 -> 200 ",
+  "orb INTC: B skipped (orb cap 4/day reached)",
+  "orb CSCO: B skipped (orb cap 4/day reached)"
  ],
  "warnings": [
   {
@@ -72,6 +79,54 @@
    "http": 200,
    "message": null,
    "placed_at": "09:38"
+  },
+  {
+   "id": "orb-B-2026-12-23-MU",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "MU",
+   "side": "long",
+   "qty": 4,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-23-AVGO",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "AVGO",
+   "side": "long",
+   "qty": 7,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-23-AMD",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "AMD",
+   "side": "long",
+   "qty": 8,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-23-SNDK",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "SNDK",
+   "side": "long",
+   "qty": 55,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "rulec": {
@@ -228,5 +283,209 @@
  "regime": "long",
  "m4": {
   "skipped": "not the first session of the week"
+ },
+ "orb_short": {
+  "at": "10:22",
+  "skipped": "gate: SPY opening-range state inside"
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 50.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 731.5700073242188,
+   "or_low": 726.9400024414062,
+   "last": 728.5800170898438,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 668,
+   "fetched": 668,
+   "unusable": 36,
+   "illiquid": 0,
+   "scanned": 632,
+   "candidates": 361,
+   "confirmed": 200,
+   "unconfirmed": 161,
+   "hits": 115
+  },
+  "plans": [
+   {
+    "symbol": "MU",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 776.39,
+    "stop": 764.49,
+    "target": 800.19,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 23.5 % vs stop first 62.7 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 5,
+     "stop": 11,
+     "avg_R": 0.077
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Navitas Semiconductor Just Gained 18% in a Month: Take Profits, or Buy More?"
+    ],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "ANT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 147.24,
+    "stop": 143.15,
+    "target": 155.42,
+    "verdict": "Leans toward the target: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 41 % (target first 32.0 % vs stop first 46.2 %).",
+    "hist": {
+     "triggered": 15,
+     "target": 3,
+     "stop": 6,
+     "avg_R": 0.161
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla "
+    ],
+    "sector": "Technology Services",
+    "B_skip": "last 151.42 outside entry window (143.15..148.06)"
+   },
+   {
+    "symbol": "SPCX",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 156.02,
+    "stop": 153.45,
+    "target": 161.16,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 15.1 % vs stop first 51.0 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 3,
+     "stop": 14,
+     "avg_R": -0.1
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gai"
+    ],
+    "sector": "Communications",
+    "B_skip": "last 157.57 outside entry window (153.45..156.53)"
+   },
+   {
+    "symbol": "AVGO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 396.62,
+    "stop": 389.99,
+    "target": 409.88,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 15 % (target first 8.5 % vs stop first 46.7 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 6,
+     "stop": 12,
+     "avg_R": 0.043
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "AMD",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 479.16,
+    "stop": 473.26,
+    "target": 490.96,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 27.8 % vs stop first 64.0 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 6,
+     "stop": 14,
+     "avg_R": 0.149
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be "
+    ],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "SNDK",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 85.92,
+    "stop": 85.02,
+    "target": 87.72,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 28.3 % vs stop first 71.6 %).",
+    "hist": {
+     "triggered": 27,
+     "target": 3,
+     "stop": 12,
+     "avg_R": -0.121
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "INTC",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 56.65,
+    "stop": 55.79,
+    "target": 58.37,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 22.2 % vs stop first 64.1 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 5,
+     "stop": 17,
+     "avg_R": -0.15
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal"
+    ],
+    "sector": "Electronic Technology",
+    "B_skip": "orb cap 4/day reached"
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 132.09,
+    "stop": 130.9,
+    "target": 134.47,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 24.0 % vs stop first 50.1 %).",
+    "hist": {
+     "triggered": 37,
+     "target": 10,
+     "stop": 10,
+     "avg_R": 0.307
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "orb cap 4/day reached"
+   }
+  ],
+  "news_status": 0
  }
 }

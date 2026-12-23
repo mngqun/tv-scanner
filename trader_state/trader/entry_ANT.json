@@ -3,20 +3,20 @@
   "symbol": "ANT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-18",
+  "date": "2026-12-23",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 141.07,
-  "level": 140.58,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 147.24,
+  "level": 145.85,
   "interval": "5m",
   "opening_range": {
-    "high": 140.58,
-    "low": 136.1,
+    "high": 145.85,
+    "low": 140.45,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T15:24:08Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-23T15:24:10Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

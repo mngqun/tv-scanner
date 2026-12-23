@@ -3,20 +3,20 @@
   "symbol": "AMD",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-17",
+  "date": "2026-12-23",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 485.43,
-  "level": 484.79,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 479.16,
+  "level": 479.13,
   "interval": "5m",
   "opening_range": {
-    "high": 484.79,
-    "low": 471.96,
+    "high": 479.13,
+    "low": 467.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:23:48Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-23T15:24:14Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

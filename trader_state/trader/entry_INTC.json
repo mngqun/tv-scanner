@@ -3,20 +3,20 @@
   "symbol": "INTC",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-14",
+  "date": "2026-12-23",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 55.21,
-  "level": 54.9,
+  "price": 56.65,
+  "level": 56.22,
   "interval": "5m",
   "opening_range": {
-    "high": 54.9,
-    "low": 53.9,
+    "high": 56.22,
+    "low": 55.36,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T15:24:03Z",
+  "checked_at": "2026-12-23T15:24:16Z",
   "reason": "the 9:45 bar closed above the range high"
 }
