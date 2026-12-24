@@ -16,7 +16,8 @@
   "11:52",
   "12:07",
   "12:22",
-  "12:37"
+  "12:37",
+  "12:41"
  ],
  "queue_done": [],
  "log": [
@@ -25,7 +26,9 @@
   "[B] placed orb long INTC x85 stop_limit stop 57.55 tgt 59.38 -> 200 ",
   "[B] placed orb long CSCO x37 limit stop 131.99 tgt 135.32 -> 200 ",
   "orb PLTR: B skipped (orb cap 4/day reached)",
-  "[B] cancel unfilled entry orb-B-2026-12-24-INTC (filled 0.0)"
+  "[B] cancel unfilled entry orb-B-2026-12-24-INTC (filled 0.0)",
+  "[B] close orb-B-2026-12-24-NVDA 34 (flat-by, day) -> 200",
+  "[B] close orb-B-2026-12-24-CSCO 37 (flat-by, day) -> 200"
  ],
  "warnings": [
   {
@@ -414,5 +417,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }

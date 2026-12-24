@@ -168,7 +168,7 @@
     "id": "e9e53c5e-4b92-409d-9fda-971e4942e402",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 34.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -181,7 +181,7 @@
     "id": "9556ca33-f81b-4593-8d6b-6bac0ccfdddb",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 34.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -191,9 +191,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "b1396c57-265a-450b-8a8b-ff5c8009a7cb",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 34.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 34.0
+  "remaining": 34.0,
+  "exit_order_ids": [
+   "b1396c57-265a-450b-8a8b-ff5c8009a7cb"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-24 12:41",
+    "what": "close (flat-by) day",
+    "qty": 34,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-24-AMD",
@@ -432,7 +459,7 @@
     "id": "fd41f557-c887-4f39-aef0-ccb915320501",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 37.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -445,7 +472,7 @@
     "id": "11c642d2-b965-40e6-b126-d080295034f6",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 37.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -455,8 +482,35 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "80051744-ec93-44b9-90cd-00fdfb69e50f",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 37.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 37.0
+  "remaining": 37.0,
+  "exit_order_ids": [
+   "80051744-ec93-44b9-90cd-00fdfb69e50f"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-24 12:41",
+    "what": "close (flat-by) day",
+    "qty": 37,
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]
