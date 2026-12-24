@@ -1,31 +1,31 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-10-30T14:24:02Z",
+  "created_at": "2026-12-24T15:24:06Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (ORCL orb 2026-10-30)",
+  "source": "trader/plan.json (ORCL orb 2026-12-24)",
   "orders": [
     {
       "symbol": "ORCL",
       "side": "buy",
-      "qty": "27",
+      "qty": "41",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "134.65",
+      "limit_price": "120.67",
       "order_class": "bracket",
-      "take_profit_limit_price": "138.31",
-      "stop_loss_stop_price": "132.82",
-      "why": "opening-range breakout on ORCL: 27 shares, bound by your $50 max loss per trade (27 x 1.83 = $49.41 at the stop)",
+      "take_profit_limit_price": "122.55",
+      "stop_loss_stop_price": "119.73",
+      "why": "opening-range breakout on ORCL: 41 shares, bound by your position cap (41 x 0.94 = $38.54 at the stop)",
       "plan": {
-        "entry": 134.65,
-        "stop": 132.82,
-        "target": 138.31,
-        "risk_per_share": 1.83,
-        "max_loss": 49.41,
+        "entry": 120.67,
+        "stop": 119.73,
+        "target": 122.55,
+        "risk_per_share": 0.94,
+        "max_loss": 38.54,
         "setup": "orb",
-        "entry_time": "9:50 AM",
-        "flat_by": "15:55"
+        "entry_time": "9:55 AM",
+        "flat_by": "12:40"
       }
     }
   ]

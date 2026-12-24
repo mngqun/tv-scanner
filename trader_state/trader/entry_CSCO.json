@@ -3,20 +3,20 @@
   "symbol": "CSCO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 132.09,
-  "level": 131.91,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 133.1,
+  "level": 132.62,
   "interval": "5m",
   "opening_range": {
-    "high": 131.91,
-    "low": 129.9,
+    "high": 132.62,
+    "low": 131.36,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T15:24:17Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-24T15:24:07Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

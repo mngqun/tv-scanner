@@ -1,10 +1,10 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-14T15:24:06Z",
+  "created_at": "2026-12-24T15:24:09Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (TSM orb 2026-12-14)",
+  "source": "trader/plan.json (TSM orb 2026-12-24)",
   "orders": [
     {
       "symbol": "TSM",
@@ -12,20 +12,20 @@
       "qty": "14",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "334.54",
+      "limit_price": "352.62",
       "order_class": "bracket",
-      "take_profit_limit_price": "339.72",
-      "stop_loss_stop_price": "331.95",
-      "why": "opening-range breakout on TSM: 14 shares, bound by your position cap (14 x 2.59 = $36.26 at the stop)",
+      "take_profit_limit_price": "355.72",
+      "stop_loss_stop_price": "351.07",
+      "why": "opening-range breakout on TSM: 14 shares, bound by your position cap (14 x 1.55 = $21.70 at the stop)",
       "plan": {
-        "entry": 334.54,
-        "stop": 331.95,
-        "target": 339.72,
-        "risk_per_share": 2.59,
-        "max_loss": 36.26,
+        "entry": 352.62,
+        "stop": 351.07,
+        "target": 355.72,
+        "risk_per_share": 1.55,
+        "max_loss": 21.7,
         "setup": "orb",
-        "entry_time": "9:50 AM",
-        "flat_by": "15:40"
+        "entry_time": "10:00 AM",
+        "flat_by": "12:40"
       }
     }
   ]

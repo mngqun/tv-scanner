@@ -1,31 +1,31 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-17T15:23:48Z",
+  "created_at": "2026-12-24T15:24:04Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (AAPL orb 2026-12-17)",
+  "source": "trader/plan.json (AAPL orb 2026-12-24)",
   "orders": [
     {
       "symbol": "AAPL",
       "side": "buy",
-      "qty": "15",
+      "qty": "14",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "327.38",
+      "limit_price": "343.89",
       "order_class": "bracket",
-      "take_profit_limit_price": "329.86",
-      "stop_loss_stop_price": "326.14",
-      "why": "opening-range breakout on AAPL: 15 shares, bound by your position cap (15 x 1.24 = $18.60 at the stop)",
+      "take_profit_limit_price": "345.25",
+      "stop_loss_stop_price": "343.21",
+      "why": "opening-range breakout on AAPL: 14 shares, bound by your position cap (14 x 0.68 = $9.52 at the stop)",
       "plan": {
-        "entry": 327.38,
-        "stop": 326.14,
-        "target": 329.86,
-        "risk_per_share": 1.24,
-        "max_loss": 18.6,
+        "entry": 343.89,
+        "stop": 343.21,
+        "target": 345.25,
+        "risk_per_share": 0.68,
+        "max_loss": 9.52,
         "setup": "orb",
-        "entry_time": "10:05 AM",
-        "flat_by": "15:40"
+        "entry_time": "10:00 AM",
+        "flat_by": "12:40"
       }
     }
   ]
