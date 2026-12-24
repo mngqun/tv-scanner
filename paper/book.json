@@ -159,16 +159,16 @@
   "sessions": [
    "2026-12-24"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 34.0,
+  "entry_avg": 143.228824,
+  "filled_at": "2026-12-24T16:28:08.5254878Z",
   "legs": [
    {
     "id": "e9e53c5e-4b92-409d-9fda-971e4942e402",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 34.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -193,7 +193,7 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 34.0
  },
  {
   "id": "orb-B-2026-12-24-AMD",
@@ -333,7 +333,7 @@
   "sessions": [
    "2026-12-24"
   ],
-  "entry_status": "new",
+  "entry_status": "canceled",
   "entry_filled": 0.0,
   "entry_avg": null,
   "filled_at": null,
@@ -342,7 +342,7 @@
     "id": "e2494021-c717-4307-b4d9-308cda64f19f",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 85.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -355,7 +355,7 @@
     "id": "be159927-c79a-447f-b3ae-d0fef85a3ced",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 85.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -367,7 +367,9 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 0.0,
+  "cancelled_unfilled": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-24-CSCO",
