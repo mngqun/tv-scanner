@@ -3,8 +3,146 @@
  "close": "13:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-24: The read operation timed out; 2026-12-23: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "HOOD",
+    "why": "gap 4.49% / 0.94 ATR"
+   },
+   {
+    "symbol": "MSTR",
+    "why": "gap 3.95% / 0.52 ATR"
+   },
+   {
+    "symbol": "TPR",
+    "why": "gap 1.64% / 0.48 ATR"
+   },
+   {
+    "symbol": "CRCL",
+    "why": "gap 3.35% / 0.54 ATR"
+   },
+   {
+    "symbol": "BSY",
+    "why": "gap 0.52% / 0.16 ATR"
+   },
+   {
+    "symbol": "COIN",
+    "why": "gap 3.03% / 0.47 ATR"
+   },
+   {
+    "symbol": "WMG",
+    "why": "gap 0.97% / 0.42 ATR"
+   },
+   {
+    "symbol": "HNGE",
+    "why": "gap 0.72% / 0.22 ATR"
+   },
+   {
+    "symbol": "PCOR",
+    "why": "gap 0.31% / 0.10 ATR"
+   },
+   {
+    "symbol": "RBLX",
+    "why": "gap 1.30% / 0.24 ATR"
+   },
+   {
+    "symbol": "GEN",
+    "why": "gap 0.68% / 0.21 ATR"
+   },
+   {
+    "symbol": "ASTS",
+    "why": "gap -0.11% / -0.01 ATR"
+   },
+   {
+    "symbol": "AU",
+    "why": "gap 0.74% / 0.20 ATR"
+   },
+   {
+    "symbol": "TPG",
+    "why": "gap 1.01% / 0.23 ATR"
+   },
+   {
+    "symbol": "ORCL",
+    "why": "gap 1.38% / 0.26 ATR"
+   },
+   {
+    "symbol": "GWRE",
+    "why": "gap -1.75% / -0.36 ATR"
+   },
+   {
+    "symbol": "EQH",
+    "why": "gap 0.58% / 0.17 ATR"
+   },
+   {
+    "symbol": "APP",
+    "why": "gap 1.02% / 0.20 ATR"
+   },
+   {
+    "symbol": "ANT",
+    "why": "gap 1.30% / 0.16 ATR"
+   },
+   {
+    "symbol": "WDAY",
+    "why": "gap 0.41% / 0.12 ATR"
+   },
+   {
+    "symbol": "FOX",
+    "why": "gap 0.29% / 0.11 ATR"
+   },
+   {
+    "symbol": "TSLA",
+    "why": "gap 1.26% / 0.28 ATR"
+   },
+   {
+    "symbol": "ENTG",
+    "why": "gap -1.18% / -0.16 ATR"
+   },
+   {
+    "symbol": "JD",
+    "why": "non-US (China)"
+   },
+   {
+    "symbol": "CRBG",
+    "why": "gap -0.02% / -0.00 ATR"
+   },
+   {
+    "symbol": "TWLO",
+    "why": "gap 0.82% / 0.17 ATR"
+   },
+   {
+    "symbol": "PS",
+    "why": "gap 0.36% / 0.06 ATR"
+   },
+   {
+    "symbol": "CHTR",
+    "why": "gap 0.27% / 0.05 ATR"
+   },
+   {
+    "symbol": "GDDY",
+    "why": "gap 1.24% / 0.32 ATR"
+   },
+   {
+    "symbol": "GFI",
+    "why": "non-US (South Africa)"
+   }
+  ],
+  "placed": []
+ },
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }
