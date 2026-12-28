@@ -6,7 +6,8 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [
   "tqqq-2026-12-28-pullback"
@@ -14,7 +15,11 @@
  "log": [
   "[A] placed tqqq long TQQQ x27 limit stop 49.63 tgt 53.27 -> 200 ",
   "[A] placed tqqq long TQQQ x27 limit stop 49.63 tgt 55.09 -> 200 ",
-  "[A] placed m4 long TQQQ x47 limit stop 44.91 tgt None -> 200 "
+  "[A] placed m4 long TQQQ x47 limit stop 44.91 tgt None -> 200 ",
+  "[B] placed orb long NVDA x35 limit stop 138.62 tgt 142.13 -> 200 ",
+  "[B] placed orb long META x6 stop_limit stop 725.46 tgt 740.49 -> 200 ",
+  "[B] placed orb long INTC x87 stop_limit stop 56.5 tgt 58.84 -> 200 ",
+  "[B] placed orb long BRK.B x8 stop_limit stop 589.43 tgt 595.19 -> 200 "
  ],
  "warnings": [
   {
@@ -115,6 +120,54 @@
    "http": 200,
    "message": null,
    "placed_at": "09:38"
+  },
+  {
+   "id": "orb-B-2026-12-28-NVDA",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "NVDA",
+   "side": "long",
+   "qty": 35,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-28-META",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "META",
+   "side": "long",
+   "qty": 6,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-28-INTC",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "INTC",
+   "side": "long",
+   "qty": 87,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-28-BRK.B",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "BRK.B",
+   "side": "long",
+   "qty": 8,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "m4": {
@@ -123,5 +176,202 @@
   "limit": 52.83,
   "qty": 47,
   "last": 53.005
+ },
+ "orb_short": {
+  "at": "10:22",
+  "skipped": "gate: SPY opening-range state inside"
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 100.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 737.3400268554688,
+   "or_low": 734.780029296875,
+   "last": 737.3300170898438,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 640,
+   "fetched": 640,
+   "unusable": 46,
+   "illiquid": 0,
+   "scanned": 594,
+   "candidates": 386,
+   "confirmed": 200,
+   "unconfirmed": 186,
+   "hits": 107
+  },
+  "plans": [
+   {
+    "symbol": "NVDA",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 139.79,
+    "stop": 138.62,
+    "target": 142.13,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 23.5 % vs stop first 72.8 %).",
+    "hist": {
+     "triggered": 27,
+     "target": 1,
+     "stop": 10,
+     "avg_R": -0.119
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "MU",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 740.0,
+    "stop": 731.91,
+    "target": 756.18,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.5 % vs stop first 69.2 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 5,
+     "stop": 12,
+     "avg_R": 0.032
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "last 742.5 outside entry window (731.91..741.62)"
+   },
+   {
+    "symbol": "AMZN",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 273.61,
+    "stop": 272.6,
+    "target": 275.63,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.9 % vs stop first 71.0 %).",
+    "hist": {
+     "triggered": 34,
+     "target": 6,
+     "stop": 19,
+     "avg_R": -0.047
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+     "deal: Anterix Grows Its Spectrum Deal Pipeline to 16"
+    ],
+    "sector": "Retail Trade",
+    "B_skip": "last 274.36 outside entry window (272.6..273.81)"
+   },
+   {
+    "symbol": "META",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 730.47,
+    "stop": 725.46,
+    "target": 740.49,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 26.8 % vs stop first 67.3 %).",
+    "hist": {
+     "triggered": 27,
+     "target": 2,
+     "stop": 12,
+     "avg_R": -0.163
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "SNDK",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 85.36,
+    "stop": 83.67,
+    "target": 88.74,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 18.8 % vs stop first 70.0 %).",
+    "hist": {
+     "triggered": 26,
+     "target": 2,
+     "stop": 13,
+     "avg_R": -0.275
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "last 87.08 outside entry window (83.67..85.70)"
+   },
+   {
+    "symbol": "INTC",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 57.28,
+    "stop": 56.5,
+    "target": 58.84,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 23.8 % vs stop first 61.3 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 5,
+     "stop": 17,
+     "avg_R": -0.15
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology"
+   },
+   {
+    "symbol": "PLTR",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 206.2,
+    "stop": 204.5,
+    "target": 209.6,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 28.7 % vs stop first 67.9 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 2,
+     "stop": 11,
+     "avg_R": -0.118
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "last 206.71 outside entry window (204.5..206.54)"
+   },
+   {
+    "symbol": "BRK.B",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 591.35,
+    "stop": 589.43,
+    "target": 595.19,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 32.4 % vs stop first 58.8 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 9,
+     "stop": 16,
+     "avg_R": 0.19
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Finance"
+   }
+  ],
+  "news_status": 0
  }
 }

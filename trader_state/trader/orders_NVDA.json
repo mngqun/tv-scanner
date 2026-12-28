@@ -1,31 +1,31 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-24T15:24:03Z",
+  "created_at": "2026-12-28T15:24:10Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (NVDA orb 2026-12-24)",
+  "source": "trader/plan.json (NVDA orb 2026-12-28)",
   "orders": [
     {
       "symbol": "NVDA",
       "side": "buy",
-      "qty": "34",
+      "qty": "35",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "143.21",
+      "limit_price": "139.79",
       "order_class": "bracket",
-      "take_profit_limit_price": "147.39",
-      "stop_loss_stop_price": "141.12",
-      "why": "opening-range breakout on NVDA: 34 shares, bound by your position cap (34 x 2.09 = $71.06 at the stop)",
+      "take_profit_limit_price": "142.13",
+      "stop_loss_stop_price": "138.62",
+      "why": "opening-range breakout on NVDA: 35 shares, bound by your position cap (35 x 1.17 = $40.95 at the stop)",
       "plan": {
-        "entry": 143.21,
-        "stop": 141.12,
-        "target": 147.39,
-        "risk_per_share": 2.09,
-        "max_loss": 71.06,
+        "entry": 139.79,
+        "stop": 138.62,
+        "target": 142.13,
+        "risk_per_share": 1.17,
+        "max_loss": 40.95,
         "setup": "orb",
-        "entry_time": "9:50 AM",
-        "flat_by": "12:40"
+        "entry_time": "10:05 AM",
+        "flat_by": "15:40"
       }
     }
   ]
