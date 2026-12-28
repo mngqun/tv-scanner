@@ -274,11 +274,11 @@
     "id": "8103175c-4111-49d8-a701-ef02a07bd859",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 35.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 35.0,
+    "avg": 142.136858,
+    "filled_at": "2026-12-28T20:15:33.026674498Z",
     "stop_price": null,
     "limit_price": "142.13",
     "tif": "day"
@@ -287,7 +287,7 @@
     "id": "dd79d038-c800-4a77-b0d8-4f1a675a2a8c",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 35.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -298,8 +298,10 @@
    }
   ],
   "exits": [],
-  "exit_filled": 0.0,
-  "remaining": 35.0
+  "exit_filled": 35.0,
+  "remaining": 0.0,
+  "t1_reached": true,
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-28-META",
