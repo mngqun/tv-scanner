@@ -1,79 +1,105 @@
 {
-    "2026-11-03": {
-        "risk_usd": 50,
-        "note": "US midterm elections (HIGH); results overnight: no swing holds into Wed; GitHub scheduler unreliable -> exits 14:50",
-        "flat_swing": true,
-        "flat_by": "14:50"
-    },
-    "2026-11-05": {
-        "flat_swing": true,
-        "note": "eve of NFP (Fri 6 Nov 08:30 ET): no swing holds overnight"
-    },
-    "2026-11-06": {
-        "risk_usd": 50,
-        "note": "NFP 08:30 ET (HIGH): $50 risk; no queued brief orders before 10:00"
-    },
-    "2026-11-09": {
-        "flat_swing": true,
-        "note": "eve of CPI (Tue 10 Nov 08:30 ET): no swing holds overnight"
-    },
-    "2026-11-10": {
-        "risk_usd": 50,
-        "note": "CPI 08:30 ET (HIGH): $50 risk"
-    },
-    "2026-11-17": {
-        "flat_swing": true,
-        "note": "NVDA earnings after the close (mega-cap): no swing holds overnight"
-    },
-    "2026-11-24": {
-        "flat_swing": true,
-        "note": "eve of the 25 Nov 08:30 data cluster (core PCE, GDP 2nd est., durables, claims): no swing holds overnight"
-    },
-    "2026-11-25": {
-        "risk_usd": 50,
-        "flat_swing": true,
-        "note": "core PCE + GDP + durables 08:30 ET (HIGH): $50 risk; no holds over Thanksgiving"
-    },
-    "2026-11-27": {
-        "flat_by": "12:40",
-        "flat_swing": true,
-        "note": "NYSE early close 13:00 ET (day after Thanksgiving): all intraday incl. Rule C flat by 12:40"
-    },
-    "2026-12-03": {
-        "flat_swing": true,
-        "note": "eve of NFP (Fri 4 Dec 08:30 ET): no swing holds overnight"
-    },
-    "2026-12-04": {
-        "risk_usd": 50,
-        "note": "NFP 08:30 ET (HIGH): $50 risk"
-    },
-    "2026-12-08": {
-        "flat_swing": true,
-        "note": "eve of FOMC decision (Wed 9 Dec 14:00 ET): no swing holds overnight"
-    },
-    "2026-12-09": {
-        "risk_usd": 50,
-        "flat_by": "13:55",
-        "flat_swing": true,
-        "note": "FOMC decision 14:00 ET (HIGH): $50 risk; all intraday incl. Rule C flat by 13:55 (same as 28 Oct)"
-    },
-    "2026-12-10": {
-        "risk_usd": 50,
-        "note": "CPI 08:30 ET (HIGH): $50 risk (eve = 9 Dec, already flat_swing for FOMC)"
-    },
-    "2026-12-22": {
-        "flat_swing": true,
-        "note": "eve of the 23 Dec 08:30 cluster (core PCE, GDP final, durables): no swing holds overnight"
-    },
-    "2026-12-23": {
-        "risk_usd": 50,
-        "flat_swing": true,
-        "note": "core PCE + GDP final + durables 08:30 ET: $50 risk; no holds into the 24 Dec half day"
-    },
-    "2026-12-24": {
-        "flat_by": "12:40",
-        "flat_swing": true,
-        "note": "NYSE early close 13:00 ET (Christmas Eve): all intraday incl. Rule C flat by 12:40; no holds over Christmas"
-    },
-    "_doc": "Per-day overrides for the paper ORB arm. Keys: YYYY-MM-DD -> {flat_by: 'HH:MM', risk_usd: 50, no_orb: true, note: '...'}. Written by the daily brief."
+ "2026-11-03": {
+  "risk_usd": 50,
+  "note": "US midterm elections (HIGH); results overnight: no swing holds into Wed; GitHub scheduler unreliable -> exits 14:50",
+  "flat_swing": true,
+  "flat_by": "14:50"
+ },
+ "2026-11-05": {
+  "flat_swing": true,
+  "note": "eve of NFP (Fri 6 Nov 08:30 ET): no swing holds overnight"
+ },
+ "2026-11-06": {
+  "risk_usd": 50,
+  "note": "NFP 08:30 ET (HIGH): $50 risk; no queued brief orders before 10:00"
+ },
+ "2026-11-09": {
+  "flat_swing": true,
+  "note": "eve of CPI (Tue 10 Nov 08:30 ET): no swing holds overnight"
+ },
+ "2026-11-10": {
+  "risk_usd": 50,
+  "note": "CPI 08:30 ET (HIGH): $50 risk"
+ },
+ "2026-11-17": {
+  "flat_swing": true,
+  "note": "NVDA earnings after the close (mega-cap): no swing holds overnight"
+ },
+ "2026-11-24": {
+  "flat_swing": true,
+  "note": "eve of the 25 Nov 08:30 data cluster (core PCE, GDP 2nd est., durables, claims): no swing holds overnight"
+ },
+ "2026-11-25": {
+  "risk_usd": 50,
+  "flat_swing": true,
+  "note": "core PCE + GDP + durables 08:30 ET (HIGH): $50 risk; no holds over Thanksgiving"
+ },
+ "2026-11-27": {
+  "flat_by": "12:40",
+  "flat_swing": true,
+  "note": "NYSE early close 13:00 ET (day after Thanksgiving): all intraday incl. Rule C flat by 12:40"
+ },
+ "2026-12-03": {
+  "flat_swing": true,
+  "note": "eve of NFP (Fri 4 Dec 08:30 ET): no swing holds overnight"
+ },
+ "2026-12-04": {
+  "risk_usd": 50,
+  "note": "NFP 08:30 ET (HIGH): $50 risk"
+ },
+ "2026-12-08": {
+  "flat_swing": true,
+  "note": "eve of FOMC decision (Wed 9 Dec 14:00 ET): no swing holds overnight"
+ },
+ "2026-12-09": {
+  "risk_usd": 50,
+  "flat_by": "13:55",
+  "flat_swing": true,
+  "note": "FOMC decision 14:00 ET (HIGH): $50 risk; all intraday incl. Rule C flat by 13:55 (same as 28 Oct)"
+ },
+ "2026-12-10": {
+  "risk_usd": 50,
+  "note": "CPI 08:30 ET (HIGH): $50 risk (eve = 9 Dec, already flat_swing for FOMC)"
+ },
+ "2026-12-22": {
+  "flat_swing": true,
+  "note": "eve of the 23 Dec 08:30 cluster (core PCE, GDP final, durables): no swing holds overnight"
+ },
+ "2026-12-23": {
+  "risk_usd": 50,
+  "flat_swing": true,
+  "note": "core PCE + GDP final + durables 08:30 ET: $50 risk; no holds into the 24 Dec half day"
+ },
+ "2026-12-24": {
+  "flat_by": "12:40",
+  "flat_swing": true,
+  "note": "NYSE early close 13:00 ET (Christmas Eve): all intraday incl. Rule C flat by 12:40; no holds over Christmas"
+ },
+ "2027-01-07": {
+  "flat_swing": true,
+  "note": "eve of NFP"
+ },
+ "2027-01-08": {
+  "risk_usd": 50,
+  "note": "NFP 08:30 ET"
+ },
+ "2027-01-12": {
+  "flat_swing": true,
+  "note": "eve of CPI"
+ },
+ "2027-01-13": {
+  "risk_usd": 50,
+  "note": "CPI 08:30 ET"
+ },
+ "2027-01-26": {
+  "flat_swing": true,
+  "note": "eve of FOMC decision"
+ },
+ "2027-01-27": {
+  "risk_usd": 50,
+  "flat_by": "13:55",
+  "flat_swing": true,
+  "note": "FOMC decision 14:00 ET"
+ },
+ "_doc": "Per-day overrides for the paper ORB arm. Keys: YYYY-MM-DD -> {flat_by: 'HH:MM', risk_usd: 50, no_orb: true, note: '...'}. Written by the daily brief."
 }
