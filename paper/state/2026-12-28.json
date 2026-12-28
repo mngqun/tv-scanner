@@ -33,7 +33,8 @@
   "15:37",
   "15:41",
   "15:47",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [
   "tqqq-2026-12-28-pullback"
@@ -50,7 +51,8 @@
   "[A] cancel unfilled entry tqqq-2026-12-28-pullback-t2 (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-28-META (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-28-INTC (filled 0.0)",
-  "[B] cancel unfilled entry orb-B-2026-12-28-BRK.B (filled 0.0)"
+  "[B] cancel unfilled entry orb-B-2026-12-28-BRK.B (filled 0.0)",
+  "ledger 2026-12-28: 1 legs closed, 5 unfilled, 1 still open"
  ],
  "warnings": [
   {
@@ -405,5 +407,93 @@
   ],
   "news_status": 0
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-28",
+   "closed_day": "2026-12-28",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-28-NVDA",
+   "base": "orb-B-2026-12-28-NVDA",
+   "symbol": "NVDA",
+   "side": "long",
+   "qty": 35.0,
+   "entry_type": "limit",
+   "plan_entry": 139.79,
+   "stop": 138.62,
+   "target": 142.13,
+   "avg_entry": 139.848857,
+   "avg_exit": 142.1369,
+   "exit": "target",
+   "pnl": 80.08,
+   "planned_risk": 40.95,
+   "R": 1.956,
+   "slippage_R": 0.05,
+   "filled_at": "2026-12-28T15:24:52.77786499Z",
+   "exited_at": "2026-12-28T20:15:33.026674498Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Electronic Technology",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 23.5 % vs stop first 72.8 %).",
+    "tm_hist": {
+     "triggered": 27,
+     "target": 1,
+     "stop": 10,
+     "avg_R": -0.119
+    },
+    "risk": "PASS",
+    "news": [],
+    "trigger": "10:05 AM",
+    "setups": null,
+    "v": "2.0"
+   },
+   "mfe_R": 1.98,
+   "mae_R": 0.42,
+   "entry_through": true,
+   "target_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "tqqq-2026-12-28-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "status": "canceled"
+  },
+  {
+   "id": "tqqq-2026-12-28-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-28-META",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "META",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-28-INTC",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "INTC",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-28-BRK.B",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "BRK.B",
+   "status": "canceled"
+  }
+ ]
 }
