@@ -3,8 +3,112 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
  "queue_done": [],
- "log": []
+ "log": [
+  "[A] M4 m4-A-2026-12-28: OCO exit target 53.36 stop 44.91 -> 200"
+ ],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-29: The read operation timed out; 2026-12-28: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [],
+  "rejected": [
+   {
+    "symbol": "IONQ",
+    "why": "gap 8.18% / 0.93 ATR"
+   },
+   {
+    "symbol": "MRSH",
+    "why": "gap -1.21% / -0.68 ATR"
+   },
+   {
+    "symbol": "BSY",
+    "why": "gap -0.71% / -0.23 ATR"
+   },
+   {
+    "symbol": "CSGP",
+    "why": "gap 0.08% / 0.02 ATR"
+   },
+   {
+    "symbol": "RPRX",
+    "why": "gap -0.19% / -0.11 ATR"
+   },
+   {
+    "symbol": "QNT",
+    "why": "gap 2.59% / 0.27 ATR"
+   },
+   {
+    "symbol": "YUM",
+    "why": "gap 0.14% / 0.08 ATR"
+   },
+   {
+    "symbol": "CRWV",
+    "why": "gap 2.22% / 0.31 ATR"
+   },
+   {
+    "symbol": "FROG",
+    "why": "gap 2.74% / 0.51 ATR"
+   },
+   {
+    "symbol": "CRWD",
+    "why": "gap 1.56% / 0.34 ATR"
+   },
+   {
+    "symbol": "ZS",
+    "why": "excluded (pinned near a pending deal price (flagged in paper test))"
+   },
+   {
+    "symbol": "SAIL",
+    "why": "gap 1.37% / 0.24 ATR"
+   },
+   {
+    "symbol": "TPR",
+    "why": "gap 0.36% / 0.11 ATR"
+   },
+   {
+    "symbol": "OKTA",
+    "why": "gap 1.17% / 0.23 ATR"
+   },
+   {
+    "symbol": "BR",
+    "why": "gap 0.61% / 0.27 ATR"
+   },
+   {
+    "symbol": "GEN",
+    "why": "gap 0.43% / 0.15 ATR"
+   },
+   {
+    "symbol": "SIRI",
+    "why": "gap 0.03% / 0.01 ATR"
+   },
+   {
+    "symbol": "AKAM",
+    "why": "gap 0.89% / 0.22 ATR"
+   },
+   {
+    "symbol": "EXE",
+    "why": "gap 0.68% / 0.25 ATR"
+   },
+   {
+    "symbol": "RBRK",
+    "why": "gap 1.07% / 0.20 ATR"
+   },
+   {
+    "symbol": "TEAM",
+    "why": "gap 1.85% / 0.40 ATR"
+   }
+  ],
+  "placed": []
+ },
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }

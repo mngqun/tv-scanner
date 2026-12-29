@@ -12,7 +12,7 @@
   "plan_entry": 52.83,
   "limit_price": 52.83,
   "stop": 44.91,
-  "target": null,
+  "target": 53.36,
   "placed_day": "2026-12-28",
   "placed_at": "09:38",
   "cancel_at": "15:52",
@@ -48,7 +48,7 @@
     "id": "ea5d5670-11a1-4da3-b115-80620a80991f",
     "type": "stop",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 47.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -58,8 +58,46 @@
     "tif": "gtc"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "cbfcd11e-3b56-414d-ada9-2bcc851c178a",
+    "type": "limit",
+    "side": "sell",
+    "status": "new",
+    "qty": 47.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": "53.36",
+    "tif": "gtc"
+   },
+   {
+    "id": "6cf5adab-fe03-4c85-b339-bb8bf3220fc7",
+    "type": "stop",
+    "side": "sell",
+    "status": "held",
+    "qty": 47.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": "44.91",
+    "limit_price": null,
+    "tif": "gtc"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 47.0
+  "remaining": 47.0,
+  "exit_order_ids": [
+   "cbfcd11e-3b56-414d-ada9-2bcc851c178a"
+  ],
+  "events": [
+   {
+    "at": "2026-12-29 09:37",
+    "what": "M4 OCO exit tgt 53.36",
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]
