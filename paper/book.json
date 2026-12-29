@@ -180,18 +180,18 @@
     "id": "a8e99ef6-1cbd-4a9a-81af-4332bdf9c03b",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 35.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 35.0,
+    "avg": 140.05,
+    "filled_at": "2026-12-29T20:41:20.954436969Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 35.0,
+  "exit_filled": 35.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "a8e99ef6-1cbd-4a9a-81af-4332bdf9c03b"
   ],
@@ -204,7 +204,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-29-MSFT",
@@ -285,18 +286,18 @@
     "id": "da181fe6-3007-4424-90eb-dd90fb90daf6",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 10.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 10.0,
+    "avg": 461.894,
+    "filled_at": "2026-12-29T20:41:22.842522872Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 10.0,
+  "exit_filled": 10.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "da181fe6-3007-4424-90eb-dd90fb90daf6"
   ],
@@ -309,7 +310,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orbs-B-2026-12-29-GOOGL",
@@ -470,18 +472,18 @@
     "id": "eee60d0e-1743-4553-bfc5-746498ed20fb",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 31.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 31.0,
+    "avg": 159.904194,
+    "filled_at": "2026-12-29T20:41:23.607722687Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 31.0,
+  "exit_filled": 31.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "eee60d0e-1743-4553-bfc5-746498ed20fb"
   ],
@@ -494,6 +496,7 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  }
 ]
