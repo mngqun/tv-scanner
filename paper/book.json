@@ -152,7 +152,7 @@
     "id": "aada6c6a-4c94-4fdb-975b-615cb3e1f702",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 35.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -165,7 +165,7 @@
     "id": "e8eebeb1-d537-4fa6-8d1e-ed9b5a5b6b2f",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 35.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -175,9 +175,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "a8e99ef6-1cbd-4a9a-81af-4332bdf9c03b",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 35.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 35.0
+  "remaining": 35.0,
+  "exit_order_ids": [
+   "a8e99ef6-1cbd-4a9a-81af-4332bdf9c03b"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-29 15:41",
+    "what": "close (flat-by) day",
+    "qty": 35,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orbs-B-2026-12-29-MSFT",
@@ -230,7 +257,7 @@
     "id": "ac37d2c1-8b1c-491c-b3d8-157f1c55e1b1",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 10.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -243,7 +270,7 @@
     "id": "a4c46178-84b0-429e-bb80-6649ee4aa3bb",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 10.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -253,9 +280,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "da181fe6-3007-4424-90eb-dd90fb90daf6",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 10.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 10.0
+  "remaining": 10.0,
+  "exit_order_ids": [
+   "da181fe6-3007-4424-90eb-dd90fb90daf6"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-29 15:41",
+    "what": "close (flat-by) day",
+    "qty": 10,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orbs-B-2026-12-29-GOOGL",
@@ -388,7 +442,7 @@
     "id": "ccc40947-91e8-4d8b-af4a-f5649014e6d0",
     "type": "limit",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 31.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -401,7 +455,7 @@
     "id": "f87c43a2-091e-420b-97b1-5b49b5b85cdf",
     "type": "stop",
     "side": "buy",
-    "status": "held",
+    "status": "canceled",
     "qty": 31.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -411,8 +465,35 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "eee60d0e-1743-4553-bfc5-746498ed20fb",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 31.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 31.0
+  "remaining": 31.0,
+  "exit_order_ids": [
+   "eee60d0e-1743-4553-bfc5-746498ed20fb"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-29 15:41",
+    "what": "close (flat-by) day",
+    "qty": 31,
+    "http": 200,
+    "msg": null
+   }
+  ]
  }
 ]

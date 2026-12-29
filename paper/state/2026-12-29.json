@@ -30,7 +30,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [],
  "log": [
@@ -38,7 +39,10 @@
   "[B] placed orb_short short NVDA x35 stop_limit stop 142.26 tgt 139.3 -> 200 ",
   "[B] placed orb_short short MSFT x10 stop_limit stop 463.84 tgt 458.32 -> 200 ",
   "[B] placed orb_short short GOOGL x17 limit stop 289.42 tgt 284.74 -> 200 ",
-  "[B] placed orb_short short MRVL x31 stop_limit stop 160.71 tgt 157.09 -> 200 "
+  "[B] placed orb_short short MRVL x31 stop_limit stop 160.71 tgt 157.09 -> 200 ",
+  "[B] close orbs-B-2026-12-29-NVDA 35 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-29-MSFT 10 (flat-by, day) -> 200",
+  "[B] close orbs-B-2026-12-29-MRVL 31 (flat-by, day) -> 200"
  ],
  "warnings": [
   {
@@ -490,5 +494,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }
