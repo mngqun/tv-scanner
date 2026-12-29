@@ -63,11 +63,11 @@
     "id": "cbfcd11e-3b56-414d-ada9-2bcc851c178a",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 47.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 47.0,
+    "avg": 53.950212,
+    "filled_at": "2026-12-29T14:38:05.074754127Z",
     "stop_price": null,
     "limit_price": "53.36",
     "tif": "gtc"
@@ -76,7 +76,7 @@
     "id": "6cf5adab-fe03-4c85-b339-bb8bf3220fc7",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 47.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -86,8 +86,8 @@
     "tif": "gtc"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 47.0,
+  "exit_filled": 47.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "cbfcd11e-3b56-414d-ada9-2bcc851c178a"
   ],
@@ -98,6 +98,7 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  }
 ]
