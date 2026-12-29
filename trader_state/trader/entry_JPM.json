@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "JPM",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-29",
+  "status": "triggered",
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 312.08,
+  "level": 311.87,
+  "interval": "5m",
+  "opening_range": {
+    "high": 311.87,
+    "low": 310.96,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-29T15:24:05Z",
+  "reason": "the 10:00 bar closed above the range high"
+}

@@ -6,11 +6,16 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [],
  "log": [
-  "[A] M4 m4-A-2026-12-28: OCO exit target 53.36 stop 44.91 -> 200"
+  "[A] M4 m4-A-2026-12-28: OCO exit target 53.36 stop 44.91 -> 200",
+  "[B] placed orb_short short NVDA x35 stop_limit stop 142.26 tgt 139.3 -> 200 ",
+  "[B] placed orb_short short MSFT x10 stop_limit stop 463.84 tgt 458.32 -> 200 ",
+  "[B] placed orb_short short GOOGL x17 limit stop 289.42 tgt 284.74 -> 200 ",
+  "[B] placed orb_short short MRVL x31 stop_limit stop 160.71 tgt 157.09 -> 200 "
  ],
  "warnings": [
   {
@@ -112,5 +117,355 @@
  },
  "m4": {
   "skipped": "not the first session of the week"
+ },
+ "placed": [
+  {
+   "id": "orbs-B-2026-12-29-NVDA",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "NVDA",
+   "side": "short",
+   "qty": 35,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orbs-B-2026-12-29-MSFT",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "MSFT",
+   "side": "short",
+   "qty": 10,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orbs-B-2026-12-29-GOOGL",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "GOOGL",
+   "side": "short",
+   "qty": 17,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orbs-B-2026-12-29-MRVL",
+   "account": "B",
+   "arm": "orb_short",
+   "symbol": "MRVL",
+   "side": "short",
+   "qty": 31,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  }
+ ],
+ "orb_short": {
+  "at": "10:22",
+  "scanned": 120,
+  "hits": 27,
+  "risk_usd": 50.0,
+  "plans": [
+   {
+    "symbol": "NVDA",
+    "trigger": "09:50",
+    "or_high": 143.1506,
+    "or_low": 141.36,
+    "entry": 141.27,
+    "stop": 142.26,
+    "target": 139.3,
+    "dollar_vol": 32906120963.741253,
+    "earnings_today": false
+   },
+   {
+    "symbol": "MU",
+    "trigger": "09:45",
+    "or_high": 746.87,
+    "or_low": 737.57,
+    "entry": 731.42,
+    "stop": 742.22,
+    "target": 709.82,
+    "dollar_vol": 24854708204.478497,
+    "earnings_today": false,
+    "skip": "last 728.19 outside entry window (729.26..742.22)"
+   },
+   {
+    "symbol": "AAPL",
+    "trigger": "09:45",
+    "or_high": 345.18,
+    "or_low": 344.08,
+    "entry": 343.72,
+    "stop": 344.63,
+    "target": 341.9,
+    "dollar_vol": 15071072506.698002,
+    "earnings_today": false,
+    "skip": "last 343.46 outside entry window (343.54..344.63)"
+   },
+   {
+    "symbol": "MSFT",
+    "trigger": "09:50",
+    "or_high": 465.46,
+    "or_low": 462.22,
+    "entry": 462.0,
+    "stop": 463.84,
+    "target": 458.32,
+    "dollar_vol": 11060710333.575,
+    "earnings_today": false
+   },
+   {
+    "symbol": "GOOGL",
+    "trigger": "09:50",
+    "or_high": 290.4,
+    "or_low": 288.44,
+    "entry": 287.86,
+    "stop": 289.42,
+    "target": 284.74,
+    "dollar_vol": 7862361670.449,
+    "earnings_today": false
+   },
+   {
+    "symbol": "ORCL",
+    "trigger": "09:45",
+    "or_high": 118.97,
+    "or_low": 117.65,
+    "entry": 117.26,
+    "stop": 118.31,
+    "target": 115.15,
+    "dollar_vol": 4023530976.724,
+    "earnings_today": false,
+    "skip": "last 116.77 outside entry window (117.05..118.31)"
+   },
+   {
+    "symbol": "TSM",
+    "trigger": "09:45",
+    "or_high": 347.7,
+    "or_low": 346.2,
+    "entry": 345.57,
+    "stop": 346.95,
+    "target": 342.81,
+    "dollar_vol": 3347134222.6215005,
+    "earnings_today": false,
+    "skip": "non-US (Taiwan)"
+   },
+   {
+    "symbol": "MRVL",
+    "trigger": "09:45",
+    "or_high": 161.73,
+    "or_low": 159.68,
+    "entry": 159.5,
+    "stop": 160.71,
+    "target": 157.09,
+    "dollar_vol": 2989192147.22,
+    "earnings_today": false
+   }
+  ]
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 100.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 738.6699829101562,
+   "or_low": 737.5,
+   "last": 737.0737915039062,
+   "state": "below"
+  },
+  "counts": {
+   "requested": 628,
+   "fetched": 628,
+   "unusable": 40,
+   "illiquid": 0,
+   "scanned": 588,
+   "candidates": 337,
+   "confirmed": 200,
+   "unconfirmed": 137,
+   "hits": 104
+  },
+  "plans": [
+   {
+    "symbol": "SPCX",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 154.72,
+    "stop": 153.78,
+    "target": 156.6,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 28.1 % vs stop first 71.7 %).",
+    "hist": {
+     "triggered": 31,
+     "target": 2,
+     "stop": 13,
+     "avg_R": -0.175
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: \u2018Combined They Would Be a More Powerful Force,\u2019 Says ARK\u2019s Brett Winton. Tesla H"
+    ],
+    "sector": "Communications",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "META",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 727.52,
+    "stop": 725.19,
+    "target": 732.18,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 31.4 % vs stop first 68.6 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 2,
+     "stop": 13,
+     "avg_R": -0.193
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: \u2018At Least Four Neocloud Acquisitions Next Year,\u2019 Says SemiAnalysis\u2019 Abhilash Jai"
+    ],
+    "sector": "Technology Services",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 133.89,
+    "stop": 132.83,
+    "target": 136.01,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 26.4 % vs stop first 58.4 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 9,
+     "stop": 10,
+     "avg_R": 0.251
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "PANW",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 508.34,
+    "stop": 503.1,
+    "target": 518.82,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 35.5 % vs stop first 60.1 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 5,
+     "stop": 9,
+     "avg_R": 0.071
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "SHOP",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 176.47,
+    "stop": 174.76,
+    "target": 179.89,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 31.2 % vs stop first 64.1 %).",
+    "hist": {
+     "triggered": 37,
+     "target": 5,
+     "stop": 16,
+     "avg_R": -0.066
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Commercial Services",
+    "B_skip": "non-US (Canada)"
+   },
+   {
+    "symbol": "WMT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 124.45,
+    "stop": 124.09,
+    "target": 125.17,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 35.2 % vs stop first 64.4 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 5,
+     "stop": 12,
+     "avg_R": 0.077
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Retail Trade",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "JPM",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 312.08,
+    "stop": 311.41,
+    "target": 313.42,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 26.9 % vs stop first 73.1 %).",
+    "hist": {
+     "triggered": 31,
+     "target": 3,
+     "stop": 17,
+     "avg_R": -0.199
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Can TXCP's Expanding IB Franchise Drive Revenue Diversification?"
+    ],
+    "sector": "Finance",
+    "B_skip": "gate: regime long, SPY below"
+   },
+   {
+    "symbol": "APP",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 496.01,
+    "stop": 493.53,
+    "target": 500.97,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 30.8 % vs stop first 69.2 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 4,
+     "stop": 17,
+     "avg_R": -0.096
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "gate: regime long, SPY below"
+   }
+  ],
+  "news_status": 0
  }
 }

@@ -3,20 +3,20 @@
   "symbol": "APP",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-10",
+  "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 450.86,
-  "level": 448.7,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 496.01,
+  "level": 495.56,
   "interval": "5m",
   "opening_range": {
-    "high": 448.7,
-    "low": 433.53,
+    "high": 495.56,
+    "low": 491.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T15:23:28Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-29T15:24:06Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

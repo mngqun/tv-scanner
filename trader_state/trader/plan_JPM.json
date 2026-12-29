@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "JPM",
+  "side": "buy",
+  "date": "2026-12-29",
+  "setup": "orb",
+  "entry": 312.08,
+  "entry_time": "10:05 AM",
+  "entry_bar": 6,
+  "interval": "5m",
+  "opening_range": {
+    "high": 311.87,
+    "low": 310.96,
+    "minutes": 15
+  },
+  "stop": 311.41,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 313.42,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.67,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($311.87 + $310.96) / 2 = $311.415, rounded down",
+  "created_at": "2026-12-29T15:24:05Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
