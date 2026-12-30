@@ -31,7 +31,8 @@
   "15:07",
   "15:22",
   "15:37",
-  "15:41"
+  "15:41",
+  "15:47"
  ],
  "queue_done": [],
  "log": [
@@ -42,7 +43,9 @@
   "[B] placed orb long CRWD x17 stop_limit stop 273.94 tgt 289.9 -> 200 ",
   "orb LNG: B skipped (orb cap 4/day reached)",
   "[B] cancel unfilled entry orb-B-2026-12-30-PANW (filled 0.0)",
-  "[B] cancel unfilled entry orb-B-2026-12-30-ORCL (filled 0.0)"
+  "[B] cancel unfilled entry orb-B-2026-12-30-ORCL (filled 0.0)",
+  "[B] close rulec-B-2026-12-30-ABT 24 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "[B] reconcile ABT: close-out in progress, skipped"
  ],
  "warnings": [
   {
@@ -454,5 +457,5 @@
   ],
   "news_status": 0
  },
- "close_pass": 1
+ "close_pass": 2
 }

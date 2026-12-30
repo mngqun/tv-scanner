@@ -53,7 +53,7 @@
     "id": "4967174a-a380-4046-9ec4-3c89c2209802",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 24.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -63,9 +63,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "117706bf-19dc-4fc1-8a69-7984eb315ae6",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 24.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 24.0
+  "remaining": 24.0,
+  "exit_order_ids": [
+   "117706bf-19dc-4fc1-8a69-7984eb315ae6"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-30 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 24,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-30-PLTR",
