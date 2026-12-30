@@ -1,1 +1,70 @@
-[]
+[
+ {
+  "id": "rulec-B-2026-12-30-ABT",
+  "base": "rulec-B-2026-12-30-ABT",
+  "account": "B",
+  "arm": "rulec",
+  "setup": "rule_c",
+  "symbol": "ABT",
+  "side": "short",
+  "qty": 24,
+  "entry_type": "market",
+  "plan_entry": 110.43,
+  "limit_price": null,
+  "stop": 114.57,
+  "target": null,
+  "placed_day": "2026-12-30",
+  "placed_at": "09:38",
+  "cancel_at": "10:00",
+  "flat_by": "15:40",
+  "hold_days": 0,
+  "time_stop_days": 2,
+  "exit_mode": "moc",
+  "sector": "Health Technology",
+  "planned_risk": 99.36,
+  "features": {
+   "symbol": "ABT",
+   "open": 110.43,
+   "prev_close": 106.9800033569336,
+   "atr": 2.0707,
+   "gap_pct": 3.22,
+   "gap_atr": 1.666,
+   "sector": "Health Technology",
+   "v": "2.0"
+  },
+  "last_at_placement": 112.7,
+  "oco": null,
+  "m4": false,
+  "week_end": false,
+  "event_exempt": false,
+  "http": 200,
+  "status": "placed",
+  "broker_id": "499bbe0b-18fb-46df-8d28-a846dd0587c8",
+  "message": null,
+  "sessions": [
+   "2026-12-30"
+  ],
+  "entry_status": "new",
+  "entry_filled": 0.0,
+  "entry_avg": null,
+  "filled_at": null,
+  "legs": [
+   {
+    "id": "4967174a-a380-4046-9ec4-3c89c2209802",
+    "type": "stop",
+    "side": "buy",
+    "status": "held",
+    "qty": 24.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": "114.57",
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
+  "exits": [],
+  "exit_filled": 0.0,
+  "remaining": 0.0
+ }
+]
