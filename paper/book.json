@@ -385,16 +385,16 @@
   "sessions": [
    "2026-12-30"
   ],
-  "entry_status": "new",
-  "entry_filled": 0.0,
-  "entry_avg": null,
-  "filled_at": null,
+  "entry_status": "filled",
+  "entry_filled": 17.0,
+  "entry_avg": 279.474706,
+  "filled_at": "2026-12-30T15:38:11.739878387Z",
   "legs": [
    {
     "id": "b8f7ad22-d593-43c2-a9af-c077f9ce2f2f",
     "type": "limit",
     "side": "sell",
-    "status": "held",
+    "status": "new",
     "qty": 17.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -419,6 +419,6 @@
   ],
   "exits": [],
   "exit_filled": 0.0,
-  "remaining": 0.0
+  "remaining": 17.0
  }
 ]
