@@ -11,7 +11,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [],
  "log": [
@@ -20,7 +21,9 @@
   "[B] placed orb long PANW x9 stop_limit stop 525.16 tgt 555.88 -> 200 ",
   "[B] placed orb long ORCL x42 stop_limit stop 115.66 tgt 119.11 -> 200 ",
   "[B] placed orb long CRWD x17 stop_limit stop 273.94 tgt 289.9 -> 200 ",
-  "orb LNG: B skipped (orb cap 4/day reached)"
+  "orb LNG: B skipped (orb cap 4/day reached)",
+  "[B] cancel unfilled entry orb-B-2026-12-30-PANW (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-30-ORCL (filled 0.0)"
  ],
  "warnings": [
   {
