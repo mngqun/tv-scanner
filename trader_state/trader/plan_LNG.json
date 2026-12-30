@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "LNG",
+  "side": "buy",
+  "date": "2026-12-30",
+  "setup": "orb",
+  "entry": 319.21,
+  "entry_time": "10:15 AM",
+  "entry_bar": 8,
+  "interval": "5m",
+  "opening_range": {
+    "high": 319.02,
+    "low": 316.83,
+    "minutes": 15
+  },
+  "stop": 317.92,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 321.79,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 1.29,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($319.02 + $316.83) / 2 = $317.925, rounded down",
+  "created_at": "2026-12-30T15:23:58Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

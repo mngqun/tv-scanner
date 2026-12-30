@@ -1,10 +1,10 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-29T15:24:02Z",
+  "created_at": "2026-12-30T15:23:53Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (PANW orb 2026-12-29)",
+  "source": "trader/plan.json (PANW orb 2026-12-30)",
   "orders": [
     {
       "symbol": "PANW",
@@ -12,19 +12,19 @@
       "qty": "9",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "508.34",
+      "limit_price": "535.40",
       "order_class": "bracket",
-      "take_profit_limit_price": "518.82",
-      "stop_loss_stop_price": "503.10",
-      "why": "opening-range breakout on PANW: 9 shares, bound by your position cap (9 x 5.24 = $47.16 at the stop)",
+      "take_profit_limit_price": "555.88",
+      "stop_loss_stop_price": "525.16",
+      "why": "opening-range breakout on PANW: 9 shares, bound by your $100 max loss per trade (9 x 10.24 = $92.16 at the stop)",
       "plan": {
-        "entry": 508.34,
-        "stop": 503.1,
-        "target": 518.82,
-        "risk_per_share": 5.24,
-        "max_loss": 47.16,
+        "entry": 535.4,
+        "stop": 525.16,
+        "target": 555.88,
+        "risk_per_share": 10.24,
+        "max_loss": 92.16,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "9:55 AM",
         "flat_by": "15:40"
       }
     }

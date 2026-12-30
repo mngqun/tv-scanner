@@ -1,10 +1,10 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-22T15:23:58Z",
+  "created_at": "2026-12-30T15:23:48Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (MSFT orb 2026-12-22)",
+  "source": "trader/plan.json (MSFT orb 2026-12-30)",
   "orders": [
     {
       "symbol": "MSFT",
@@ -12,19 +12,19 @@
       "qty": "10",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "460.97",
+      "limit_price": "465.00",
       "order_class": "bracket",
-      "take_profit_limit_price": "465.41",
-      "stop_loss_stop_price": "458.75",
-      "why": "opening-range breakout on MSFT: 10 shares, bound by your position cap (10 x 2.22 = $22.20 at the stop)",
+      "take_profit_limit_price": "471.88",
+      "stop_loss_stop_price": "461.56",
+      "why": "opening-range breakout on MSFT: 10 shares, bound by your position cap (10 x 3.44 = $34.40 at the stop)",
       "plan": {
-        "entry": 460.97,
-        "stop": 458.75,
-        "target": 465.41,
-        "risk_per_share": 2.22,
-        "max_loss": 22.2,
+        "entry": 465.0,
+        "stop": 461.56,
+        "target": 471.88,
+        "risk_per_share": 3.44,
+        "max_loss": 34.4,
         "setup": "orb",
-        "entry_time": "10:15 AM",
+        "entry_time": "9:55 AM",
         "flat_by": "15:40"
       }
     }

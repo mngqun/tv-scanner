@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "LNG",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-30",
+  "status": "triggered",
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 319.21,
+  "level": 319.02,
+  "interval": "5m",
+  "opening_range": {
+    "high": 319.02,
+    "low": 316.83,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-30T15:23:58Z",
+  "reason": "the 10:10 bar closed above the range high"
+}

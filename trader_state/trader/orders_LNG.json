@@ -1,0 +1,32 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-30T15:23:59Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (LNG orb 2026-12-30)",
+  "orders": [
+    {
+      "symbol": "LNG",
+      "side": "buy",
+      "qty": "15",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": "319.21",
+      "order_class": "bracket",
+      "take_profit_limit_price": "321.79",
+      "stop_loss_stop_price": "317.92",
+      "why": "opening-range breakout on LNG: 15 shares, bound by your position cap (15 x 1.29 = $19.35 at the stop)",
+      "plan": {
+        "entry": 319.21,
+        "stop": 317.92,
+        "target": 321.79,
+        "risk_per_share": 1.29,
+        "max_loss": 19.35,
+        "setup": "orb",
+        "entry_time": "10:15 AM",
+        "flat_by": "15:40"
+      }
+    }
+  ]
+}

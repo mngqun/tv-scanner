@@ -6,11 +6,17 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [],
  "log": [
-  "[B] placed rulec short ABT x24 market stop 114.57 tgt None -> 200 "
+  "[B] placed rulec short ABT x24 market stop 114.57 tgt None -> 200 ",
+  "[B] placed orb long PLTR x23 limit stop 211.76 tgt 220.52 -> 200 ",
+  "[B] placed orb long PANW x9 stop_limit stop 525.16 tgt 555.88 -> 200 ",
+  "[B] placed orb long ORCL x42 stop_limit stop 115.66 tgt 119.11 -> 200 ",
+  "[B] placed orb long CRWD x17 stop_limit stop 273.94 tgt 289.9 -> 200 ",
+  "orb LNG: B skipped (orb cap 4/day reached)"
  ],
  "warnings": [
   {
@@ -31,6 +37,54 @@
    "http": 200,
    "message": null,
    "placed_at": "09:38"
+  },
+  {
+   "id": "orb-B-2026-12-30-PLTR",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "PLTR",
+   "side": "long",
+   "qty": 23,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-30-PANW",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "PANW",
+   "side": "long",
+   "qty": 9,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-30-ORCL",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "ORCL",
+   "side": "long",
+   "qty": 42,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-30-CRWD",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "CRWD",
+   "side": "long",
+   "qty": 17,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "rulec": {
@@ -170,5 +224,208 @@
  },
  "m4": {
   "skipped": "not the first session of the week"
+ },
+ "orb_short": {
+  "at": "10:22",
+  "skipped": "gate: SPY opening-range state inside"
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 100.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 736.8699951171875,
+   "or_low": 735.760009765625,
+   "last": 736.25,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 611,
+   "fetched": 611,
+   "unusable": 33,
+   "illiquid": 0,
+   "scanned": 578,
+   "candidates": 209,
+   "confirmed": 200,
+   "unconfirmed": 9,
+   "hits": 93
+  },
+  "plans": [
+   {
+    "symbol": "MSFT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 465.0,
+    "stop": 461.56,
+    "target": 471.88,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 16 % (target first 12.6 % vs stop first 64.3 %).",
+    "hist": {
+     "triggered": 31,
+     "target": 2,
+     "stop": 12,
+     "avg_R": -0.206
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Can IBM Accelerate Quantum Innovation Through Its California Deal?",
+     "deal: Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case"
+    ],
+    "sector": "Technology Services",
+    "B_skip": "last 466.36 outside entry window (461.56..465.69)"
+   },
+   {
+    "symbol": "CSCO",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 138.39,
+    "stop": 137.26,
+    "target": 140.65,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 26.1 % vs stop first 54.5 %).",
+    "hist": {
+     "triggered": 35,
+     "target": 9,
+     "stop": 9,
+     "avg_R": 0.313
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Electronic Technology",
+    "B_skip": "last 139.59 outside entry window (137.26..138.62)"
+   },
+   {
+    "symbol": "PLTR",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 214.68,
+    "stop": 211.76,
+    "target": 220.52,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 18.9 % vs stop first 54.2 %).",
+    "hist": {
+     "triggered": 32,
+     "target": 2,
+     "stop": 12,
+     "avg_R": -0.125
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "PANW",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 535.4,
+    "stop": 525.16,
+    "target": 555.88,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 12.7 % vs stop first 41.1 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 5,
+     "stop": 9,
+     "avg_R": 0.071
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "ORCL",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 116.81,
+    "stop": 115.66,
+    "target": 119.11,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 24.8 % vs stop first 72.5 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 3,
+     "stop": 14,
+     "avg_R": -0.178
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
+     "deal: Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report"
+    ],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "SHOP",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:10 AM",
+    "entry": 179.53,
+    "stop": 178.28,
+    "target": 182.03,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 30.8 % vs stop first 68.3 %).",
+    "hist": {
+     "triggered": 38,
+     "target": 5,
+     "stop": 16,
+     "avg_R": -0.065
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Commercial Services",
+    "B_skip": "non-US (Canada)"
+   },
+   {
+    "symbol": "CRWD",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:55 AM",
+    "entry": 279.26,
+    "stop": 273.94,
+    "target": 289.9,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 14.4 % vs stop first 47.5 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 5,
+     "stop": 8,
+     "avg_R": 0.167
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: Cybersecurity stocks\u2019 2027 upside potential: Biggest names compared",
+     "deal: Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending"
+    ],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "LNG",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:15 AM",
+    "entry": 319.21,
+    "stop": 317.92,
+    "target": 321.79,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 32.1 % vs stop first 66.0 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 7,
+     "stop": 11,
+     "avg_R": 0.323
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Industrial Services",
+    "B_skip": "orb cap 4/day reached"
+   }
+  ],
+  "news_status": 0
  }
 }
