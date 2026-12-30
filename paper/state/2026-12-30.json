@@ -34,7 +34,8 @@
   "15:41",
   "15:47",
   "15:51",
-  "15:52"
+  "15:52",
+  "16:10"
  ],
  "queue_done": [],
  "log": [
@@ -47,7 +48,8 @@
   "[B] cancel unfilled entry orb-B-2026-12-30-PANW (filled 0.0)",
   "[B] cancel unfilled entry orb-B-2026-12-30-ORCL (filled 0.0)",
   "[B] close rulec-B-2026-12-30-ABT 24 (close (market near the close; paper MOC unsupported), day) -> 200",
-  "[B] reconcile ABT: close-out in progress, skipped"
+  "[B] reconcile ABT: close-out in progress, skipped",
+  "ledger 2026-12-30: 3 legs closed, 2 unfilled, 0 still open"
  ],
  "warnings": [
   {
@@ -459,5 +461,165 @@
   ],
   "news_status": 0
  },
- "close_pass": 4
+ "close_pass": 4,
+ "ledger": [
+  {
+   "date": "2026-12-30",
+   "closed_day": "2026-12-30",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-30-ABT",
+   "base": "rulec-B-2026-12-30-ABT",
+   "symbol": "ABT",
+   "side": "short",
+   "qty": 24.0,
+   "entry_type": "market",
+   "plan_entry": 110.43,
+   "stop": 114.57,
+   "target": null,
+   "avg_entry": 112.69,
+   "avg_exit": 111.44,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": 30.0,
+   "planned_risk": 99.36,
+   "R": 0.302,
+   "slippage_R": -0.546,
+   "filled_at": "2026-12-30T14:38:11.1990396Z",
+   "exited_at": "2026-12-30T20:47:18.974183288Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Health Technology",
+   "features": {
+    "symbol": "ABT",
+    "open": 110.43,
+    "prev_close": 106.9800033569336,
+    "atr": 2.0707,
+    "gap_pct": 3.22,
+    "gap_atr": 1.666,
+    "sector": "Health Technology",
+    "v": "2.0"
+   },
+   "rule_R": -0.244,
+   "mfe_R": 0.46,
+   "mae_R": 0.14,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-30",
+   "closed_day": "2026-12-30",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-30-PLTR",
+   "base": "orb-B-2026-12-30-PLTR",
+   "symbol": "PLTR",
+   "side": "long",
+   "qty": 23.0,
+   "entry_type": "limit",
+   "plan_entry": 214.68,
+   "stop": 211.76,
+   "target": 220.52,
+   "avg_entry": 214.962609,
+   "avg_exit": 211.7348,
+   "exit": "stop",
+   "pnl": -74.24,
+   "planned_risk": 67.16,
+   "R": -1.105,
+   "slippage_R": 0.097,
+   "filled_at": "2026-12-30T15:24:52.46832127Z",
+   "exited_at": "2026-12-30T16:46:36.974189032Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Technology Services",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 18.9 % vs stop first 54.2 %).",
+    "tm_hist": {
+     "triggered": 32,
+     "target": 2,
+     "stop": 12,
+     "avg_R": -0.125
+    },
+    "risk": "PASS",
+    "news": [],
+    "trigger": "9:50 AM",
+    "setups": null,
+    "v": "2.0"
+   },
+   "mfe_R": 0.14,
+   "mae_R": 1.11,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-30",
+   "closed_day": "2026-12-30",
+   "account": "B",
+   "arm": "orb",
+   "setup": "orb",
+   "id": "orb-B-2026-12-30-CRWD",
+   "base": "orb-B-2026-12-30-CRWD",
+   "symbol": "CRWD",
+   "side": "long",
+   "qty": 17.0,
+   "entry_type": "stop_limit",
+   "plan_entry": 279.26,
+   "stop": 273.94,
+   "target": 289.9,
+   "avg_entry": 279.474706,
+   "avg_exit": 273.9,
+   "exit": "stop",
+   "pnl": -94.77,
+   "planned_risk": 90.44,
+   "R": -1.048,
+   "slippage_R": 0.04,
+   "filled_at": "2026-12-30T15:38:11.739878387Z",
+   "exited_at": "2026-12-30T18:47:26.316094997Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Technology Services",
+   "features": {
+    "regime": "long",
+    "spy_or": "inside",
+    "tm_verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 14.4 % vs stop first 47.5 %).",
+    "tm_hist": {
+     "triggered": 28,
+     "target": 5,
+     "stop": 8,
+     "avg_R": 0.167
+    },
+    "risk": "PASS",
+    "news": [
+     "deal: Cybersecurity stocks\u2019 2027 upside potential: Biggest names compared",
+     "deal: Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending"
+    ],
+    "trigger": "9:55 AM",
+    "setups": null,
+    "v": "2.0"
+   },
+   "mfe_R": 0.22,
+   "mae_R": 1.05,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "orb-B-2026-12-30-PANW",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "PANW",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-30-ORCL",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "ORCL",
+   "status": "canceled"
+  }
+ ]
 }
