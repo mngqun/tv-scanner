@@ -68,18 +68,18 @@
     "id": "5df34889-2b3f-49d4-9551-b24b22496ad4",
     "type": "market",
     "side": "buy",
-    "status": "new",
+    "status": "filled",
     "qty": 11.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 11.0,
+    "avg": 146.29,
+    "filled_at": "2026-12-31T20:47:17.326848168Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 11.0,
+  "exit_filled": 11.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "5df34889-2b3f-49d4-9551-b24b22496ad4"
   ],
@@ -92,7 +92,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "tqqq-2026-12-31-pullback-t1",
