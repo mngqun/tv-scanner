@@ -53,7 +53,7 @@
     "id": "bb347b17-60ef-43a0-a3dd-f9cefccc3fbc",
     "type": "stop",
     "side": "buy",
-    "status": "new",
+    "status": "canceled",
     "qty": 11.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -63,9 +63,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "5df34889-2b3f-49d4-9551-b24b22496ad4",
+    "type": "market",
+    "side": "buy",
+    "status": "new",
+    "qty": 11.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 11.0
+  "remaining": 11.0,
+  "exit_order_ids": [
+   "5df34889-2b3f-49d4-9551-b24b22496ad4"
+  ],
+  "exit_reason": "close (market near the close; paper MOC unsupported)",
+  "events": [
+   {
+    "at": "2026-12-31 15:47",
+    "what": "close (close (market near the close; paper MOC unsupported)) day",
+    "qty": 11,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "tqqq-2026-12-31-pullback-t1",
@@ -143,18 +170,18 @@
     "id": "f4e5a7c3-3e5c-4d11-9495-7fb462689061",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 29.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 29.0,
+    "avg": 50.05,
+    "filled_at": "2026-12-31T20:41:17.68178933Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 29.0,
+  "exit_filled": 29.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "f4e5a7c3-3e5c-4d11-9495-7fb462689061"
   ],
@@ -167,7 +194,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "tqqq-2026-12-31-pullback-t2",
@@ -244,18 +272,18 @@
     "id": "fada2b5c-7fd5-4885-845a-9a58b211a45a",
     "type": "market",
     "side": "sell",
-    "status": "new",
+    "status": "filled",
     "qty": 29.0,
-    "filled_qty": 0.0,
-    "avg": null,
-    "filled_at": null,
+    "filled_qty": 29.0,
+    "avg": 50.06,
+    "filled_at": "2026-12-31T20:41:19.543712915Z",
     "stop_price": null,
     "limit_price": null,
     "tif": "day"
    }
   ],
-  "exit_filled": 0.0,
-  "remaining": 29.0,
+  "exit_filled": 29.0,
+  "remaining": 0.0,
   "exit_order_ids": [
    "fada2b5c-7fd5-4885-845a-9a58b211a45a"
   ],
@@ -268,7 +296,8 @@
     "http": 200,
     "msg": null
    }
-  ]
+  ],
+  "closed": true
  },
  {
   "id": "orb-B-2026-12-31-CRWD",
