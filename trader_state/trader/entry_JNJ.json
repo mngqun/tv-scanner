@@ -3,20 +3,20 @@
   "symbol": "JNJ",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-04",
+  "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 269.93,
-  "level": 269.9,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 257.77,
+  "level": 257.72,
   "interval": "5m",
   "opening_range": {
-    "high": 269.9,
-    "low": 266.0,
+    "high": 257.72,
+    "low": 256.9,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:23:55Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-31T15:23:44Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

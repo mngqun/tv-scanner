@@ -6,7 +6,8 @@
   "09:22",
   "09:37",
   "09:52",
-  "10:07"
+  "10:07",
+  "10:22"
  ],
  "queue_done": [
   "tqqq-2026-12-31-pullback"
@@ -14,7 +15,9 @@
  "log": [
   "[B] placed rulec short SCCO x11 market stop 156.7 tgt None -> 200 ",
   "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 51.8 -> 200 ",
-  "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 53.5 -> 200 "
+  "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 53.5 -> 200 ",
+  "[B] placed orb long CRWD x18 stop_limit stop 273.13 tgt 282.97 -> 200 ",
+  "[B] placed orb long AMGN x10 stop_limit stop 471.82 tgt 475.75 -> 200 "
  ],
  "warnings": [
   {
@@ -59,6 +62,30 @@
    "http": 200,
    "message": null,
    "placed_at": "09:38"
+  },
+  {
+   "id": "orb-B-2026-12-31-CRWD",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "CRWD",
+   "side": "long",
+   "qty": 18,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
+  },
+  {
+   "id": "orb-B-2026-12-31-AMGN",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "AMGN",
+   "side": "long",
+   "qty": 10,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "10:24"
   }
  ],
  "rulec": {
@@ -199,5 +226,211 @@
  "regime": "long",
  "m4": {
   "skipped": "not the first session of the week"
+ },
+ "orb_short": {
+  "at": "10:22",
+  "skipped": "gate: SPY opening-range state inside"
+ },
+ "orb": {
+  "at": "10:22",
+  "regime": "long",
+  "risk_usd": 100.0,
+  "flat_by": "15:40",
+  "spy_or": {
+   "or_high": 729.1500244140625,
+   "or_low": 725.22900390625,
+   "last": 725.8900146484375,
+   "state": "inside"
+  },
+  "counts": {
+   "requested": 583,
+   "fetched": 583,
+   "unusable": 32,
+   "illiquid": 0,
+   "scanned": 551,
+   "candidates": 287,
+   "confirmed": 200,
+   "unconfirmed": 87,
+   "hits": 64
+  },
+  "plans": [
+   {
+    "symbol": "PANW",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 530.41,
+    "stop": 525.0,
+    "target": 541.23,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 36.6 % vs stop first 59.2 %).",
+    "hist": {
+     "triggered": 29,
+     "target": 5,
+     "stop": 10,
+     "avg_R": 0.034
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "last 522.8 outside entry window (525.0..531.49)"
+   },
+   {
+    "symbol": "CRWD",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 276.41,
+    "stop": 273.13,
+    "target": 282.97,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 32.4 % vs stop first 62.0 %).",
+    "hist": {
+     "triggered": 29,
+     "target": 5,
+     "stop": 9,
+     "avg_R": 0.127
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple\u2014One Stock Is About to",
+     "deal: Zscaler (ZS) Agrees CrowdStrike Deal, Is The Stock Now Too Expensive?",
+     "deal: Is Zscaler (ZS) Reasonably Priced Or Getting Stretched On Cash Flow?",
+     "deal: Zscaler CEO Says \u2018AI Attacks\u2019 Were The \u2018Catalyst\u2019 For CrowdStrike Deal \u2014 \u2018Hacker",
+     "deal: Why Zscaler Stock Now Moves Almost in Step With CrowdStrike"
+    ],
+    "sector": "Technology Services"
+   },
+   {
+    "symbol": "JNJ",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 257.77,
+    "stop": 257.31,
+    "target": 258.69,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 36.9 % vs stop first 63.1 %).",
+    "hist": {
+     "triggered": 30,
+     "target": 5,
+     "stop": 11,
+     "avg_R": 0.24
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: J&J's costly baby powder battle reaches a major turning point"
+    ],
+    "sector": "Health Technology",
+    "B_skip": "last 257.19 outside entry window (257.31..257.86)"
+   },
+   {
+    "symbol": "NET",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 420.72,
+    "stop": 416.59,
+    "target": 428.98,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 33.3 % vs stop first 66.0 %).",
+    "hist": {
+     "triggered": 29,
+     "target": 5,
+     "stop": 10,
+     "avg_R": 0.05
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [
+     "deal: How AI Contract Wins At Cloudflare (NET) Has Changed Its Investment Story"
+    ],
+    "sector": "Technology Services",
+    "B_skip": "last 414.82 outside entry window (416.59..421.55)"
+   },
+   {
+    "symbol": "ACN",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 233.42,
+    "stop": 231.21,
+    "target": 237.84,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 27.1 % vs stop first 59.9 %).",
+    "hist": {
+     "triggered": 29,
+     "target": 5,
+     "stop": 11,
+     "avg_R": 0.042
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "non-US (Ireland)"
+   },
+   {
+    "symbol": "NOW",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:00 AM",
+    "entry": 81.06,
+    "stop": 80.55,
+    "target": 82.08,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 26.5 % vs stop first 72.8 %).",
+    "hist": {
+     "triggered": 26,
+     "target": 2,
+     "stop": 11,
+     "avg_R": -0.263
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "last 80.09 outside entry window (80.55..81.16)"
+   },
+   {
+    "symbol": "FTNT",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "9:50 AM",
+    "entry": 217.1,
+    "stop": 214.87,
+    "target": 221.56,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 30.7 % vs stop first 59.2 %).",
+    "hist": {
+     "triggered": 33,
+     "target": 3,
+     "stop": 9,
+     "avg_R": 0.056
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Technology Services",
+    "B_skip": "last 214.28 outside entry window (214.87..217.55)"
+   },
+   {
+    "symbol": "AMGN",
+    "arm": "orb",
+    "setup": "orb",
+    "trigger": "10:05 AM",
+    "entry": 473.13,
+    "stop": 471.82,
+    "target": 475.75,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 32.5 % vs stop first 67.5 %).",
+    "hist": {
+     "triggered": 28,
+     "target": 2,
+     "stop": 10,
+     "avg_R": 0.113
+    },
+    "risk": "PASS",
+    "earnings_today": false,
+    "news": [],
+    "sector": "Health Technology"
+   }
+  ],
+  "news_status": 0
  }
 }

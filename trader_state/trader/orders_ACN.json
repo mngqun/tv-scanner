@@ -1,0 +1,32 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-31T15:23:48Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (ACN orb 2026-12-31)",
+  "orders": [
+    {
+      "symbol": "ACN",
+      "side": "buy",
+      "qty": "21",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": "233.42",
+      "order_class": "bracket",
+      "take_profit_limit_price": "237.84",
+      "stop_loss_stop_price": "231.21",
+      "why": "opening-range breakout on ACN: 21 shares, bound by your position cap (21 x 2.21 = $46.41 at the stop)",
+      "plan": {
+        "entry": 233.42,
+        "stop": 231.21,
+        "target": 237.84,
+        "risk_per_share": 2.21,
+        "max_loss": 46.41,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:40"
+      }
+    }
+  ]
+}

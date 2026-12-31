@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "ACN",
+  "side": "buy",
+  "date": "2026-12-31",
+  "setup": "orb",
+  "entry": 233.42,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 232.0,
+    "low": 230.43,
+    "minutes": 15
+  },
+  "stop": 231.21,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 237.84,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 2.21,
+  "reward_risk": 2.0,
+  "flat_by": "15:40",
+  "stop_detail": "($232.00 + $230.43) / 2 = $231.215, rounded down",
+  "created_at": "2026-12-31T15:23:47Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

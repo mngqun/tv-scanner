@@ -3,20 +3,20 @@
   "symbol": "PANW",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 535.4,
-  "level": 534.23,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 530.41,
+  "level": 528.99,
   "interval": "5m",
   "opening_range": {
-    "high": 534.23,
-    "low": 516.09,
+    "high": 528.99,
+    "low": 521.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-30T15:23:52Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-31T15:23:40Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
