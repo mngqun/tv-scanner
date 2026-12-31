@@ -30,7 +30,8 @@
   "14:52",
   "15:07",
   "15:22",
-  "15:37"
+  "15:37",
+  "15:41"
  ],
  "queue_done": [
   "tqqq-2026-12-31-pullback"
@@ -42,7 +43,9 @@
   "[B] placed orb long CRWD x18 stop_limit stop 273.13 tgt 282.97 -> 200 ",
   "[B] placed orb long AMGN x10 stop_limit stop 471.82 tgt 475.75 -> 200 ",
   "[B] cancel unfilled entry orb-B-2026-12-31-CRWD (filled 0.0)",
-  "[B] cancel unfilled entry orb-B-2026-12-31-AMGN (filled 0.0)"
+  "[B] cancel unfilled entry orb-B-2026-12-31-AMGN (filled 0.0)",
+  "[A] close tqqq-2026-12-31-pullback-t1 29 (flat-by, day) -> 200",
+  "[A] close tqqq-2026-12-31-pullback-t2 29 (flat-by, day) -> 200"
  ],
  "warnings": [
   {
@@ -457,5 +460,6 @@
    }
   ],
   "news_status": 0
- }
+ },
+ "close_pass": 1
 }

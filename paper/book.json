@@ -115,7 +115,7 @@
     "id": "cc8f5967-7165-4c91-8fa9-51d8d8eb0975",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -128,7 +128,7 @@
     "id": "a05b185d-1d17-4669-8bac-0180b05392a1",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -138,9 +138,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "f4e5a7c3-3e5c-4d11-9495-7fb462689061",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 29.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 29.0
+  "remaining": 29.0,
+  "exit_order_ids": [
+   "f4e5a7c3-3e5c-4d11-9495-7fb462689061"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-31 15:41",
+    "what": "close (flat-by) day",
+    "qty": 29,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "tqqq-2026-12-31-pullback-t2",
@@ -189,7 +216,7 @@
     "id": "5844bb8e-7edc-42c4-95d3-d5688a04f161",
     "type": "limit",
     "side": "sell",
-    "status": "new",
+    "status": "canceled",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -202,7 +229,7 @@
     "id": "df778ce0-2eeb-445d-bb26-2e04e9e6cb7e",
     "type": "stop",
     "side": "sell",
-    "status": "held",
+    "status": "canceled",
     "qty": 29.0,
     "filled_qty": 0.0,
     "avg": null,
@@ -212,9 +239,36 @@
     "tif": "day"
    }
   ],
-  "exits": [],
+  "exits": [
+   {
+    "id": "fada2b5c-7fd5-4885-845a-9a58b211a45a",
+    "type": "market",
+    "side": "sell",
+    "status": "new",
+    "qty": 29.0,
+    "filled_qty": 0.0,
+    "avg": null,
+    "filled_at": null,
+    "stop_price": null,
+    "limit_price": null,
+    "tif": "day"
+   }
+  ],
   "exit_filled": 0.0,
-  "remaining": 29.0
+  "remaining": 29.0,
+  "exit_order_ids": [
+   "fada2b5c-7fd5-4885-845a-9a58b211a45a"
+  ],
+  "exit_reason": "flat-by",
+  "events": [
+   {
+    "at": "2026-12-31 15:41",
+    "what": "close (flat-by) day",
+    "qty": 29,
+    "http": 200,
+    "msg": null
+   }
+  ]
  },
  {
   "id": "orb-B-2026-12-31-CRWD",
