@@ -3,8 +3,199 @@
  "close": "16:00",
  "ticks": [
   "09:07",
-  "09:22"
+  "09:22",
+  "09:37"
  ],
- "queue_done": [],
- "log": []
+ "queue_done": [
+  "tqqq-2026-12-31-pullback"
+ ],
+ "log": [
+  "[B] placed rulec short SCCO x11 market stop 156.7 tgt None -> 200 ",
+  "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 51.8 -> 200 ",
+  "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 53.5 -> 200 "
+ ],
+ "warnings": [
+  {
+   "phase": "nasdaq earnings",
+   "error": "2026-12-31: The read operation timed out; 2026-12-30: The read operation timed out",
+   "fallback": "context_latest.json today's list (0 symbols)"
+  }
+ ],
+ "placed": [
+  {
+   "id": "rulec-B-2026-12-31-SCCO",
+   "account": "B",
+   "arm": "rulec",
+   "symbol": "SCCO",
+   "side": "short",
+   "qty": 11,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-31-pullback-t1",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 29,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  },
+  {
+   "id": "tqqq-2026-12-31-pullback-t2",
+   "account": "A",
+   "arm": "tqqq",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 29,
+   "status": "placed",
+   "http": 200,
+   "message": null,
+   "placed_at": "09:38"
+  }
+ ],
+ "rulec": {
+  "at": "09:37",
+  "candidates": [
+   {
+    "symbol": "SCCO",
+    "open": 148.01,
+    "prev_close": 139.60000610351562,
+    "atr": 4.3457,
+    "gap_pct": 6.02,
+    "gap_atr": 1.935,
+    "sector": "Non-Energy Minerals"
+   }
+  ],
+  "rejected": [
+   {
+    "symbol": "FCX",
+    "why": "gap 11.95% / 3.75 ATR"
+   },
+   {
+    "symbol": "MSTR",
+    "why": "gap 6.12% / 0.90 ATR"
+   },
+   {
+    "symbol": "TECK",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "BHP",
+    "why": "non-US (Australia)"
+   },
+   {
+    "symbol": "EOG",
+    "why": "gap 1.32% / 0.58 ATR"
+   },
+   {
+    "symbol": "CRCL",
+    "why": "gap 3.85% / 0.64 ATR"
+   },
+   {
+    "symbol": "COIN",
+    "why": "gap 3.43% / 0.61 ATR"
+   },
+   {
+    "symbol": "PAAS",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "RBRK",
+    "why": "gap 3.12% / 0.65 ATR"
+   },
+   {
+    "symbol": "AU",
+    "why": "gap 2.64% / 0.76 ATR"
+   },
+   {
+    "symbol": "FRO",
+    "why": "non-US (Cyprus)"
+   },
+   {
+    "symbol": "GFI",
+    "why": "non-US (South Africa)"
+   },
+   {
+    "symbol": "AEM",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "NEM",
+    "why": "gap 2.26% / 0.79 ATR"
+   },
+   {
+    "symbol": "RIO",
+    "why": "non-US (United Kingdom)"
+   },
+   {
+    "symbol": "OXY",
+    "why": "gap 2.01% / 0.88 ATR"
+   },
+   {
+    "symbol": "PSX",
+    "why": "gap 1.10% / 0.44 ATR"
+   },
+   {
+    "symbol": "AGI",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "B",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "APA",
+    "why": "gap 2.20% / 0.73 ATR"
+   },
+   {
+    "symbol": "FLS",
+    "why": "gap -0.72% / -0.25 ATR"
+   },
+   {
+    "symbol": "FANG",
+    "why": "gap 1.55% / 0.62 ATR"
+   },
+   {
+    "symbol": "LYB",
+    "why": "non-US (United Kingdom)"
+   },
+   {
+    "symbol": "PPL",
+    "why": "gap -0.15% / -0.09 ATR"
+   },
+   {
+    "symbol": "CNQ",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "CHRW",
+    "why": "gap 0.83% / 0.27 ATR"
+   },
+   {
+    "symbol": "HAL",
+    "why": "gap 1.73% / 0.60 ATR"
+   },
+   {
+    "symbol": "SU",
+    "why": "non-US (Canada)"
+   },
+   {
+    "symbol": "DVN",
+    "why": "gap 1.95% / 0.81 ATR"
+   }
+  ],
+  "placed": [
+   "SCCO"
+  ]
+ },
+ "regime": "long",
+ "m4": {
+  "skipped": "not the first session of the week"
+ }
 }
