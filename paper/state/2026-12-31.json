@@ -11,7 +11,8 @@
   "10:37",
   "10:52",
   "11:07",
-  "11:22"
+  "11:22",
+  "11:37"
  ],
  "queue_done": [
   "tqqq-2026-12-31-pullback"
@@ -21,7 +22,9 @@
   "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 51.8 -> 200 ",
   "[A] placed tqqq long TQQQ x29 limit stop 48.4 tgt 53.5 -> 200 ",
   "[B] placed orb long CRWD x18 stop_limit stop 273.13 tgt 282.97 -> 200 ",
-  "[B] placed orb long AMGN x10 stop_limit stop 471.82 tgt 475.75 -> 200 "
+  "[B] placed orb long AMGN x10 stop_limit stop 471.82 tgt 475.75 -> 200 ",
+  "[B] cancel unfilled entry orb-B-2026-12-31-CRWD (filled 0.0)",
+  "[B] cancel unfilled entry orb-B-2026-12-31-AMGN (filled 0.0)"
  ],
  "warnings": [
   {
