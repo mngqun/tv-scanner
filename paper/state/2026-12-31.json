@@ -34,7 +34,8 @@
   "15:41",
   "15:47",
   "15:52",
-  "16:00"
+  "16:00",
+  "16:10"
  ],
  "queue_done": [
   "tqqq-2026-12-31-pullback"
@@ -49,7 +50,8 @@
   "[B] cancel unfilled entry orb-B-2026-12-31-AMGN (filled 0.0)",
   "[A] close tqqq-2026-12-31-pullback-t1 29 (flat-by, day) -> 200",
   "[A] close tqqq-2026-12-31-pullback-t2 29 (flat-by, day) -> 200",
-  "[B] close rulec-B-2026-12-31-SCCO 11 (close (market near the close; paper MOC unsupported), day) -> 200"
+  "[B] close rulec-B-2026-12-31-SCCO 11 (close (market near the close; paper MOC unsupported), day) -> 200",
+  "ledger 2026-12-31: 3 legs closed, 2 unfilled, 0 still open"
  ],
  "warnings": [
   {
@@ -465,5 +467,136 @@
   ],
   "news_status": 0
  },
- "close_pass": 3
+ "close_pass": 3,
+ "ledger": [
+  {
+   "date": "2026-12-31",
+   "closed_day": "2026-12-31",
+   "account": "B",
+   "arm": "rulec",
+   "setup": "rule_c",
+   "id": "rulec-B-2026-12-31-SCCO",
+   "base": "rulec-B-2026-12-31-SCCO",
+   "symbol": "SCCO",
+   "side": "short",
+   "qty": 11.0,
+   "entry_type": "market",
+   "plan_entry": 148.01,
+   "stop": 156.7,
+   "target": null,
+   "avg_entry": 148.78,
+   "avg_exit": 146.29,
+   "exit": "close (market near the close; paper MOC unsupported)",
+   "pnl": 27.39,
+   "planned_risk": 95.59,
+   "R": 0.287,
+   "slippage_R": -0.089,
+   "filled_at": "2026-12-31T14:38:08.649462626Z",
+   "exited_at": "2026-12-31T20:47:17.326848168Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": "Non-Energy Minerals",
+   "features": {
+    "symbol": "SCCO",
+    "open": 148.01,
+    "prev_close": 139.60000610351562,
+    "atr": 4.3457,
+    "gap_pct": 6.02,
+    "gap_atr": 1.935,
+    "sector": "Non-Energy Minerals",
+    "v": "2.0"
+   },
+   "rule_R": 0.198,
+   "mfe_R": 0.3,
+   "mae_R": 0.07,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-31",
+   "closed_day": "2026-12-31",
+   "account": "A",
+   "arm": "tqqq",
+   "setup": "pullback_long",
+   "id": "tqqq-2026-12-31-pullback-t1",
+   "base": "tqqq-2026-12-31-pullback",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 29.0,
+   "entry_type": "limit",
+   "plan_entry": 50.1,
+   "stop": 48.4,
+   "target": 51.8,
+   "avg_entry": 50.089655,
+   "avg_exit": 50.05,
+   "exit": "flat-by",
+   "pnl": -1.15,
+   "planned_risk": 49.3,
+   "R": -0.023,
+   "slippage_R": -0.006,
+   "filled_at": "2026-12-31T15:35:57.421985223Z",
+   "exited_at": "2026-12-31T20:41:17.68178933Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": null,
+   "features": {
+    "v": "2.0"
+   },
+   "mfe_R": 0.1,
+   "mae_R": 0.75,
+   "entry_through": true
+  },
+  {
+   "date": "2026-12-31",
+   "closed_day": "2026-12-31",
+   "account": "A",
+   "arm": "tqqq",
+   "setup": "pullback_long",
+   "id": "tqqq-2026-12-31-pullback-t2",
+   "base": "tqqq-2026-12-31-pullback",
+   "symbol": "TQQQ",
+   "side": "long",
+   "qty": 29.0,
+   "entry_type": "limit",
+   "plan_entry": 50.1,
+   "stop": 48.4,
+   "target": 53.5,
+   "avg_entry": 50.1,
+   "avg_exit": 50.06,
+   "exit": "flat-by",
+   "pnl": -1.16,
+   "planned_risk": 49.3,
+   "R": -0.024,
+   "slippage_R": 0.0,
+   "filled_at": "2026-12-31T15:35:29.096102032Z",
+   "exited_at": "2026-12-31T20:41:19.543712915Z",
+   "hold_days": 0,
+   "sessions": 1,
+   "be_done": null,
+   "sector": null,
+   "features": {
+    "v": "2.0"
+   },
+   "mfe_R": 0.09,
+   "mae_R": 0.76,
+   "entry_through": true
+  }
+ ],
+ "unfilled": [
+  {
+   "id": "orb-B-2026-12-31-CRWD",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "CRWD",
+   "status": "canceled"
+  },
+  {
+   "id": "orb-B-2026-12-31-AMGN",
+   "account": "B",
+   "arm": "orb",
+   "symbol": "AMGN",
+   "status": "canceled"
+  }
+ ]
 }
